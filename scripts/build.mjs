@@ -38,7 +38,7 @@ const ROOT_FILES = [
     '_redirects',
 ];
 
-const DIRS = ['favicon_io', 'fonts', 'images', 'js', 'news'];
+const DIRS = ['favicon_io', 'fonts', 'images', 'js', 'news', 'rss'];
 
 const MARKER_RE = /<!--@include\s+([^\s>]+)((?:\s+[a-zA-Z][\w-]*=(?:"[^"]*"|[^\s>]+))*)\s*-->/g;
 const GUARD_RE = /<!--@if\s+([a-zA-Z][\w-]*)-->([\s\S]*?)<!--@endif-->/g;
