@@ -1630,6 +1630,14 @@
       "source": "cnn.com",
       "title": "Micron Technology: China probes US chip maker for cybersecurity risks as tech tension escalates",
       "description": "China has launched a cybersecurity probe into Micron Technology, one of America's largest memory chip makers, in apparent retaliation after US allies in Asia and Europe announced new restrictions on the sale of key technology to Beijing."
+    },
+    "2026-11-20-bazuka-android-malware-uses-fake-screen-overlays-to-hide-credential-theft-and-device-control-0b4042.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:29:05.463Z",
+      "published": "2026-11-20",
+      "source": "thehackernews.com",
+      "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
+      "description": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale.\n\nDutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an investigation into an NFC-relay banking Trojan.\n\n\"Bazuka is a full malware framework,"
     }
   }
 }
