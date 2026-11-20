@@ -1,7 +1,205 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-china-linked-hackers-exploit-critical-vmware-vcenter-zero-day-to-gain-admin-access-and-steal-data-209921.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-european-commission-confirms-ai-assisted-cyberattack-disrupted-services-db2cfe.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-f5-releases-emergency-patches-for-critical-big-ip-rce-flaws-6008bb.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-hackers-exploit-critical-cisco-expressway-flaw-breach-four-devices-and-reach-internal-network-c99f55.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-n-able-says-recent-security-breach-led-to-major-service-outage-631767.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-sbc-medical-group-data-breach-impacts-over-2-million-e49868.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-still-tracking-company-passwords-in-spreadsheets-youre-flying-blind-8991c2.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-vendor-data-breach-exposes-chase-visa-mastercard-customer-info-c3a9fb.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-20-vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september-15f220.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-19-cisa-warns-of-4-exploited-flaws-linked-to-ransomware-cryptomining-and-llmjacking-attacks-dd7165.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-19-critical-vmware-vcenter-zero-day-flaw-lets-network-attackers-bypass-authentication-63edce.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-19-everything-is-a-web-application-including-your-firewall-79fb71.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-19-five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft-eb3824.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-19-hackers-breach-n-able-cloud-server-disrupting-email-security-management-across-3-regions-6ebe39.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-19-hackers-steal-data-of-16-million-sbc-medical-group-customers-f23484.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-19-newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt-34247d.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-19-transport-for-london-breach-exposes-265000-oyster-card-users-data-37781c.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-18-cisa-urges-immediate-patching-of-java4shell-flaw-that-could-allow-remote-code-execution-e73903.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-18-critical-apache-roller-rce-flaw-under-active-exploitation-no-authentication-required-6ec0dc.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-18-hackers-exploiting-critical-puppet-rce-flaw-affecting-enterprise-management-servers-eeab18.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-18-major-brazilian-signature-apps-enable-rce-amp-fraud-4a9973.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-18-russian-cold-relic-hackers-use-stolen-google-workspace-data-to-breach-second-us-organization-4816a5.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-18-russias-cold-relic-apt-turns-one-cloud-breach-into-another-597438.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-17-cursor-traces-malicious-claude-code-extensions-to-third-party-breach-a27a6a.html</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-17-new-gitdoor-and-graphdoor-backdoors-turn-github-and-sharepoint-into-covert-c2-channels-1f9af5.html</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-17-oracle-to-patch-11-java-flaws-today-as-critical-openjdk-rce-cve-2026-114938-report-emerges-e5492f.html</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-16-china-nexus-actors-breach-10-organizations-in-ai-driven-attacks-cb6245.html</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-16-retadup-worm-resurfaces-7-years-after-takedown-to-spread-coffeeloader-malware-c4086d.html</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-16-six-unpatched-danfoss-refrigeration-controller-flaws-could-allow-remote-takeover-without-login-a989c6.html</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-16-weekly-recap-n-able-0-days-windows-0-days-chrome-0-days-fridge-0-days-and-more-bad-days-e021b9.html</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-15-cursor-says-stolen-fireworks-ai-key-led-to-trojanized-claude-code-extension-incident-d5585d.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-14-attackers-exploit-unrealircd-flaw-that-enables-server-level-command-injection-e577b8.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-13-attackers-in-binance-breach-targeted-known-weaknes-43f14c.html</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-13-attackers-in-binance-breach-targeted-known-weakness-missing-controls-43f14c.html</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -62,6 +260,12 @@
   </url>
   <url>
     <loc>https://passwordmonkey.org/news/2026-11-12-japan-pushes-emergency-funding-for-cybersecurity-a-9a08fb.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-12-japan-pushes-emergency-funding-for-cybersecurity-as-ai-assisted-breaches-rise-9a08fb.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -151,6 +355,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-10-ai-makes-reverse-engineering-mainstream-software-amp-malware-far-easier-3928e1.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-10-attackers-exploit-ahsaycbs-flaws-to-deploy-sandbox-db01d0.html</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -158,6 +368,12 @@
   </url>
   <url>
     <loc>https://passwordmonkey.org/news/2026-11-10-checkmarx-appoints-kobi-sivilya-as-chief-informati-b004ff.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-10-checkmarx-appoints-kobi-sivilya-as-chief-information-security-officer-b004ff.html</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -242,6 +458,12 @@
   </url>
   <url>
     <loc>https://passwordmonkey.org/news/2026-11-09-black-hat-india-2026-makes-a-landmark-debut-in-ben-97eefd.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-09-black-hat-india-2026-makes-a-landmark-debut-in-bengaluru-bringing-the-global-cybersecurity-community-to-india-97eefd.html</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1573,6 +1795,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://passwordmonkey.org/news/2026-10-10-fbi-arrests-executive-at-ransomware-negotiation-firm-9d4120.html</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-10-10-fbi-arrests-founder-of-ransomware-negotiation-firm-9d4120.html</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -2287,6 +2515,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://passwordmonkey.org/news/2023-04-04-micron-technology-china-probes-us-chip-maker-for-cybersecurity-risks-as-tech-tension-escalates-7ffbfa.html</loc>
+    <lastmod>2023-04-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2022-08-31-student-loan-breach-exposes-25m-records-99c07d.html</loc>
     <lastmod>2022-08-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -2294,6 +2528,12 @@
   </url>
   <url>
     <loc>https://passwordmonkey.org/news/2022-08-29-tentacles-of-0ktapus-threat-group-victimize-130-fi-b4e51b.html</loc>
+    <lastmod>2022-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2022-08-29-tentacles-of-0ktapus-threat-group-victimize-130-firms-b4e51b.html</loc>
     <lastmod>2022-08-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
