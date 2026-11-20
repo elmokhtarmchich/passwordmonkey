@@ -4,7 +4,13 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Fri, 20 Nov 2026 17:13:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 17:29:32 GMT</lastBuildDate>
+    <item>
+      <title>Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-20-bazuka-android-malware-uses-fake-screen-overlays-to-hide-credential-theft-and-device-control-0b4042.html</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integrat</description>
+    </item>
     <item>
       <title>China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-20-china-linked-hackers-exploit-critical-vmware-vcenter-zero-day-to-gain-admin-access-and-steal-data-209921.html</link>
