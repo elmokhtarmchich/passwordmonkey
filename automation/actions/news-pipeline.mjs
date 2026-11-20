@@ -86,7 +86,12 @@ function slugify(text) {
     .trim();
 }
 
-export async function buildArticleHtml(item) {
+async function buildArticleHtml(item) {
+  // Defensive checks for required properties
+  if (!item) {
+    throw new Error('Item is undefined');
+  }
+
   const readingTime = item.readingTime || 5;
   const dateFormatted = item.dateFormatted;
   const dateISO = item.dateISO;
@@ -95,7 +100,16 @@ export async function buildArticleHtml(item) {
   const link = item.link || "";
   const hash = crypto.createHash("sha256").update(link).digest("hex").substring(0, 6);
 
+  // Ensure item.publishedAt exists
+  if (!item.publishedAt) {
+    throw new Error('item.publishedAt is required');
+  }
+
   const publishDate = new Date(item.publishedAt);
+  if (Number.isNaN(publishDate.getTime())) {
+    throw new Error(`Invalid date: ${item.publishedAt}`);
+  }
+
   const publishDateYMD = publishDate.toISOString().split("T")[0];
   const publishDateHuman = publishDate.toLocaleDateString("en-US", {
     year: "numeric",
@@ -103,6 +117,11 @@ export async function buildArticleHtml(item) {
     day: "numeric"
   });
   const publishDateISO = `${publishDateYMD}T12:00:00Z`;
+
+  // Ensure item.title exists
+  if (!item.title) {
+    throw new Error('item.title is required');
+  }
 
   const slug = slugify(item.title).trim();
   const filename = `${publishDateYMD}-${slug}-${hash}.html`.trim();
@@ -119,7 +138,7 @@ export async function buildArticleHtml(item) {
 
   // Use source URL directly (no truncation prevention needed at this level)
   const proxyBase = "https://passwordmonkey.org/rss?url=";
-  const proxiedLink = proxyBase + encodeURIComponent(item.link);
+  const proxiedLink = proxyBase + encodeURIComponent(link);
 
 
 
@@ -405,7 +424,14 @@ async function main() {
       day: "numeric"
     });
 
-    const built = buildArticleHtml(item);
+    const built = await buildArticleHtml(item);
+
+    // Debug: Check if built.filename exists
+    if (!built.filename) {
+      console.error('ERROR: No filename generated for item:', item.title || 'No title');
+      console.error('Item:', JSON.stringify(item, null, 2));
+      continue;
+    }
 
     if (existsSync(path.join(repoRoot, "news", built.filename))) {
       console.log(`skipped (exists): ${built.filename}`);
