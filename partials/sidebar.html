@@ -1,20 +1,9 @@
 <aside class="sidebar" aria-label="Navigation">
   <nav class="sidebar-nav" aria-label="Main navigation">
+    <!-- Primary Navigation (Always Visible) -->
     <a href="/" data-pm-nav="home">
       <span class="material-symbols-outlined" aria-hidden="true">home</span>
       <span>Home</span>
-    </a>
-    <a href="/faq" data-pm-nav="faq">
-      <span class="material-symbols-outlined" aria-hidden="true">help</span>
-      <span>FAQ</span>
-    </a>
-    <a href="/about" data-pm-nav="about">
-      <span class="material-symbols-outlined" aria-hidden="true">info</span>
-      <span>About</span>
-    </a>
-    <a href="/privacy" data-pm-nav="privacy">
-      <span class="material-symbols-outlined" aria-hidden="true">privacy_tip</span>
-      <span>Privacy</span>
     </a>
     <a href="/donate" data-pm-nav="donate">
       <span class="material-symbols-outlined" aria-hidden="true">volunteer_activism</span>
@@ -24,10 +13,37 @@
       <span class="material-symbols-outlined" aria-hidden="true">article</span>
       <span>News</span>
     </a>
-    <a href="/guides/" data-pm-nav="guides">
-      <span class="material-symbols-outlined" aria-hidden="true">school</span>
-      <span>Guides</span>
-    </a>
+
+    <!-- Secondary Navigation (Hidden by default) -->
+    <div class="secondary-nav" id="secondaryNav">
+      <a href="/faq" data-pm-nav="faq">
+        <span class="material-symbols-outlined" aria-hidden="true">help</span>
+        <span>FAQ</span>
+      </a>
+      <a href="/about" data-pm-nav="about">
+        <span class="material-symbols-outlined" aria-hidden="true">info</span>
+        <span>About</span>
+      </a>
+      <a href="/privacy" data-pm-nav="privacy">
+        <span class="material-symbols-outlined" aria-hidden="true">privacy_tip</span>
+        <span>Privacy</span>
+      </a>
+      <a href="/guides/" data-pm-nav="guides">
+        <span class="material-symbols-outlined" aria-hidden="true">school</span>
+        <span>Guides</span>
+      </a>
+    </div>
+
+    <!-- More Button -->
+    <button
+      id="moreMenuBtn"
+      class="more-menu-btn"
+      aria-expanded="false"
+      aria-label="Show more navigation options"
+      onclick="toggleSecondaryNav()"
+    >
+      <span class="material-symbols-outlined menu-icon" aria-hidden="true">more_vert</span>
+    </button>
   </nav>
   <div class="sidebar-actions">
     <button id="install-pwa-btn" data-install-pwa-btn class="hidden" aria-label="Install App">
@@ -36,3 +52,45 @@
     </button>
   </div>
 </aside>
+
+<script>
+// Toggle secondary navigation
+function toggleSecondaryNav() {
+  const secondaryNav = document.getElementById('secondaryNav');
+  const moreBtn = document.getElementById('moreMenuBtn');
+  const isExpanded = moreBtn.getAttribute('aria-expanded') === 'true';
+
+  // Toggle state
+  moreBtn.setAttribute('aria-expanded', !isExpanded);
+
+  // Toggle visibility with animation
+  if (isExpanded) {
+    secondaryNav.style.maxHeight = '0px';
+    secondaryNav.style.opacity = '0';
+  } else {
+    secondaryNav.style.maxHeight = secondaryNav.scrollHeight + 'px';
+    secondaryNav.style.opacity = '1';
+  }
+
+  // Save preference to localStorage
+  localStorage.setItem('sidebarNavExpanded', !isExpanded);
+}
+
+// Initialize on page load
+document.addEventListener('DOMContentLoaded', function() {
+  const secondaryNav = document.getElementById('secondaryNav');
+  const moreBtn = document.getElementById('moreMenuBtn');
+
+  // Check saved preference
+  const isExpanded = localStorage.getItem('sidebarNavExpanded') === 'true';
+
+  if (isExpanded) {
+    moreBtn.setAttribute('aria-expanded', 'true');
+    secondaryNav.style.maxHeight = secondaryNav.scrollHeight + 'px';
+    secondaryNav.style.opacity = '1';
+  } else {
+    secondaryNav.style.maxHeight = '0px';
+    secondaryNav.style.opacity = '0';
+  }
+});
+</script>

@@ -56,7 +56,8 @@ function normalizeItem(rssItem) {
     publishedAt: rssItem.pubDate || rssItem.published || new Date().toISOString(),
     author: rssItem.author || rssItem.creator || null,
     description: rssItem.description || rssItem.contentSnippet || rssItem.summary || null,
-    content: rssItem.content || rssItem["content:encoded"] || rssItem.description || null
+    content: rssItem.content || rssItem["content:encoded"] || rssItem.description || null,
+    image: extractImageFromRSS(rssItem)
   };
 }
 
@@ -64,6 +65,103 @@ const KEYWORDS = (process.env.NEWS_KEYWORDS || "password,breach,authentication,c
   .toLowerCase()
   .split(",")
   .map((k) => k.trim());
+
+function extractImageFromRSS(rssItem) {
+  // Try to extract image from various RSS feed formats
+
+  // 1. Check for enclosure (media)
+  if (rssItem.enclosure && rssItem.enclosure.url) {
+    const url = rssItem.enclosure.url;
+    if (isValidImageUrl(url)) {
+      return url;
+    }
+  }
+
+  // 2. Check for media:content (RSS Media RSS)
+  if (rssItem['media:content'] && rssItem['media:content'].url) {
+    const url = rssItem['media:content'].url;
+    if (isValidImageUrl(url)) {
+      return url;
+    }
+  }
+
+  // 3. Check for media:thumbnail
+  if (rssItem['media:thumbnail'] && rssItem['media:thumbnail'].url) {
+    const url = rssItem['media:thumbnail'].url;
+    if (isValidImageUrl(url)) {
+      return url;
+    }
+  }
+
+  // 4. Check for content:encoded and extract first img
+  if (rssItem['content:encoded']) {
+    const imgMatches = rssItem['content:encoded'].match(/<img\s+[^>]*src=["']([^"']+)["'][^>]*>/gi);
+    if (imgMatches) {
+      for (const imgTag of imgMatches) {
+        const url = imgTag.match(/src=["']([^"']+)["']/i)?.[1];
+        if (url && isValidImageUrl(url)) {
+          return url;
+        }
+      }
+    }
+  }
+
+  // 5. Check for regular content and extract first img
+  if (rssItem.content) {
+    const imgMatches = rssItem.content.match(/<img\s+[^>]*src=["']([^"']+)["'][^>]*>/gi);
+    if (imgMatches) {
+      for (const imgTag of imgMatches) {
+        const url = imgTag.match(/src=["']([^"']+)["']/i)?.[1];
+        if (url && isValidImageUrl(url)) {
+          return url;
+        }
+      }
+    }
+  }
+
+  // 6. Check for thumbnail element
+  if (rssItem.thumbnail) {
+    const url = rssItem.thumbnail;
+    if (isValidImageUrl(url)) {
+      return url;
+    }
+  }
+
+  // 7. Check for image element
+  if (rssItem.image) {
+    const url = rssItem.image;
+    if (isValidImageUrl(url)) {
+      return url;
+    }
+  }
+
+  // No image found
+  return null;
+}
+
+function isValidImageUrl(url) {
+  if (!url || typeof url !== "string") return false;
+
+  try {
+    new URL(url);
+  } catch {
+    return false;
+  }
+
+  const imageExtensions = ['.jpg', '.jpeg', '.png', '.gif', '.webp', '.bmp', '.svg'];
+  const lowerUrl = url.toLowerCase();
+
+  if (url.startsWith("data:") || !url.startsWith("http")) {
+    return false;
+  }
+
+  const hasImageExtension = imageExtensions.some(ext => lowerUrl.endsWith(ext));
+  if (!hasImageExtension) {
+    return false;
+  }
+
+  return true;
+}
 
 function keywordMatches(item) {
   const textToSearch = [item.title || "", item.description || "", item.content || ""].join(" ").toLowerCase();
@@ -126,12 +224,12 @@ async function buildArticleHtml(item) {
   const slug = slugify(item.title).trim();
   const filename = `${publishDateYMD}-${slug}-${hash}.html`.trim();
 
-  const description = (item.summaryContent || item.description || item.title)
+  const description = (item.description || item.title)
     .replace(/<[^>]*>/g, "")
     .substring(0, 160)
     .replace(/\s+$/, "");
 
-  let bodyHtml = item.summaryContent || item.content || item.description || "";
+  let bodyHtml = item.content || item.description || "";
   if (!bodyHtml.includes("<p>")) {
     bodyHtml = `<p>${bodyHtml}</p>`;
   }
@@ -158,7 +256,7 @@ async function buildArticleHtml(item) {
     <meta property="og:url" content="https://passwordmonkey.org/news/${filename}">
     <meta property="og:title" content="${item.title}">
     <meta property="og:description" content="${description}">
-    <meta property="og:image" content="https://passwordmonkey.org/images/og-image.png">
+    <meta property="og:image" content="${item.image || 'https://passwordmonkey.org/images/og-image.png'}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="PasswordMonkey">
@@ -171,7 +269,7 @@ async function buildArticleHtml(item) {
     <meta name="twitter:url" content="https://passwordmonkey.org/news/${filename}">
     <meta name="twitter:title" content="${item.title}">
     <meta name="twitter:description" content="${description}">
-    <meta name="twitter:image" content="https://passwordmonkey.org/images/og-image.png">
+    <meta name="twitter:image" content="${item.image || 'https://passwordmonkey.org/images/og-image.png'}">
 
     <!-- Additional SEO Meta Tags -->
     <meta name="theme-color" content="#42b8ff">
@@ -211,7 +309,7 @@ async function buildArticleHtml(item) {
         },
         "image": {
             "@type": "ImageObject",
-            "url": "https://passwordmonkey.org/images/og-image.png",
+            "url": "${item.image || 'https://passwordmonkey.org/images/og-image.png'}",
             "width": 1200,
             "height": 630
         },

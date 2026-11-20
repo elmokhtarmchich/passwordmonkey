@@ -1,0 +1,109 @@
+<!-- Background overlay -->
+<div class="overlay" id="overlay"></div>
+
+<div class="more-menu" id="moreMenu">
+    <div class="more-header">
+        <span>More</span>
+        <button class="more-close" id="closeMore"
+                aria-label="Close menu">×</button>
+    </div>
+    <div class="more-grid" id="moreGrid"></div>
+</div>
+
+<nav class="bottom-nav" id="bottomNav"
+     aria-label="Main navigation"></nav>
+
+<script>
+// Configure all destinations here.
+// First 3 remain visible. The rest go into More.
+
+const pages = [
+    {name:"Home", icon:"home", url:"/"},
+    {name:"News", icon:"article", url:"/news/"},
+    {name:"Donate", icon:"volunteer_activism", url:"/donate"},
+    {name:"FAQ", icon:"help", url:"/faq"},
+    {name:"About", icon:"info", url:"/about"},
+    {name:"Privacy", icon:"privacy_tip", url:"/privacy"},
+    {name:"Guides", icon:"school", url:"/guides/"}
+];
+
+const nav = document.getElementById('bottomNav');
+const grid = document.getElementById('moreGrid');
+const menu = document.getElementById('moreMenu');
+const overlay = document.getElementById('overlay');
+
+let activePage = pages[0].name;
+
+function selectPage(page) {
+    activePage = page.name;
+    menu.classList.remove('open');
+    overlay.classList.remove('open');
+    render();
+}
+
+function render() {
+    nav.innerHTML = '';
+
+    // First three main buttons
+    pages.slice(0, 3).forEach(page => {
+        const button = document.createElement('a');
+        button.href = page.url;
+        button.className = 'nav-item' +
+            (activePage === page.name ? ' active' : '');
+        button.innerHTML = `<span class="material-symbols-outlined" aria-hidden="true">${page.icon}</span><span>${page.name}</span>`;
+
+        button.addEventListener('click', e => {
+            e.preventDefault();
+            selectPage(page);
+            history.replaceState(null, '', page.url);
+        });
+
+        nav.appendChild(button);
+    });
+
+    // More button
+    const more = document.createElement('button');
+    more.className = 'nav-item' +
+        (pages.slice(3).some(p => p.name === activePage) ? ' active' : '');
+    more.innerHTML = `<span class="material-symbols-outlined" aria-hidden="true">more_vert</span><span>More</span>`;
+
+    more.addEventListener('click', toggleMenu);
+    nav.appendChild(more);
+
+    // Remaining destinations
+    grid.innerHTML = '';
+
+    pages.slice(3).forEach(page => {
+        const button = document.createElement('button');
+        button.className = 'more-item' +
+            (activePage === page.name ? ' active' : '');
+        button.innerHTML = `<span class="material-symbols-outlined" aria-hidden="true">${page.icon}</span><span>${page.name}</span>`;
+
+        button.addEventListener('click', () => {
+            selectPage(page);
+            history.replaceState(null, '', page.url);
+        });
+
+        grid.appendChild(button);
+    });
+}
+
+function toggleMenu() {
+    menu.classList.toggle('open');
+    overlay.classList.toggle('open');
+}
+
+document.getElementById('closeMore')
+    .addEventListener('click', toggleMenu);
+
+overlay.addEventListener('click', toggleMenu);
+
+document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+        menu.classList.remove('open');
+        overlay.classList.remove('open');
+    }
+});
+
+render();
+</script>

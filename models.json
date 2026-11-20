@@ -1,0 +1,67 @@
+{
+  "models": {
+    "claude": {
+      "models": [
+        "claude-3.5-sonnet-20241022",
+        "claude-3.5-haiku-20241022",
+        "claude-3-opus-20240229",
+        "claude-3-sonnet-20240229",
+        "claude-3-haiku-20240307"
+      ],
+      "default": "claude-3.5-sonnet-20241022"
+    },
+    "glm": {
+      "models": [
+        "glm-4.5-flash",
+        "glm-4.6V-flash",
+        "glm-4"
+      ],
+      "default": "glm-4.5-flash"
+    },
+    "anthropic": {
+      "models": [
+        "claude-3.5-sonnet-20241022",
+        "claude-3.5-haiku-20241022",
+        "claude-3-opus-20240229",
+        "claude-3-sonnet-20240229",
+        "claude-3-haiku-20240307"
+      ],
+      "default": "claude-3.5-sonnet-20241022"
+    }
+  },
+  "modelProviders": {
+    "claude": {
+      "name": "Claude",
+      "baseUrl": "https://api.anthropic.com",
+      "apiKey": "${CLAUDE_API_KEY}",
+      "enabled": true
+    },
+    "glm": {
+      "name": "GLM",
+      "baseUrl": "https://open.bigmodel.cn",
+      "apiKey": "${GLM_API_KEY}",
+      "enabled": true
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "baseUrl": "https://api.anthropic.com",
+      "apiKey": "${ANTHROPIC_API_KEY}",
+      "enabled": true
+    }
+  },
+  "modelSettings": {
+    "temperature": 0.7,
+    "maxTokens": 4096,
+    "topP": 1.0,
+    "topK": 0,
+    "presencePenalty": 0,
+    "frequencyPenalty": 0
+  },
+  "recommendedModels": {
+    "generalPurpose": "glm-4.5-flash",
+    "creative": "claude-3-opus-20240229",
+    "fast": "claude-3-haiku-20240307",
+    "code": "glm-4.6V-flash",
+    "analysis": "claude-3.5-sonnet-20241022"
+  }
+}
