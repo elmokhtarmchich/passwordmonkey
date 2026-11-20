@@ -1310,6 +1310,326 @@
       "source": "darkreading.com",
       "title": "Attackers in Binance Breach Targeted Known Weakness, Missing Controls",
       "description": "Blockchain complexities, such as attacker-deployed sweepers, hobble security controls designed to limit the damage of an exchange compromise."
+    },
+    "2026-11-20-hackers-exploit-critical-cisco-expressway-flaw-breach-four-devices-and-reach-internal-network-c99f55.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "thehackernews.com",
+      "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
+      "description": "Threat actors have been observed exploiting a recently disclosed critical security flaw in Cisco Expressway to breach a Russian organization shortly after the public release of a proof-of-concept (PoC) exploit.\n\nThe activity involves the exploitation of CVE-2026-76466 (CVSS score: 9.8), a vulnerability that could allow an unauthenticated, remote attacker with network access to a Cisco Expressway"
+    },
+    "2026-11-20-china-linked-hackers-exploit-critical-vmware-vcenter-zero-day-to-gain-admin-access-and-steal-data-209921.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "thehackernews.com",
+      "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
+      "description": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026.\n\nThe vulnerability, tracked as CVE-2026-123890 (CVSS score: 9.8), is a case of authentication bypass in the VMware Directory Service that could be exploited to gain unauthorized"
+    },
+    "2026-11-19-critical-vmware-vcenter-zero-day-flaw-lets-network-attackers-bypass-authentication-63edce.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-19",
+      "source": "thehackernews.com",
+      "title": "Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication",
+      "description": "A critical flaw in VMware vCenter lets an attacker with network access bypass authentication and gain unauthorized access to the system, Broadcom, which owns VMware, said in an advisory published today.\n\nFixed versions are out for all supported branches, and the company lists no workaround. vCenter is the central console for managing an organization's ESX hosts and virtual machines.\n\nThe"
+    },
+    "2026-11-19-everything-is-a-web-application-including-your-firewall-79fb71.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-19",
+      "source": "thehackernews.com",
+      "title": "Everything Is a Web Application, Including Your Firewall",
+      "description": "One of the early targets of PHP2Shell exploitation was the firewall. On October 28, Palo Alto Networks confirmed that attackers were exploiting the two PHP vulnerabilities, CVE-2026-109618 and CVE-2026-109619, against PAN-OS management interfaces exposed to the internet. Both flaws let anyone execute code on the web server without authentication. The disclosure itself went a little wrong."
+    },
+    "2026-11-19-hackers-breach-n-able-cloud-server-disrupting-email-security-management-across-3-regions-6ebe39.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-19",
+      "source": "thehackernews.com",
+      "title": "Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions",
+      "description": "N-able on Wednesday disclosed that unknown threat actors gained unauthorized access to one of the servers in the Mail Assure and Spam Experts Hosted Cloud, causing it to disable management interfaces and APIs.\n\n\"We have taken steps to mitigate the threat and are continuing to harden our services to reduce the risk of recurrence,\" N-able said.\n\n\"The investigation is ongoing, but at this time we"
+    },
+    "2026-11-19-cisa-warns-of-4-exploited-flaws-linked-to-ransomware-cryptomining-and-llmjacking-attacks-dd7165.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-19",
+      "source": "thehackernews.com",
+      "title": "CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Synology DiskStation Manager (DSM), BerriAI LiteLLM, Apache Axis, and Vanderbilt University Research Electronic Data Capture (REDCap) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -"
+    },
+    "2026-11-18-critical-apache-roller-rce-flaw-under-active-exploitation-no-authentication-required-6ec0dc.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-18",
+      "source": "thehackernews.com",
+      "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
+      "description": "A critical security flaw in Apache Roller, an open-source, Java-based blogging platform, has come under active exploitation in the wild, according to the Apache Software Foundation (ASF)\n\nThe vulnerability, tracked as CVE-2026-129448 (CVSS score: 9.8), is a case of unauthenticated deserialization in the XML-RPC endpoint that could lead to remote code execution.\n\n\"Deserialization of Untrusted"
+    },
+    "2026-11-18-hackers-exploiting-critical-puppet-rce-flaw-affecting-enterprise-management-servers-eeab18.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-18",
+      "source": "thehackernews.com",
+      "title": "Hackers Exploiting Critical Puppet RCE Flaw Affecting Enterprise Management Servers",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical security flaw impacting Perforce Puppet, an enterprise infrastructure-as-code (IaC) and configuration management platform, to its Known Exploited Vulnerabilities (KEV) catalog, citing reports of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-115731 (CVSS score: 9.4), is a case of"
+    },
+    "2026-11-18-cisa-urges-immediate-patching-of-java4shell-flaw-that-could-allow-remote-code-execution-e73903.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-18",
+      "source": "thehackernews.com",
+      "title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has urged organizations to immediately patch a newly disclosed critical security flaw impacting Oracle Java.\n\nThe flaw, tracked as CVE-2026-114938 (CVSS score: 8.1), refers to a case of out-of-bounds write that can lead to denial-of-service (DoS) or remote code execution under certain conditions.\n\n\"This critical memory-corruption"
+    },
+    "2026-11-18-russian-cold-relic-hackers-use-stolen-google-workspace-data-to-breach-second-us-organization-4816a5.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-18",
+      "source": "thehackernews.com",
+      "title": "Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization",
+      "description": "The Russia-linked cyber espionage group known as Cold Relic (formerly COLDRIVER and UNC4057) has been observed weaponizing a single cloud compromise into a launchpad for a series of linked intrusions resulting in third-party compromise.\n\nGoogle's Mandiant and Threat Intelligence Group (GTIG) said it investigated a 2026 compromise at a U.S.-based organization in which the adversary leveraged"
+    },
+    "2026-11-17-oracle-to-patch-11-java-flaws-today-as-critical-openjdk-rce-cve-2026-114938-report-emerges-e5492f.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-17",
+      "source": "thehackernews.com",
+      "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
+      "description": "Oracle is preparing to release security patches for 11 vulnerabilities in Java SE on Tuesday, November 17, 2026, all of which may be exploited remotely without authentication, as separate reports warn of a potentially critical remote code execution (RCE) flaw affecting OpenJDK.\n\nThe 11 vulnerabilities carry a maximum CVSS 3.1 severity score of 8.1, according to Oracle's advance security notice."
+    },
+    "2026-11-17-new-gitdoor-and-graphdoor-backdoors-turn-github-and-sharepoint-into-covert-c2-channels-1f9af5.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-17",
+      "source": "thehackernews.com",
+      "title": "New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels",
+      "description": "Government sectors in Asia and Africa have been targeted by an active cyber intrusion campaign that delivers to previously undocumented backdoors that leverage legitimate services like Microsoft SharePoint and GitHub for command‑and‑control (C2).\n\nThe activity has been codenamed Operation ShadowCloud by Kaspersky. The Russian cybersecurity company said it identified the campaign in early 2026."
+    },
+    "2026-11-16-weekly-recap-n-able-0-days-windows-0-days-chrome-0-days-fridge-0-days-and-more-bad-days-e021b9.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-16",
+      "source": "thehackernews.com",
+      "title": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
+      "description": "A default password opened doors it never should have. A trusted update delivered malware. Even a security feature became a way to break in. Different stories, same problem: the things meant to protect us aren't always doing their job.\n\nMeanwhile, AI is making bug hunting faster, old flaws are still paying off, and attackers keep finding easy ways in. Some attacks take real skill. Others barely"
+    },
+    "2026-11-16-six-unpatched-danfoss-refrigeration-controller-flaws-could-allow-remote-takeover-without-login-a989c6.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-16",
+      "source": "thehackernews.com",
+      "title": "Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login",
+      "description": "Six flaws in Danfoss AK-SM800A refrigeration controllers could let a remote attacker take over a controller without logging in, Dutch security consultancy Midnight Blue said earlier this week.\n\nNo patch is available, and the researchers say the newest firmware, version 5.4.0, does not fix the flaws.\n\nGovernment cybersecurity agencies in Belgium, Ireland and Germany told operators this week to"
+    },
+    "2026-11-16-retadup-worm-resurfaces-7-years-after-takedown-to-spread-coffeeloader-malware-c4086d.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-16",
+      "source": "thehackernews.com",
+      "title": "Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware",
+      "description": "Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines.\n\n\"On launch, the NSIS-based installer executable dropped a file named '7z.dll' into a temporary directory and ran it through rundll32.exe,\" Kaspersky said in an analysis published today.\n\n\"The '7z.dll' file was a patched version of the"
+    },
+    "2026-11-15-cursor-says-stolen-fireworks-ai-key-led-to-trojanized-claude-code-extension-incident-d5585d.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-15",
+      "source": "thehackernews.com",
+      "title": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
+      "description": "The compromise of Anthropic's official Claude Code extension on Cursor's extension marketplace was the result of the theft of an access key that was exposed in the wake of a breach targeting Fireworks AI.\n\n\"An attacker obtained an access key we had issued to Fireworks,\" Cursor said in a Friday update. \"The key was exposed by Fireworks, and the attacker used it to copy data from a read-only"
+    },
+    "2026-11-14-attackers-exploit-unrealircd-flaw-that-enables-server-level-command-injection-e577b8.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-14",
+      "source": "thehackernews.com",
+      "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added a high-severity security flaw impacting UnrealIRCd, an open-source Internet Relay Chat (IRC) server, to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-114713 (CVSS score: 8.6), is a case of improper neutralization of delimiters"
+    },
+    "2026-11-20-sbc-medical-group-data-breach-impacts-over-2-million-e49868.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "securityweek.com",
+      "title": "SBC Medical Group Data Breach Impacts Over 2 Million",
+      "description": "Threat actors accessed databases containing customer information associated with clinics in Japan.\nThe post SBC Medical Group Data Breach Impacts Over 2 Million appeared first on SecurityWeek."
+    },
+    "2026-11-20-european-commission-confirms-ai-assisted-cyberattack-disrupted-services-db2cfe.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "securityweek.com",
+      "title": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
+      "description": "The Commission took certain services offline to contain the incident, but it has no evidence of a data breach.\nThe post European Commission Confirms AI-Assisted Cyberattack Disrupted Services appeared first on SecurityWeek."
+    },
+    "2026-11-19-newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt-34247d.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-19",
+      "source": "securityweek.com",
+      "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
+      "description": "Google says a China-linked espionage group exploited a critical VMware vCenter authentication bypass before Broadcom released a patch.\nThe post Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT appeared first on SecurityWeek."
+    },
+    "2026-11-20-vendor-data-breach-exposes-chase-visa-mastercard-customer-info-c3a9fb.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "bleepingcomputer.com",
+      "title": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
+      "description": "J.P. Morgan Chase warned it suffered a data breach after a cyberattack at a third-party service provider exposed customers' personal information and marketing data. [...]"
+    },
+    "2026-11-20-still-tracking-company-passwords-in-spreadsheets-youre-flying-blind-8991c2.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "bleepingcomputer.com",
+      "title": "Still tracking company passwords in spreadsheets? You’re flying blind.",
+      "description": "Tracking company passwords in spreadsheets can leave IT administrators unaware of weak, reused, or compromised credentials stored and shared outside approved systems. NordPass explains how centralized password management can improve credential visibility, identify security risks, and simplify secure password sharing. [...]"
+    },
+    "2026-11-20-n-able-says-recent-security-breach-led-to-major-service-outage-631767.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "bleepingcomputer.com",
+      "title": "N-able says recent security breach led to major service outage",
+      "description": "N-able says attackers who breached one of its servers have caused a major outage affecting Mail Assure and SpamExperts Hosted Cloud services worldwide. [...]"
+    },
+    "2026-11-20-f5-releases-emergency-patches-for-critical-big-ip-rce-flaws-6008bb.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "bleepingcomputer.com",
+      "title": "F5 releases emergency patches for critical BIG-IP RCE flaws",
+      "description": "US cybersecurity company F5 warned customers to patch five critical BIG-IP vulnerabilities that attackers can exploit to trigger denial-of-service (DoS) or gain remote code execution. [...]"
+    },
+    "2026-11-20-vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september-15f220.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-20",
+      "source": "bleepingcomputer.com",
+      "title": "VMware patches vCenter zero-day exploited in attacks since September",
+      "description": "Broadcom has released security updates to fix a critical VMware vCenter Server authentication bypass vulnerability that Chinese-linked hackers have exploited in zero-day attacks since September 2026. [...]"
+    },
+    "2026-11-19-hackers-steal-data-of-16-million-sbc-medical-group-customers-f23484.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-19",
+      "source": "bleepingcomputer.com",
+      "title": "Hackers steal data of 1.6 million SBC Medical Group customers",
+      "description": "SBC Medical Group has warned in a filing with the U.S. Securities and Exchange Commission (SEC) that two cybersecurity incidents exposed sensitive customer and employee information, including personal data belonging to 1.6 million people. [...]"
+    },
+    "2026-11-19-transport-for-london-breach-exposes-265000-oyster-card-users-data-37781c.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-19",
+      "source": "bleepingcomputer.com",
+      "title": "Transport for London breach exposes 265,000 Oyster card users' data",
+      "description": "Transport for London (TfL) has announced that around 265,000 Oyster photocard customers may have had their account details exposed in a data breach. [...]"
+    },
+    "2026-11-19-five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft-eb3824.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-19",
+      "source": "bleepingcomputer.com",
+      "title": "Five warning signs of ransomware breach before encryption or data theft",
+      "description": "Ransomware attacks often involve credential theft, lateral movement, and attempts to disable security controls long before encryption begins. Acronis examines five warning signs that can help defenders detect intrusions earlier, contain malicious activity, and protect critical systems and backups. [...]"
+    },
+    "2026-10-10-fbi-arrests-executive-at-ransomware-negotiation-firm-9d4120.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-10-10",
+      "source": "krebsonsecurity.com",
+      "title": "FBI Arrests Executive at Ransomware Negotiation Firm",
+      "description": "Agents with the Federal Bureau of Investigation (FBI) on Thursday arrested the co-founder of a Canadian cybersecurity firm in connection with an investigation into the ShinyHunters hacking group that recently relieved the FBI of sensitive data on thousands of agents, multiple sources tell KrebsOnSecurity."
+    },
+    "2026-11-18-russias-cold-relic-apt-turns-one-cloud-breach-into-another-597438.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-18",
+      "source": "darkreading.com",
+      "title": "Russia's Cold Relic APT Turns One Cloud Breach Into Another",
+      "description": "The state-sponsored threat group is using data stolen from one victim to target others via convincing impersonations and social engineering attacks."
+    },
+    "2026-11-18-major-brazilian-signature-apps-enable-rce-amp-fraud-4a9973.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-18",
+      "source": "darkreading.com",
+      "title": "Major Brazilian Signature Apps Enable RCE &amp; Fraud",
+      "description": "Government-sanctioned authentication middleware is used for exceptionally important legal documents, yet it's often rife with RCE bugs."
+    },
+    "2026-11-17-cursor-traces-malicious-claude-code-extensions-to-third-party-breach-a27a6a.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-17",
+      "source": "darkreading.com",
+      "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
+      "description": "A compromised key issued to AI infrastructure provider Fireworks was used by threat actors to access Cursor data and credentials."
+    },
+    "2026-11-16-china-nexus-actors-breach-10-organizations-in-ai-driven-attacks-cb6245.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-16",
+      "source": "darkreading.com",
+      "title": "China-Nexus Actors Breach 10 Organizations in AI-Driven Attacks",
+      "description": "Attackers used Cairn once again in autonomous attacks that targeted advanced manufacturing and defense sectors, as well as civil and human rights organizations."
+    },
+    "2026-11-13-attackers-in-binance-breach-targeted-known-weakness-missing-controls-43f14c.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-13",
+      "source": "darkreading.com",
+      "title": "Attackers in Binance Breach Targeted Known Weakness, Missing Controls",
+      "description": "Blockchain complexities, such as attacker-deployed sweepers, hobble security controls designed to limit the damage of an exchange compromise."
+    },
+    "2026-11-12-japan-pushes-emergency-funding-for-cybersecurity-as-ai-assisted-breaches-rise-9a08fb.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-12",
+      "source": "darkreading.com",
+      "title": "Japan Pushes Emergency Funding for Cybersecurity as AI-Assisted Breaches Rise",
+      "description": "The package adds public-private cyber responders, an AI-focused team run by the economic ministry, and more leeway to use the government's new active cyber-defense powers."
+    },
+    "2026-11-10-checkmarx-appoints-kobi-sivilya-as-chief-information-security-officer-b004ff.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-10",
+      "source": "darkreading.com",
+      "title": "Checkmarx Appoints Kobi Sivilya as Chief Information Security Officer",
+      "description": "Sivilya brings deep cybersecurity and technology leadership to Checkmarx as AI transforms software development."
+    },
+    "2026-11-10-ai-makes-reverse-engineering-mainstream-software-amp-malware-far-easier-3928e1.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-10",
+      "source": "darkreading.com",
+      "title": "AI Makes Reverse Engineering Mainstream Software &amp; Malware Far Easier",
+      "description": "Researchers unpacked, mapped, and recreated complex software and the Turla malware, raising opportunities and concerns for organizations and cybersecurity analysts."
+    },
+    "2026-11-09-black-hat-india-2026-makes-a-landmark-debut-in-bengaluru-bringing-the-global-cybersecurity-community-to-india-97eefd.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2026-11-09",
+      "source": "darkreading.com",
+      "title": "Black Hat India 2026 Makes a Landmark Debut in Bengaluru, Bringing the Global Cybersecurity Community to India",
+      "description": "Inaugural edition by Informa Markets in India brings together leading researchers, security practitioners and industry decision makers for four days of cutting-edge research, technical exchange and strategic dialogue."
+    },
+    "2022-08-29-tentacles-of-0ktapus-threat-group-victimize-130-firms-b4e51b.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2022-08-29",
+      "source": "threatpost.com",
+      "title": "Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms",
+      "description": "Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system."
+    },
+    "2023-04-04-micron-technology-china-probes-us-chip-maker-for-cybersecurity-risks-as-tech-tension-escalates-7ffbfa.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-20T17:13:18.923Z",
+      "published": "2023-04-04",
+      "source": "cnn.com",
+      "title": "Micron Technology: China probes US chip maker for cybersecurity risks as tech tension escalates",
+      "description": "China has launched a cybersecurity probe into Micron Technology, one of America's largest memory chip makers, in apparent retaliation after US allies in Asia and Europe announced new restrictions on the sale of key technology to Beijing."
     }
   }
 }
