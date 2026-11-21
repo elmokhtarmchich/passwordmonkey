@@ -1646,6 +1646,14 @@
       "source": "engadget.com",
       "title": "The Trump administration has replaced its cybersecurity chief",
       "description": "The White House has replaced cybersecurity chief Sean Cairncross with the Pentagon's Kirsten Davies."
+    },
+    "2026-11-21-hackers-exploit-critical-vmware-cisco-and-apache-flaws-as-espionage-attacks-emerge-552b60.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-21T13:55:32.702Z",
+      "published": "2026-11-21",
+      "source": "thehackernews.com",
+      "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities (KEV), citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-129448 (CVSS score: 9.8) - A deserialization of untrusted data vulnerability in"
     }
   }
 }
