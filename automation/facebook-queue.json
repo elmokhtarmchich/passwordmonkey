@@ -1694,6 +1694,30 @@
       "source": "thehackernews.com",
       "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
       "description": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week.\n\nSome of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored.\n\nOpenRouter, a gateway that routes customers' AI requests to a pool of"
+    },
+    "2026-11-22-cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach-c75a4d.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-22T22:59:23.545Z",
+      "published": "2026-11-22",
+      "source": "bleepingcomputer.com",
+      "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
+      "description": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]"
+    },
+    "2026-11-22-we-havent-seen-the-last-of-the-major-tech-outages-7d27ff.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-22T22:59:23.545Z",
+      "published": "2026-11-22",
+      "source": "theverge.com",
+      "title": "We haven’t seen the last of the major tech outages",
+      "description": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come. Director of National Intelligence Jay Clayton told CNN:\n\"The American people should be prepared for a great deal of investment in upgrading our systems; they should be prepared for investment in cybersecurity, and they should be prepared that any time there is a step change in technology, a step change in both compute and applications, there will be bumps in the road.\"\nMicrosoft President Brad Smith issued a  …\nRead the full story at The Verge."
+    },
+    "2026-11-22-how-secure-is-your-password-heres-how-to-test-it-c659db.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-22T22:59:23.545Z",
+      "published": "2026-11-22",
+      "source": "engadget.com",
+      "title": "How Secure Is Your Password? Here's How To Test It",
+      "description": "Find out which common password habits leave your accounts exposed, from keyboard patterns to reused logins, and what a truly secure password needs to include."
     }
   }
 }
