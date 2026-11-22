@@ -25,6 +25,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-21-rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets-1fa387.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-20-bazuka-android-malware-uses-fake-screen-overlays-to-hide-credential-theft-and-device-control-0b4042.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>

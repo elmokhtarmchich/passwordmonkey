@@ -4,7 +4,7 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Sat, 21 Nov 2026 22:36:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 04:10:30 GMT</lastBuildDate>
     <item>
       <title>Can Anthropic afford to put safety first? | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-21-can-anthropic-afford-to-put-safety-first-329871.html</link>
@@ -28,6 +28,12 @@
       <link>https://passwordmonkey.org/news/2026-11-21-microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data-cd00c3.html</link>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <description>Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthor</description>
+    </item>
+    <item>
+      <title>Rackspace Spot breach let hackers access customer Kubernetes secrets | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-21-rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets-1fa387.html</link>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads</description>
     </item>
     <item>
       <title>Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control | Password Monkey</title>
