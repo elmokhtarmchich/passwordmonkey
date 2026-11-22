@@ -1678,6 +1678,14 @@
       "source": "aljazeera.com",
       "title": "FBI national crime database suffers suspected breach: Reports",
       "description": "The reported hacking is the latest in ​a string of breaches and outages affecting the US government."
+    },
+    "2026-11-21-rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets-1fa387.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-22T04:10:28.443Z",
+      "published": "2026-11-21",
+      "source": "bleepingcomputer.com",
+      "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+      "description": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]"
     }
   }
 }
