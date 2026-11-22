@@ -4,7 +4,13 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Sun, 22 Nov 2026 04:10:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 13:48:26 GMT</lastBuildDate>
+    <item>
+      <title>OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-22-openrouter-drops-3-providers-after-researchers-catch-months-of-prompt-theft-at-ai-hosting-firms-6d087c.html</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity c</description>
+    </item>
     <item>
       <title>Can Anthropic afford to put safety first? | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-21-can-anthropic-afford-to-put-safety-first-329871.html</link>
