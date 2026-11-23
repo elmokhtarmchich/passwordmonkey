@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-23-cisa-flags-critical-cisco-rce-flaw-as-actively-exploited-in-attacks-a3400f.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-23-hackers-exploit-critical-aspnet-anti-csrf-library-flaw-allowing-unauthenticated-rce-659149.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-23-n-able-discloses-critical-mail-assure-vulnerability-found-during-breach-investigation-89ef72.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-23-weekly-recap-vmware-0-day-java4shell-nginx2root-ruby2shell-and-a-whole-lot-of-shell-trouble-a75fd3.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-22-cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach-c75a4d.html</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>

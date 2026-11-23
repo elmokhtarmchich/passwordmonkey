@@ -4,7 +4,31 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Mon, 23 Nov 2026 04:51:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 16:54:44 GMT</lastBuildDate>
+    <item>
+      <title>CISA flags critical Cisco RCE flaw as actively exploited in attacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-cisa-flags-critical-cisco-rce-flaw-as-actively-exploited-in-attacks-a3400f.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expre</description>
+    </item>
+    <item>
+      <title>Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-hackers-exploit-critical-aspnet-anti-csrf-library-flaw-allowing-unauthenticated-rce-659149.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (</description>
+    </item>
+    <item>
+      <title>N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-n-able-discloses-critical-mail-assure-vulnerability-found-during-breach-investigation-89ef72.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service i</description>
+    </item>
+    <item>
+      <title>⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-weekly-recap-vmware-0-day-java4shell-nginx2root-ruby2shell-and-a-whole-lot-of-shell-trouble-a75fd3.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That</description>
+    </item>
     <item>
       <title>Cleverbridge warns hackers stole credit card numbers, CVVs in data breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-22-cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach-c75a4d.html</link>
