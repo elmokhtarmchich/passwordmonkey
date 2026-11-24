@@ -4,7 +4,65 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Tue, 24 Nov 2026 16:15:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 16:44:48 GMT</lastBuildDate>
+    <item>
+      <title>1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-15-million-impacted-by-data-breach-at-south-korean-electric-company-kepco-db7975.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Hackers stole personal information from the company’s customer portal and supplier relationship management platform.
+The post 1.5 Million Impacted by Data Breac</description>
+    </item>
+    <item>
+      <title>European Commission confirms data theft in EU Academy breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-european-commission-confirms-data-theft-in-eu-academy-breach-0ddde0.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The European Commission, the European Union</description>
+    </item>
+    <item>
+      <title>European Commission Uncovers Data Breach in Cyberattack Investigation | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-european-commission-uncovers-data-breach-in-cyberattack-investigation-313fcd.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October.
+The post European Commiss</description>
+    </item>
+    <item>
+      <title>Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-hackers-exploit-n-able-mailassure-flaw-while-ai-agents-exploit-monai-label-zero-day-d70285.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vu</description>
+    </item>
+    <item>
+      <title>McDonald&apos;s Japan data breach exposes customer location information | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-mcdonalds-japan-data-breach-exposes-customer-location-information-f24997.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>McDonald</description>
+    </item>
+    <item>
+      <title>Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine-7c1cc2.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations.
+The post Peninsula Energy Halts Tradi</description>
+    </item>
+    <item>
+      <title>VMware Updates Patch Critical ESX, vCenter Vulnerabilities | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-vmware-updates-patch-critical-esx-vcenter-vulnerabilities-cbd825.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The critical bugs include an authentication bypass in vCenter and flaws that could allow code execution on ESX hosts.
+The post VMware Updates Patch Critical ESX</description>
+    </item>
+    <item>
+      <title>VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-vmware-vcenter-hit-by-another-critical-98-rated-auth-bypass-flaw-after-zero-day-exploitation-aa014f.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug</description>
+    </item>
+    <item>
+      <title>WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A flaw in WHMCS</description>
+    </item>
     <item>
       <title>CISA flags critical Cisco RCE flaw as actively exploited in attacks | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-23-cisa-flags-critical-cisco-rce-flaw-as-actively-exploited-in-attacks-a3400f.html</link>
