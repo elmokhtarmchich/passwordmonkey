@@ -1774,6 +1774,78 @@
       "source": "darkreading.com",
       "title": "Industrial Serial Gateways Broadcast That They're Insecure",
       "description": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't."
+    },
+    "2026-11-24-vmware-vcenter-hit-by-another-critical-98-rated-auth-bypass-flaw-after-zero-day-exploitation-aa014f.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "thehackernews.com",
+      "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+      "description": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication.\n\nThe critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system. It resides in the VMware Directory Service (\"vmdir\").\n\n\"A malicious actor with"
+    },
+    "2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "thehackernews.com",
+      "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
+      "description": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed.\n\nThe company disclosed the SQL injection yesterday along with two other flaws that need a logged-in client, and released"
+    },
+    "2026-11-24-hackers-exploit-n-able-mailassure-flaw-while-ai-agents-exploit-monai-label-zero-day-d70285.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "thehackernews.com",
+      "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe critical vulnerabilities are listed below -\n\n\n  CVE-2026-134624 (CVSS score: 9.3) - A server-side request forgery (SSRF) vulnerability in N-able MailAssure's LDAP"
+    },
+    "2026-11-24-vmware-updates-patch-critical-esx-vcenter-vulnerabilities-cbd825.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "securityweek.com",
+      "title": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities",
+      "description": "The critical bugs include an authentication bypass in vCenter and flaws that could allow code execution on ESX hosts.\nThe post VMware Updates Patch Critical ESX, vCenter Vulnerabilities appeared first on SecurityWeek."
+    },
+    "2026-11-24-european-commission-uncovers-data-breach-in-cyberattack-investigation-313fcd.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "securityweek.com",
+      "title": "European Commission Uncovers Data Breach in Cyberattack Investigation",
+      "description": "Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October.\nThe post European Commission Uncovers Data Breach in Cyberattack Investigation appeared first on SecurityWeek."
+    },
+    "2026-11-24-15-million-impacted-by-data-breach-at-south-korean-electric-company-kepco-db7975.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "securityweek.com",
+      "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
+      "description": "Hackers stole personal information from the company’s customer portal and supplier relationship management platform.\nThe post 1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO appeared first on SecurityWeek."
+    },
+    "2026-11-24-peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine-7c1cc2.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "securityweek.com",
+      "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
+      "description": "The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations.\nThe post Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine appeared first on SecurityWeek."
+    },
+    "2026-11-24-european-commission-confirms-data-theft-in-eu-academy-breach-0ddde0.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "bleepingcomputer.com",
+      "title": "European Commission confirms data theft in EU Academy breach",
+      "description": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of users. [...]"
+    },
+    "2026-11-24-mcdonalds-japan-data-breach-exposes-customer-location-information-f24997.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T16:44:45.943Z",
+      "published": "2026-11-24",
+      "source": "bleepingcomputer.com",
+      "title": "McDonald's Japan data breach exposes customer location information",
+      "description": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]"
     }
   }
 }
