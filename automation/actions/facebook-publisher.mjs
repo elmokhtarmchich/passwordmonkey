@@ -44,14 +44,22 @@ function articleMessage(entry, html) {
   return summary ? `🛡️ ${title}\n\n${summary}` : `🛡️ ${title}`;
 }
 
-function getArticleImage(html) {
-  // Extract og:image meta tag (primary source)
-  const ogImage = html.match(/<meta\s+property=["'og:image["']\s+content=["']([^"']+)["']/i)?.[1];
+function getArticleImage(html, entry) {
+  // 1. Check queue entry image if provided
+  if (entry?.image && isValidImageUrl(entry.image)) {
+    const excludedUrls = ["https://passwordmonkey.org/images/site_logo.png", "https://passwordmonkey.org/images/og-image.svg"];
+    if (!excludedUrls.some(logo => entry.image.toLowerCase().includes(logo.toLowerCase()))) {
+      return entry.image;
+    }
+  }
+
+  // 2. Extract og:image meta tag (primary source)
+  const ogImage = html.match(/<meta\s+property=["']og:image["']\s+content=["']([^"']+)["']/i)?.[1];
 
   if (ogImage && isValidImageUrl(ogImage)) {
-    // Exclude site logo and og-image.svg from og:image results
-    const logoUrls = ["https://passwordmonkey.org/images/site_logo.png", "https://passwordmonkey.org/images/og-image.svg"];
-    if (!logoUrls.some(logo => ogImage.toLowerCase().includes(logo.toLowerCase()))) {
+    // Exclude site logo (wide banner) and og-image.svg from article image results
+    const excludedUrls = ["https://passwordmonkey.org/images/site_logo.png", "https://passwordmonkey.org/images/og-image.svg"];
+    if (!excludedUrls.some(logo => ogImage.toLowerCase().includes(logo.toLowerCase()))) {
       return ogImage;
     }
   }
@@ -63,16 +71,16 @@ function getArticleImage(html) {
     for (const imgTag of imgTagMatch) {
       const imageUrl = imgTag.match(/src=["']([^"']+)["']/i)?.[1];
       if (imageUrl && isValidImageUrl(imageUrl)) {
-        const logoUrls = ["https://passwordmonkey.org/images/site_logo.png", "https://passwordmonkey.org/images/og-image.svg"];
-        if (!logoUrls.some(logo => imageUrl.toLowerCase().includes(logo.toLowerCase()))) {
+        const excludedUrls = ["https://passwordmonkey.org/images/site_logo.png", "https://passwordmonkey.org/images/og-image.svg"];
+        if (!excludedUrls.some(logo => imageUrl.toLowerCase().includes(logo.toLowerCase()))) {
           return imageUrl;
         }
       }
     }
   }
 
-  // Ultimate fallback to stock image
-  return "https://passwordmonkey.org/images/site_logo.png";
+  // Ultimate fallback to official stock card image
+  return "https://passwordmonkey.org/images/og-image.png";
 }
 
 function isValidImageUrl(url) {
@@ -85,8 +93,8 @@ function isValidImageUrl(url) {
     return false;
   }
 
-  // Check for common image extensions
-  const imageExtensions = ['.jpg', '.jpeg', '.png', '.gif', '.webp', '.bmp', '.svg'];
+  // Check for common raster image extensions (Facebook API rejects SVG)
+  const imageExtensions = ['.jpg', '.jpeg', '.png', '.gif', '.webp', '.bmp'];
   const lowerUrl = url.toLowerCase();
 
   // Ensure it's a full URL and not a data URI
@@ -173,7 +181,7 @@ async function validateEntry(file, entry) {
 
 async function publish(entry, html, file) {
   const endpoint = `https://graph.facebook.com/${apiVersion}/${encodeURIComponent(pageId)}/feed`;
-  const imageUrl = getArticleImage(html);
+  const imageUrl = getArticleImage(html, entry);
 
   const body = new URLSearchParams({
     message: articleMessage(entry, html),
@@ -185,9 +193,9 @@ async function publish(entry, html, file) {
   if (imageUrl) {
     const mediaFbid = await getMediaId(imageUrl);
     if (mediaFbid) {
-      body.append("attached_media[0]", JSON.stringify({ media_fbid }));
+      body.append("attached_media[0]", JSON.stringify({ media_fbid: mediaFbid }));
     } else {
-      console.warn(`⚠️ No media_fbid returned, post will be created without image`);
+      console.warn(`⚠️ No media_fbid returned, post will be created without attached media`);
     }
   } else {
     console.log(`🖼️ No image URL, post will be text-only`);
@@ -205,9 +213,10 @@ async function publish(entry, html, file) {
 async function getMediaId(imageUrl) {
   // Debug: log what we received
   console.log(`🔍 getMediaId received:`, imageUrl);
-  console.log(`🔍 Type:`, typeof imageUrl);
 
-  // Upload the image to Facebook Graph API and get back a media_fbid
+  // Upload the image to Facebook Graph API as an unpublished asset to get back a media_fbid
+  // Note: published: false and temporary: true ensure Facebook stores the image for attached_media
+  // WITHOUT creating an orphan photo post on the Page's wall.
   const uploadEndpoint = `https://graph.facebook.com/${apiVersion}/${encodeURIComponent(pageId)}/photos`;
 
   try {
@@ -218,7 +227,8 @@ async function getMediaId(imageUrl) {
       },
       body: JSON.stringify({
         url: imageUrl,
-        caption: `PasswordMonkey article image`,
+        published: false,
+        temporary: true,
         access_token: pageAccessToken
       })
     });

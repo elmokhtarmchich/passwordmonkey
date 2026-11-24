@@ -581,7 +581,8 @@ async function main() {
       published: f.item.dateISO,
       source: f.item.source,
       title: f.item.title || "",
-      description: f.item.description || ""
+      description: f.item.description || "",
+      image: f.item.image || null
     };
   }
   await fs.writeFile(facebookQueuePath, `${JSON.stringify(facebookQueue, null, 2)}\n`, "utf8");
