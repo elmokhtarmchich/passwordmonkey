@@ -4,7 +4,7 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Mon, 23 Nov 2026 16:54:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 03:38:32 GMT</lastBuildDate>
     <item>
       <title>CISA flags critical Cisco RCE flaw as actively exploited in attacks | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-23-cisa-flags-critical-cisco-rce-flaw-as-actively-exploited-in-attacks-a3400f.html</link>
@@ -18,10 +18,28 @@
       <description>Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (</description>
     </item>
     <item>
+      <title>Industrial Serial Gateways Broadcast That They&apos;re Insecure | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-industrial-serial-gateways-broadcast-that-theyre-insecure-65ec87.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Critical OT access devices will often tell you, and anyone else, whether they</description>
+    </item>
+    <item>
       <title>N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-23-n-able-discloses-critical-mail-assure-vulnerability-found-during-breach-investigation-89ef72.html</link>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service i</description>
+    </item>
+    <item>
+      <title>South Korea’s power giant KEPCO confirms data breach impacting 1.5 million | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million-957088.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor</description>
+    </item>
+    <item>
+      <title>Spanish LaLiga confirms hackers stole soccer fans’ personal data | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data-6a4ef9.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>LaLiga, Spain</description>
     </item>
     <item>
       <title>⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble | Password Monkey</title>
