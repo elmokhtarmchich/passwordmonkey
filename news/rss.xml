@@ -4,7 +4,103 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Fri, 20 Nov 2026 17:37:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 03:38:32 GMT</lastBuildDate>
+    <item>
+      <title>CISA flags critical Cisco RCE flaw as actively exploited in attacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-cisa-flags-critical-cisco-rce-flaw-as-actively-exploited-in-attacks-a3400f.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expre</description>
+    </item>
+    <item>
+      <title>Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-hackers-exploit-critical-aspnet-anti-csrf-library-flaw-allowing-unauthenticated-rce-659149.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (</description>
+    </item>
+    <item>
+      <title>Industrial Serial Gateways Broadcast That They&apos;re Insecure | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-industrial-serial-gateways-broadcast-that-theyre-insecure-65ec87.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Critical OT access devices will often tell you, and anyone else, whether they</description>
+    </item>
+    <item>
+      <title>N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-n-able-discloses-critical-mail-assure-vulnerability-found-during-breach-investigation-89ef72.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service i</description>
+    </item>
+    <item>
+      <title>South Korea’s power giant KEPCO confirms data breach impacting 1.5 million | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million-957088.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor</description>
+    </item>
+    <item>
+      <title>Spanish LaLiga confirms hackers stole soccer fans’ personal data | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data-6a4ef9.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>LaLiga, Spain</description>
+    </item>
+    <item>
+      <title>⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-23-weekly-recap-vmware-0-day-java4shell-nginx2root-ruby2shell-and-a-whole-lot-of-shell-trouble-a75fd3.html</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That</description>
+    </item>
+    <item>
+      <title>Cleverbridge warns hackers stole credit card numbers, CVVs in data breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-22-cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach-c75a4d.html</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <description>E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers</description>
+    </item>
+    <item>
+      <title>How Secure Is Your Password? Here&apos;s How To Test It | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-22-how-secure-is-your-password-heres-how-to-test-it-c659db.html</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Find out which common password habits leave your accounts exposed, from keyboard patterns to reused logins, and what a truly secure password needs to include.</description>
+    </item>
+    <item>
+      <title>OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-22-openrouter-drops-3-providers-after-researchers-catch-months-of-prompt-theft-at-ai-hosting-firms-6d087c.html</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity c</description>
+    </item>
+    <item>
+      <title>We haven’t seen the last of the major tech outages | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-22-we-havent-seen-the-last-of-the-major-tech-outages-7d27ff.html</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking out</description>
+    </item>
+    <item>
+      <title>Can Anthropic afford to put safety first? | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-21-can-anthropic-afford-to-put-safety-first-329871.html</link>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real lif</description>
+    </item>
+    <item>
+      <title>FBI national crime database suffers suspected breach: Reports | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-21-fbi-national-crime-database-suffers-suspected-breach-reports-6e576c.html</link>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The reported hacking is the latest in ​a string of breaches and outages affecting the US government.</description>
+    </item>
+    <item>
+      <title>Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-21-hackers-exploit-critical-vmware-cisco-and-apache-flaws-as-espionage-attacks-emerge-552b60.html</link>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadc</description>
+    </item>
+    <item>
+      <title>Microsoft Entra Connect Health flaw exploited to steal tenant data | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-21-microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data-cd00c3.html</link>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthor</description>
+    </item>
+    <item>
+      <title>Rackspace Spot breach let hackers access customer Kubernetes secrets | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-21-rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets-1fa387.html</link>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads</description>
+    </item>
     <item>
       <title>Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-20-bazuka-android-malware-uses-fake-screen-overlays-to-hide-credential-theft-and-device-control-0b4042.html</link>
