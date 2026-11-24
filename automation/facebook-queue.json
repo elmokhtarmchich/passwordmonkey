@@ -1750,6 +1750,30 @@
       "source": "bleepingcomputer.com",
       "title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
       "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expressway vulnerability in the wild. [...]"
+    },
+    "2026-11-23-south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million-957088.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T03:38:30.886Z",
+      "published": "2026-11-23",
+      "source": "bleepingcomputer.com",
+      "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
+      "description": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data. [...]"
+    },
+    "2026-11-23-spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data-6a4ef9.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T03:38:30.886Z",
+      "published": "2026-11-23",
+      "source": "bleepingcomputer.com",
+      "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
+      "description": "LaLiga, Spain's top men's football league, disclosed a data breach that exposed personal information belonging to users of its services and those of some affiliated clubs. [...]"
+    },
+    "2026-11-23-industrial-serial-gateways-broadcast-that-theyre-insecure-65ec87.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-24T03:38:30.886Z",
+      "published": "2026-11-23",
+      "source": "darkreading.com",
+      "title": "Industrial Serial Gateways Broadcast That They're Insecure",
+      "description": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't."
     }
   }
 }
