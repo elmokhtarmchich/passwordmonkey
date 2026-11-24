@@ -1776,12 +1776,14 @@
       "description": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't."
     },
     "2026-11-24-vmware-vcenter-hit-by-another-critical-98-rated-auth-bypass-flaw-after-zero-day-exploitation-aa014f.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-11-24T16:44:45.943Z",
       "published": "2026-11-24",
       "source": "thehackernews.com",
       "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-      "description": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication.\n\nThe critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system. It resides in the VMware Directory Service (\"vmdir\").\n\n\"A malicious actor with"
+      "description": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication.\n\nThe critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system. It resides in the VMware Directory Service (\"vmdir\").\n\n\"A malicious actor with",
+      "publishedAt": "2026-11-24T21:58:00.287Z",
+      "postId": "1392578940603197_122116554477514487"
     },
     "2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457.html": {
       "status": "pending",
