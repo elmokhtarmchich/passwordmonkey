@@ -1,4 +1,4 @@
-# docs/OPEN_ITEMS.md — Open Items Tracker (Education Hub T0-T6)
+# docs/OPEN_ITEMS.md ï¿½ Open Items Tracker (Education Hub T0-T6)
 
 **Branch:** `feat/password-education-hub`
 **Date:** 2026-10-28
@@ -17,16 +17,16 @@
 | OI-07 | Samsung Internet / Samsung Pass menu names | VERIFY | T4 guide 3 browser steps | Fact sheet says VERIFY | agent (web search) |
 | OI-08 | Firefox about:logins "Create new login" steps | VERIFY | T4 guide 3 browser steps | Fact sheet says VERIFY | agent (web search) |
 | OI-09 | Safari/iCloud Passwords app or Settings > Passwords steps | VERIFY | T4 guide 3 browser steps | Fact sheet says VERIFY | agent (web search) |
-| OI-10 | Privacy claim "no cookies or tracking technologies" vs GTM + AdSense presence | — | FAQ F4; T0 R-03 | Reconcile copy with GTM container | agent + user |
+| OI-10 | Privacy claim "no cookies or tracking technologies" vs GTM + AdSense presence | ï¿½ | FAQ F4; T0 R-03 | Reconcile copy with GTM container | agent + user |
 
 
 ## Resolved
 
 | ID | Item | Resolution | Date |
 |----|------|------------|------|
-| OI-06 | FAQPage rich results eligibility — RESOLVED: FAQPage JSON-LD added to /faq/ with all 33 Q&A pairs matching visible text exactly | Completed | 2026-10-28 |
-| OI-08 | Firefox about:logins steps — marked [VERIFY] in guide 3, visible in the page | Completed | 2026-10-28 |
-| OI-09 | Safari/iCloud Passwords steps — marked [VERIFY] in guide 3, visible in the page | Completed | 2026-10-28 |
+| OI-06 | FAQPage rich results eligibility ï¿½ RESOLVED: FAQPage JSON-LD added to /faq/ with all 33 Q&A pairs matching visible text exactly | Completed | 2026-10-28 |
+| OI-08 | Firefox about:logins steps ï¿½ marked [VERIFY] in guide 3, visible in the page | Completed | 2026-10-28 |
+| OI-09 | Safari/iCloud Passwords steps ï¿½ marked [VERIFY] in guide 3, visible in the page | Completed | 2026-10-28 |
 
 ## How to update
 

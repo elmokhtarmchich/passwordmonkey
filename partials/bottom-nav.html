@@ -1,109 +1,173 @@
 <!-- Background overlay -->
-<div class="overlay" id="overlay"></div>
+<div class="overlay" id="overlay" aria-hidden="true"></div>
 
-<div class="more-menu" id="moreMenu">
+<div class="more-menu" id="moreMenu" role="dialog" aria-label="More navigation links" aria-hidden="true">
+    <div class="more-handle" aria-hidden="true"></div>
     <div class="more-header">
-        <span>More</span>
-        <button class="more-close" id="closeMore"
-                aria-label="Close menu">×</button>
+        <span>More Pages</span>
+        <button type="button" class="more-close" id="closeMore" aria-label="Close menu">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
     </div>
     <div class="more-grid" id="moreGrid"></div>
 </div>
 
-<nav class="bottom-nav" id="bottomNav"
-     aria-label="Main navigation"></nav>
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile and tablet navigation"></nav>
 
 <script>
-// Configure all destinations here.
-// First 3 remain visible. The rest go into More.
+(function() {
+    var pages = [
+        { name: 'Home', icon: 'home', url: '/', match: function(p) { return p === '/' || p === '/index.html'; } },
+        { name: 'News', icon: 'article', url: '/news/', match: function(p) { return p === '/news' || p.indexOf('/news/') === 0; } },
+        { name: 'Donate', icon: 'volunteer_activism', url: '/donate', match: function(p) { return p === '/donate' || p === '/donate.html'; } },
+        { name: 'FAQ', icon: 'help', url: '/faq', match: function(p) { return p === '/faq' || p === '/faq/' || p === '/faq.html'; } },
+        { name: 'About', icon: 'info', url: '/about', match: function(p) { return p === '/about' || p === '/about.html'; } },
+        { name: 'Privacy', icon: 'privacy_tip', url: '/privacy', match: function(p) { return p === '/privacy' || p === '/privacy.html'; } },
+        { name: 'Guides', icon: 'school', url: '/guides/', match: function(p) { return p === '/guides' || p.indexOf('/guides/') === 0 || p === '/password-security-guide' || p === '/password-security-guide.html'; } }
+    ];
 
-const pages = [
-    {name:"Home", icon:"home", url:"/"},
-    {name:"News", icon:"article", url:"/news/"},
-    {name:"Donate", icon:"volunteer_activism", url:"/donate"},
-    {name:"FAQ", icon:"help", url:"/faq"},
-    {name:"About", icon:"info", url:"/about"},
-    {name:"Privacy", icon:"privacy_tip", url:"/privacy"},
-    {name:"Guides", icon:"school", url:"/guides/"}
-];
+    var nav = document.getElementById('bottomNav');
+    var grid = document.getElementById('moreGrid');
+    var menu = document.getElementById('moreMenu');
+    var overlay = document.getElementById('overlay');
+    var closeBtn = document.getElementById('closeMore');
+    if (!nav || !grid || !menu || !overlay) return;
 
-const nav = document.getElementById('bottomNav');
-const grid = document.getElementById('moreGrid');
-const menu = document.getElementById('moreMenu');
-const overlay = document.getElementById('overlay');
-
-let activePage = pages[0].name;
-
-function selectPage(page) {
-    activePage = page.name;
-    menu.classList.remove('open');
-    overlay.classList.remove('open');
-    render();
-}
-
-function render() {
-    nav.innerHTML = '';
-
-    // First three main buttons
-    pages.slice(0, 3).forEach(page => {
-        const button = document.createElement('a');
-        button.href = page.url;
-        button.className = 'nav-item' +
-            (activePage === page.name ? ' active' : '');
-        button.innerHTML = `<span class="material-symbols-outlined" aria-hidden="true">${page.icon}</span><span>${page.name}</span>`;
-
-        button.addEventListener('click', e => {
-            e.preventDefault();
-            selectPage(page);
-            history.replaceState(null, '', page.url);
-        });
-
-        nav.appendChild(button);
-    });
-
-    // More button
-    const more = document.createElement('button');
-    more.className = 'nav-item' +
-        (pages.slice(3).some(p => p.name === activePage) ? ' active' : '');
-    more.innerHTML = `<span class="material-symbols-outlined" aria-hidden="true">more_vert</span><span>More</span>`;
-
-    more.addEventListener('click', toggleMenu);
-    nav.appendChild(more);
-
-    // Remaining destinations
-    grid.innerHTML = '';
-
-    pages.slice(3).forEach(page => {
-        const button = document.createElement('button');
-        button.className = 'more-item' +
-            (activePage === page.name ? ' active' : '');
-        button.innerHTML = `<span class="material-symbols-outlined" aria-hidden="true">${page.icon}</span><span>${page.name}</span>`;
-
-        button.addEventListener('click', () => {
-            selectPage(page);
-            history.replaceState(null, '', page.url);
-        });
-
-        grid.appendChild(button);
-    });
-}
-
-function toggleMenu() {
-    menu.classList.toggle('open');
-    overlay.classList.toggle('open');
-}
-
-document.getElementById('closeMore')
-    .addEventListener('click', toggleMenu);
-
-overlay.addEventListener('click', toggleMenu);
-
-document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') {
-        menu.classList.remove('open');
-        overlay.classList.remove('open');
+    var rawPathname = window.location.pathname || '/';
+    var pathname = rawPathname.length > 1 ? rawPathname.replace(/\/+$/, '') : rawPathname;
+    var activePageObj = null;
+    for (var i = 0; i < pages.length; i++) {
+        if (pages[i].match(rawPathname) || pages[i].match(pathname)) {
+            activePageObj = pages[i];
+            break;
+        }
     }
-});
+    var activeName = activePageObj ? activePageObj.name : '';
 
-render();
+    var tabletQuery = window.matchMedia('(min-width: 641px) and (max-width: 904px)');
+    var moreBtnRef = null;
+
+    function createLinkItem(page, className) {
+        var link = document.createElement('a');
+        link.href = page.url;
+        link.className = className + (activeName === page.name ? ' active' : '');
+        if (activeName === page.name) {
+            link.setAttribute('aria-current', 'page');
+        }
+        var iconSpan = document.createElement('span');
+        iconSpan.className = 'material-symbols-outlined';
+        iconSpan.setAttribute('aria-hidden', 'true');
+        iconSpan.textContent = page.icon;
+        var labelSpan = document.createElement('span');
+        labelSpan.className = 'nav-label';
+        labelSpan.textContent = page.name;
+        link.appendChild(iconSpan);
+        link.appendChild(labelSpan);
+        return link;
+    }
+
+    function setMoreOpen(open) {
+        if (open) {
+            menu.classList.add('open');
+            overlay.classList.add('open');
+            menu.setAttribute('aria-hidden', 'false');
+            overlay.setAttribute('aria-hidden', 'false');
+        } else {
+            menu.classList.remove('open');
+            overlay.classList.remove('open');
+            menu.setAttribute('aria-hidden', 'true');
+            overlay.setAttribute('aria-hidden', 'true');
+        }
+        if (moreBtnRef) {
+            moreBtnRef.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    }
+
+    function render() {
+        nav.innerHTML = '';
+        grid.innerHTML = '';
+        moreBtnRef = null;
+
+        if (tabletQuery.matches) {
+            setMoreOpen(false);
+            for (var i = 0; i < pages.length; i++) {
+                nav.appendChild(createLinkItem(pages[i], 'nav-item'));
+            }
+            return;
+        }
+
+        // Mobile (<= 640px): 3 primary links + More sheet trigger
+        for (var j = 0; j < 3; j++) {
+            nav.appendChild(createLinkItem(pages[j], 'nav-item'));
+        }
+
+        var secondaryActive = false;
+        for (var k = 3; k < pages.length; k++) {
+            if (pages[k].name === activeName) {
+                secondaryActive = true;
+                break;
+            }
+        }
+
+        var moreBtn = document.createElement('button');
+        moreBtn.type = 'button';
+        moreBtn.id = 'bottomMoreBtn';
+        moreBtn.className = 'nav-item' + (secondaryActive ? ' active' : '');
+        moreBtn.setAttribute('aria-expanded', menu.classList.contains('open') ? 'true' : 'false');
+        moreBtn.setAttribute('aria-controls', 'moreMenu');
+        moreBtn.setAttribute('aria-label', 'More navigation options');
+
+        var moreIcon = document.createElement('span');
+        moreIcon.className = 'material-symbols-outlined';
+        moreIcon.setAttribute('aria-hidden', 'true');
+        moreIcon.textContent = 'more_horiz';
+        var moreLabel = document.createElement('span');
+        moreLabel.className = 'nav-label';
+        moreLabel.textContent = 'More';
+        moreBtn.appendChild(moreIcon);
+        moreBtn.appendChild(moreLabel);
+
+        moreBtn.addEventListener('click', function() {
+            setMoreOpen(!menu.classList.contains('open'));
+        });
+        moreBtnRef = moreBtn;
+        nav.appendChild(moreBtn);
+
+        for (var m = 3; m < pages.length; m++) {
+            grid.appendChild(createLinkItem(pages[m], 'more-item'));
+        }
+    }
+
+    if (closeBtn) {
+        closeBtn.addEventListener('click', function() {
+            setMoreOpen(false);
+            if (moreBtnRef) moreBtnRef.focus();
+        });
+    }
+
+    overlay.addEventListener('click', function() {
+        setMoreOpen(false);
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && menu.classList.contains('open')) {
+            setMoreOpen(false);
+            if (moreBtnRef) moreBtnRef.focus();
+        }
+    });
+
+    if (tabletQuery.addEventListener) {
+        tabletQuery.addEventListener('change', render);
+    } else if (tabletQuery.addListener) {
+        tabletQuery.addListener(render);
+    }
+
+    window.addEventListener('resize', function() {
+        if (window.innerWidth >= 905 && menu.classList.contains('open')) {
+            setMoreOpen(false);
+        }
+    });
+
+    render();
+})();
 </script>

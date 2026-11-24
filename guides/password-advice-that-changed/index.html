@@ -67,47 +67,45 @@
 <div class="content-wrapper">
 <!--@include partials/topbar.html prefix=../../ -->
 <main class="container mx-auto px-4 py-8">
-    <div class="max-w-4xl mx-auto article bg-white dark:bg-card rounded-xl shadow-lg p-8">
-        <nav class="mb-6 text-sm text-gray-500 dark:text-gray-400">
-            <a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; <span>Password Advice That Changed</span>
+    <div class="max-w-4xl mx-auto">
+    <div class="article pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 sm:p-8">
+        <nav class="mb-5 text-[13px] text-slate-600 dark:text-zinc-400">
+            <a href="/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Home</a> &rsaquo; <a href="/guides/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Guides</a> &rsaquo; <span class="text-slate-900 dark:text-zinc-100">Password Advice That Changed</span>
         </nav>
-        <h1 class="text-3xl font-bold text-gray-800 dark:text-gray-100 mb-4">Password Advice That Changed</h1>
-        <p class="text-gray-600 dark:text-gray-300 mb-4">Last updated: October 2026</p>
-        <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">Old password advice said: change every 90 days, use symbols, mix character types. Modern guidance from NIST says otherwise.</p>
+        <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Password Advice That Changed</h1>
+        <p class="text-[13px] text-slate-600 dark:text-zinc-400 mb-5">Last updated: October 2026</p>
+        <p class="text-[15px] sm:text-base text-slate-700 dark:text-zinc-300 leading-relaxed mb-7">Old password advice said: change every 90 days, use symbols, mix character types. Modern guidance from NIST says otherwise.</p>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">What changed</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">What changed</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>No forced periodic change: change on evidence of compromise, not on a schedule</li>
             <li>No composition rules: symbols and mixed character types are not required</li>
             <li>Length matters most: 15-character minimum, 64+ allowed</li>
             <li>Password managers and paste must be allowed</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">What stayed the same</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">What stayed the same</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Use unique passwords for every account</li>
             <li>Longer passwords are exponentially harder to crack</li>
             <li>Randomness matters: avoid patterns and personal information</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Sources</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Sources</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>[NIST SP 800-63B-4 URL] — NEEDS URL (user to supply)</li>
             <li>[NCSC password guidance URL] — NEEDS URL (user to supply)</li>
             <li>NIST SP 800-63B-4 (final Aug 2025) - digital identity guidelines</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Related guides</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
-            <li><a href="/guides/" class="text-blue-600 hover:underline">The Complete Guide to Password Safety (hub)</a></li>
-            <li><a href="/" class="text-blue-600 hover:underline">Password generator</a></li>
-            <li><a href="/faq/" class="text-blue-600 hover:underline">Frequently asked questions</a></li>
-            <li><a href="/guides/secure-your-first-5-accounts/" class="text-blue-600 hover:underline">Secure Your First 5 Accounts</a></li>
-            <li><a href="/guides/why-use-random-passwords/" class="text-blue-600 hover:underline">Why Use Random Passwords</a></li>
-        </ul>        <!-- Share or cite this page -->
-        <!--@include partials/share-cite-box.html prefix=../../ -->
-
-
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Related guides</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2">
+            <li><a href="/guides/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">The Complete Guide to Password Safety (hub)</a></li>
+            <li><a href="/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Password generator</a></li>
+            <li><a href="/faq/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Frequently asked questions</a></li>
+            <li><a href="/guides/secure-your-first-5-accounts/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Secure Your First 5 Accounts</a></li>
+            <li><a href="/guides/why-use-random-passwords/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Why Use Random Passwords</a></li>
+        </ul>
         
         <script type="application/ld+json">
         {
@@ -120,9 +118,7 @@
             "datePublished": "2026-10-01",
             "dateModified": "2026-10-28"
         }
-        </script>        <!-- Share or cite this page -->
-        <!--@include partials/share-cite-box.html prefix=../../ -->
-
+        </script>
 
         <script type="application/ld+json">
         {
@@ -135,6 +131,9 @@
             ]
         }
         </script>
+    </div>
+    <!-- Share or cite this page -->
+    <!--@include partials/share-cite-box.html prefix=../../ -->
     </div>
 </main>
 <!--@include partials/footer.html prefix=../../ -->

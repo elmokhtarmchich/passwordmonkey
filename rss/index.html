@@ -5,59 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <title>Leaving PasswordMonkey</title>
-    <link rel="stylesheet" href="/style.css">
-    <link rel="stylesheet" href="/kilo-typography.css">
-    <style>
-        body {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 1.5rem;
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        canvas: '#181817',
+                        raised: '#202020',
+                        card: '#242424',
+                        brand: {
+                            DEFAULT: '#42b8ff',
+                            600: '#0284c7'
+                        }
+                    }
+                }
+            }
         }
-        .exit-card {
-            max-width: 640px;
-            width: 100%;
-            padding: 2rem;
-            border-radius: 1rem;
-            background: var(--card-bg, #1f1f1f);
-            box-shadow: 0 8px 32px rgba(0,0,0,0.25);
-            text-align: center;
-        }
-        .exit-card h1 {
-            margin-bottom: 1rem;
-            font-size: 1.5rem;
-        }
-        .exit-card p {
-            margin-bottom: 1.5rem;
-            color: var(--muted, #a0a0a0);
-            word-break: break-word;
-        }
-        .exit-card a {
-            display: inline-block;
-            padding: 0.75rem 1.5rem;
-            border-radius: 0.5rem;
-            background: #39ff14;
-            color: #000;
-            font-weight: 600;
-            text-decoration: none;
-        }
-        .exit-card a:hover {
-            background: #32e012;
-        }
-        .exit-card .domain {
-            color: #39ff14;
-            font-weight: 600;
-        }
-    </style>
+    </script>
+<!--@include partials/theme-init.html -->
+<!--@include partials/head-assets.html prefix=../ -->
 </head>
-<body class="dark">
-    <main class="exit-card">
-        <h1>You're leaving PasswordMonkey</h1>
-        <p>You are being redirected to an external news source:<br><span class="domain" id="target-domain">—</span></p>
-        <p id="target-url" style="font-size:0.875rem;"></p>
-        <a id="continue-link" href="/">Continue to source</a>
+<body class="bg-gray-50 dark:bg-canvas min-h-screen font-sans">
+<!--@include partials/sidebar.html active=news -->
+<div class="content-wrapper flex flex-col">
+<!--@include partials/topbar.html prefix=../ -->
+    <main class="flex-1 flex items-center justify-center px-4 py-12">
+        <div class="max-w-xl w-full p-6 sm:p-8 rounded-2xl pm-film-tile bg-white/80 dark:bg-card/80 border border-neutral-200/90 dark:border-white/10 shadow-sm text-center">
+            <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-3">You're leaving PasswordMonkey</h1>
+            <p class="text-[15px] text-slate-700 dark:text-zinc-300 mb-4 leading-relaxed break-words">
+                You are being redirected to an external news source:<br>
+                <span class="font-semibold text-sky-700 dark:text-[#42b8ff]" id="target-domain">—</span>
+            </p>
+            <p id="target-url" class="text-[13px] text-slate-600 dark:text-zinc-400 mb-6 break-all"></p>
+            <a id="continue-link" href="/" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-sm sm:text-[15px] transition-colors">Continue to source</a>
+        </div>
     </main>
+<!--@include partials/footer.html prefix=../ -->
+</div>
+    <script src="../script.js" defer></script>
     <script>
         (function() {
             var params = new URLSearchParams(window.location.search);

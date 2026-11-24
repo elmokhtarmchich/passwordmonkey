@@ -67,62 +67,60 @@
 <div class="content-wrapper">
 <!--@include partials/topbar.html prefix=../../ -->
 <main class="container mx-auto px-4 py-8">
-    <div class="max-w-4xl mx-auto article bg-white dark:bg-card rounded-xl shadow-lg p-8">
-        <nav class="mb-6 text-sm text-gray-500 dark:text-gray-400">
-            <a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; <span>Lost Your Password? Don't Panic</span>
+    <div class="max-w-4xl mx-auto">
+    <div class="article pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 sm:p-8">
+        <nav class="mb-5 text-[13px] text-slate-600 dark:text-zinc-400">
+            <a href="/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Home</a> &rsaquo; <a href="/guides/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Guides</a> &rsaquo; <span class="text-slate-900 dark:text-zinc-100">Lost Your Password? Don't Panic</span>
         </nav>
-        <h1 class="text-3xl font-bold text-gray-800 dark:text-gray-100 mb-4">Lost Your Password? Don't Panic</h1>
-        <p class="text-gray-600 dark:text-gray-300 mb-4">Last updated: October 2026</p>
-        <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">Losing access to an account is stressful, but there's almost always a way back. Here's what to do, step by step.</p>
+        <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Lost Your Password? Don't Panic</h1>
+        <p class="text-[13px] text-slate-600 dark:text-zinc-400 mb-5">Last updated: October 2026</p>
+        <p class="text-[15px] sm:text-base text-slate-700 dark:text-zinc-300 leading-relaxed mb-7">Losing access to an account is stressful, but there's almost always a way back. Here's what to do, step by step.</p>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Forgot one site password</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Forgot one site password</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Use the site's "forgot password" reset flow (usually by email)</li>
             <li>If you saved it in a password manager, check there first</li>
             <li>Never reuse an old password when resetting — generate a new random one</li>
         </ol>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Lost your device</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Lost your device</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Use your password manager on another device</li>
             <li>Sign in with your master password</li>
             <li>Use recovery codes or your emergency kit to regain access</li>
         </ol>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Forgot your password manager's master password</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Forgot your password manager's master password</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>It may be unrecoverable — that's the point of the encryption</li>
             <li>Bitwarden cannot reset a forgotten master password</li>
             <li>1Password uses an Emergency Kit (Secret Key) and recovery codes</li>
             <li>Apple needs a trusted device passcode, recovery contact, or recovery key</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Your password was found in a breach</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Your password was found in a breach</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Change the breached password first</li>
             <li>Change any other account where you reused the same password</li>
             <li>NIST says change on evidence of compromise — not on a fixed schedule</li>
         </ol>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Be prepared</h2>
-        <p class="text-gray-700 dark:text-gray-300 mb-6"><a href="/tools/recovery-kit/" class="text-blue-600 hover:underline">Link to the Recovery Kit tool</a> — Print it out and fill it in by hand. Never store passwords in it — only locations of recovery information.</p>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Be prepared</h2>
+        <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 mb-6"><a href="/tools/recovery-kit/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Link to the Recovery Kit tool</a> — Print it out and fill it in by hand. Never store passwords in it — only locations of recovery information.</p>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Sources</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Sources</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>NIST SP 800-63B-4 (final Aug 2025) - change on evidence of compromise</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Related guides</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
-            <li><a href="/guides/" class="text-blue-600 hover:underline">The Complete Guide to Password Safety (hub)</a></li>
-            <li><a href="/" class="text-blue-600 hover:underline">Password generator</a></li>
-            <li><a href="/faq/" class="text-blue-600 hover:underline">Frequently asked questions</a></li>
-            <li><a href="/guides/save-password-to-browser/" class="text-blue-600 hover:underline">Save Passwords to Your Browser</a></li>
-            <li><a href="/guides/secure-your-first-5-accounts/" class="text-blue-600 hover:underline">Secure Your First 5 Accounts</a></li>
-        </ul>        <!-- Share or cite this page -->
-        <!--@include partials/share-cite-box.html prefix=../../ -->
-
-
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Related guides</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2">
+            <li><a href="/guides/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">The Complete Guide to Password Safety (hub)</a></li>
+            <li><a href="/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Password generator</a></li>
+            <li><a href="/faq/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Frequently asked questions</a></li>
+            <li><a href="/guides/save-password-to-browser/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Save Passwords to Your Browser</a></li>
+            <li><a href="/guides/secure-your-first-5-accounts/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Secure Your First 5 Accounts</a></li>
+        </ul>
         
         <script type="application/ld+json">
         {
@@ -135,9 +133,7 @@
             "datePublished": "2026-10-01",
             "dateModified": "2026-10-28"
         }
-        </script>        <!-- Share or cite this page -->
-        <!--@include partials/share-cite-box.html prefix=../../ -->
-
+        </script>
 
         <script type="application/ld+json">
         {
@@ -150,6 +146,9 @@
             ]
         }
         </script>
+    </div>
+    <!-- Share or cite this page -->
+    <!--@include partials/share-cite-box.html prefix=../../ -->
     </div>
 </main>
 <!--@include partials/footer.html prefix=../../ -->

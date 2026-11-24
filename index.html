@@ -110,21 +110,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "No. Length and uniqueness matter most, not symbols. A long random password or passphrase works fine without special characters. If a site requires symbols, add them \u2014 but don\u0027t rely on them for strength."
-                },
+                }
+            },
             {
                 "@type": "Question",
                 "name": "Can I use the same password for multiple accounts?",
                 "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "No, you should never use the same password for multiple accounts. If one account is compromised, all your other accounts would be at risk. Use unique passwords for each account."
-                },
+                }
+            },
             {
                 "@type": "Question",
                 "name": "How often should I change my passwords?",
                 "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Only change a password if you suspect a breach or it was exposed. There\u0027s no benefit to changing on a fixed schedule like every 3-6 months. Use a unique password for every account so one compromise doesn\u0027t spread."
-                },
+                }
+            },
             {
                 "@type": "Question",
                 "name": "Does PasswordMonkey store or see my passwords?",
@@ -201,487 +204,546 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <!-- M3 Top App Bar -->
 <!--@include partials/topbar.html prefix=./ quickcopy=1 -->
 
-  <main class="w-full max-w-5xl xl:max-w-6xl mx-auto px-4 md:px-8 py-8">
-    <div class="lg:grid lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-8 lg:items-center">
+  <main class="w-full max-w-5xl xl:max-w-6xl mx-auto px-4 md:px-8 py-6 sm:py-8 md:py-10">
+    <div class="lg:grid lg:grid-cols-[minmax(0,4.5fr)_minmax(0,7.5fr)] lg:gap-10 lg:items-center">
       <!-- Hero Header -->
-      <div class="text-center lg:text-left max-w-2xl mx-auto lg:mx-0 lg:max-w-none mb-8 lg:mb-0">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-100/70 dark:bg-sky-900/40 text-sky-800 dark:text-sky-200 text-xs font-semibold uppercase tracking-wider mb-4 border border-sky-200 dark:border-sky-800">
-        <span class="material-symbols-outlined text-sm text-sky-600 dark:text-sky-300">lock</span>
-        Zero-Knowledge In-Browser Cryptography
-      </div>
-      <!--@include partials/text-animation.html -->
-      <p class="mt-3 text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed">
-        Generate cryptographically secure, random passwords instantly. Our free password generator creates strong passwords that protect your online accounts from hackers and data breaches.
-      </p>
-    </div>
-    <!-- ================= CENTRAL PASSWORD GENERATOR CARD ================= -->
-    <section id="password-generator" aria-label="Password Generator Application" class="bg-white dark:bg-card rounded-xl shadow-lg border border-slate-200/90 dark:border-[#333333] p-6 md:p-8 relative overflow-hidden transition-all duration-300">
-      <!-- Top Accent Line -->
-      <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-sky-400 via-sky-500 to-sky-600"></div>
-      <!-- Password Output Display Box -->
-      <div id="password-container" class="relative bg-[#202020] dark:bg-[#202020] rounded-lg p-5 border border-[#3a3a3a] shadow-inner flex flex-col md:flex-row items-center justify-between gap-4">
-        <!-- Entropy / Strength Tag -->
-        <span id="strength-text" class="hidden absolute -top-3.5 right-4 text-sm font-medium px-2 py-1 bg-black/50 rounded-lg text-yellow-400"></span>
-        <!-- The Password String -->
-        <div class="relative w-full overflow-x-auto text-center md:text-left py-1">
-          <span id="generated-password" class="block text-2xl md:text-3xl font-semibold tracking-wider text-slate-100 select-all break-all transition-all duration-200">Click Generate</span>
-          <button id="show-password-btn" type="button" aria-label="Show password" class="hidden absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-sm font-medium px-2.5 py-1 bg-black/60 rounded-lg text-[#42b8ff] border border-white/10 backdrop-blur items-center gap-1.5 shadow-lg hover:bg-black/80 transition-all cursor-pointer">
-            <span class="material-symbols-outlined text-base">visibility</span>
-            <span>Show</span>
-          </button>
-        </div>
-        <!-- Quick Action Icon Buttons -->
-        <div class="flex items-center gap-2 shrink-0">
-          <button id="toggle-visibility-btn" type="button" aria-label="Toggle password visibility" title="Toggle password visibility" aria-pressed="false" class="p-3 text-slate-300 hover:text-white bg-[#2b2b2b] hover:bg-[#333333] active:scale-90 rounded-lg transition-all border border-[#3a3a3a] flex items-center justify-center group">
-            <span class="material-symbols-outlined text-xl">visibility</span>
-          </button>
-          <button id="copy-btn" type="button" aria-label="Copy password" title="Copy password" class="copy-btn p-3 text-slate-300 hover:text-white bg-[#2b2b2b] hover:bg-[#333333] active:scale-90 rounded-lg transition-all border border-[#3a3a3a] flex items-center justify-center group relative">
-            <span class="material-symbols-outlined copy-icon text-xl">content_copy</span>
-            <div id="tooltip" class="tooltip absolute -top-10 right-0 bg-gray-800 text-white text-xs px-2 py-1 rounded">Copied!</div>
-          </button>
-          <button type="button" onclick="document.getElementById('qr-code-btn').click()" aria-label="Show QR code" title="Show QR code" class="p-3 text-slate-300 hover:text-white bg-[#2b2b2b] hover:bg-[#333333] active:scale-90 rounded-lg transition-all border border-[#3a3a3a] flex items-center justify-center group">
-            <span class="material-symbols-outlined text-xl">qr_code_2</span>
-          </button>
-          <button type="button" onclick="document.getElementById('generate-btn').click()" aria-label="Re-roll password" title="Re-roll password" class="p-3 text-slate-300 hover:text-white bg-[#2b2b2b] hover:bg-[#333333] active:scale-90 rounded-lg transition-all border border-[#3a3a3a] flex items-center justify-center group">
-            <span class="material-symbols-outlined text-xl group-hover:rotate-180 transition-transform duration-300">refresh</span>
-          </button>
+      <div class="text-center lg:text-left max-w-2xl mx-auto lg:mx-0 lg:max-w-none mb-6 sm:mb-8 lg:mb-0">
+        <p class="text-[13px] font-semibold tracking-wide text-sky-700 dark:text-[#42b8ff] mb-3">
+          Client-Side Cryptography · Zero Knowledge
+        </p>
+        <!--@include partials/text-animation.html -->
+        <p class="mt-4 text-slate-700 dark:text-zinc-300 text-base md:text-[17px] leading-relaxed">
+          Create cryptographically random passwords directly in your browser using the Web Crypto API. Nothing is logged, stored, or sent over the network.
+        </p>
+        <div class="mt-5 flex items-center justify-center lg:justify-start gap-4 text-sm sm:text-[15px]">
+          <a href="/password-security-guide" class="inline-flex items-center gap-1.5 font-medium text-sky-700 dark:text-[#42b8ff] hover:underline whitespace-nowrap">
+            <span>Password Security Guide</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+          </a>
         </div>
       </div>
-      <!-- Controls Subgrid -->
-      <div class="mt-8 space-y-6">
-        <!-- Password Length Slider -->
-        <div class="bg-neutral-50 dark:bg-raised rounded-lg p-4 border border-neutral-200 dark:border-[#333333]">
-          <div class="flex items-center justify-between mb-2">
-            <label for="password-length" class="font-semibold text-sm text-slate-800 dark:text-slate-200 flex items-center gap-2">
-              <span class="material-symbols-outlined text-slate-500 dark:text-slate-400 text-base">straighten</span>
-              Password Length
-            </label>
-            <span id="length-value" class="font-mono text-xs font-semibold px-2.5 py-1 rounded-full bg-sky-100 dark:bg-sky-900/50 text-sky-800 dark:text-sky-200 border border-sky-300 dark:border-sky-800">16</span>
+
+      <!-- ================= CENTRAL PASSWORD GENERATOR CARD ================= -->
+      <section id="password-generator" aria-label="Password Generator Application" class="bg-white dark:bg-card rounded-2xl shadow-sm border border-neutral-200 dark:border-[#2e2e2e] p-5 sm:p-6 md:p-7 relative transition-colors">
+        <!-- Password Output Display Box -->
+        <div id="password-container" class="relative bg-[#161615] rounded-xl p-4 sm:p-5 border border-[#2e2e2e] transition-colors">
+          <div class="flex items-center justify-between gap-3 mb-3 min-h-[20px]">
+            <span class="text-[13px] font-medium text-zinc-300">Generated password</span>
+            <span id="strength-text" class="hidden text-[13px] font-mono font-semibold tabular-nums"></span>
           </div>
-          <div class="flex items-center gap-4 pt-1">
-            <span class="font-mono text-xs text-slate-400 dark:text-slate-500 font-medium">4</span>
-            <input type="range" id="password-length" min="4" max="50" value="16" class="slider w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-lg cursor-pointer">
-            <span class="font-mono text-xs text-slate-400 dark:text-slate-500 font-medium">50</span>
-          </div>
-        </div>
-        <!-- Character Options: Seamless 2x3 Tile Block -->
-        <div role="group" aria-label="Character options" class="bg-neutral-50 dark:bg-raised rounded-xl border border-neutral-200 dark:border-[#333333] overflow-hidden">
-          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-2">
-            <!-- Tile 1: Uppercase -->
-            <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none border-b sm:border-r border-neutral-300 dark:border-[#404040]">
-              <input checked class="sr-only" id="uppercase" type="checkbox">
-              <div class="pr-3 min-w-0">
-                <div class="tile-title text-xs sm:text-sm font-semibold">Uppercase Letters</div>
-                <div class="tile-sub font-mono text-xs mt-0.5">A-Z</div>
-              </div>
-              <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
-                <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-md"></div>
-              </div>
-            </label>
-            <!-- Tile 2: Lowercase -->
-            <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none border-b md:border-r lg:border-r-0 border-neutral-300 dark:border-[#404040]">
-              <input checked class="sr-only" id="lowercase" type="checkbox">
-              <div class="pr-3 min-w-0">
-                <div class="tile-title text-xs sm:text-sm font-semibold">Lowercase Letters</div>
-                <div class="tile-sub font-mono text-xs mt-0.5">a-z</div>
-              </div>
-              <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
-                <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-md"></div>
-              </div>
-            </label>
-            <!-- Tile 3: Numbers -->
-            <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none border-b sm:border-r md:border-r-0 lg:border-r border-neutral-300 dark:border-[#404040]">
-              <input checked class="sr-only" id="numbers" type="checkbox">
-              <div class="pr-3 min-w-0">
-                <div class="tile-title text-xs sm:text-sm font-semibold">Numbers</div>
-                <div class="tile-sub font-mono text-xs mt-0.5">0-9</div>
-              </div>
-              <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
-                <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-md"></div>
-              </div>
-            </label>
-            <!-- Tile 4: Special Symbols -->
-            <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none border-b md:border-b-0 md:border-r lg:border-b lg:border-r-0 border-neutral-300 dark:border-[#404040]">
-              <input checked class="sr-only" id="symbols" type="checkbox">
-              <div class="pr-3 min-w-0">
-                <div class="tile-title text-xs sm:text-sm font-semibold">Special Symbols</div>
-                <div class="tile-sub font-mono text-xs mt-0.5">!@#$%^&amp;*()_+-=</div>
-              </div>
-              <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
-                <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-md"></div>
-              </div>
-            </label>
-            <!-- Tile 5: Exclude Ambiguous -->
-            <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none border-b sm:border-b-0 sm:border-r border-neutral-300 dark:border-[#404040]">
-              <input class="sr-only" id="exclude-ambiguous" type="checkbox">
-              <div class="pr-3 min-w-0">
-                <div class="tile-title text-xs sm:text-sm font-semibold">Exclude Ambiguous</div>
-                <div class="tile-sub font-mono text-xs mt-0.5">i l 1 | O 0</div>
-              </div>
-              <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
-                <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-md"></div>
-              </div>
-            </label>
-            <!-- Tile 6: Exclude Similar -->
-            <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none border-neutral-300 dark:border-[#404040]">
-              <input class="sr-only" id="exclude-similar" type="checkbox">
-              <div class="pr-3 min-w-0">
-                <div class="tile-title text-xs sm:text-sm font-semibold">Exclude Similar Characters</div>
-                <div class="tile-sub font-mono text-xs mt-0.5">0 O o l 1</div>
-              </div>
-              <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
-                <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-md"></div>
-              </div>
-            </label>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <!-- The Password String -->
+            <div class="relative w-full min-w-0 overflow-x-auto text-center sm:text-left py-1">
+              <span id="generated-password" class="block text-xl sm:text-2xl md:text-[26px] font-semibold tracking-wide text-slate-100 select-all break-all transition-all duration-200">Click Generate</span>
+              <button id="show-password-btn" type="button" aria-label="Show password" class="hidden absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-xs font-medium px-3 py-1.5 bg-black/75 rounded-lg text-[#42b8ff] border border-white/15 backdrop-blur-sm items-center gap-1.5 shadow-md hover:bg-black/90 transition-colors cursor-pointer whitespace-nowrap">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">visibility</span>
+                <span>Show</span>
+              </button>
+            </div>
+            <!-- Quick Action Icon Buttons -->
+            <div class="flex items-center justify-center sm:justify-end gap-2 shrink-0">
+              <button id="toggle-visibility-btn" type="button" aria-label="Toggle password visibility" title="Toggle password visibility" aria-pressed="false" class="min-w-[44px] min-h-[44px] p-2.5 text-zinc-300 hover:text-white bg-[#232322] hover:bg-[#2d2d2b] active:scale-95 rounded-xl transition-colors border border-[#333332] inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">visibility</span>
+              </button>
+              <button id="copy-btn" type="button" aria-label="Copy password" title="Copy password" class="copy-btn min-w-[44px] min-h-[44px] p-2.5 text-zinc-300 hover:text-white bg-[#232322] hover:bg-[#2d2d2b] active:scale-95 rounded-xl transition-colors border border-[#333332] inline-flex items-center justify-center relative">
+                <span class="material-symbols-outlined copy-icon text-xl" aria-hidden="true">content_copy</span>
+                <div id="tooltip" class="tooltip absolute -top-9 left-1/2 -translate-x-1/2 bg-zinc-900 border border-zinc-700 text-white text-xs px-2.5 py-1 rounded-lg whitespace-nowrap pointer-events-none">Copied!</div>
+              </button>
+              <button type="button" onclick="document.getElementById('qr-code-btn').click()" aria-label="Show QR code" title="Show QR code" class="min-w-[44px] min-h-[44px] p-2.5 text-zinc-300 hover:text-white bg-[#232322] hover:bg-[#2d2d2b] active:scale-95 rounded-xl transition-colors border border-[#333332] inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">qr_code_2</span>
+              </button>
+              <button type="button" onclick="document.getElementById('generate-btn').click()" aria-label="Re-roll password" title="Re-roll password" class="min-w-[44px] min-h-[44px] p-2.5 text-zinc-300 hover:text-white bg-[#232322] hover:bg-[#2d2d2b] active:scale-95 rounded-xl transition-colors border border-[#333332] inline-flex items-center justify-center group">
+                <span class="material-symbols-outlined text-xl group-hover:rotate-180 transition-transform duration-300" aria-hidden="true">refresh</span>
+              </button>
+            </div>
           </div>
         </div>
-        <!-- Primary Actions: Generate &amp; QR Code Button Pair -->
-        <div class="pt-2 flex flex-col sm:flex-row gap-3">
-          <button id="generate-btn" type="button" class="flex-1 py-3.5 px-6 rounded-full bg-[#42b8ff] hover:bg-sky-400 font-bold text-base shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 active:scale-98" style="color:#0f172a !important;">
-            <span class="material-symbols-outlined text-xl">vpn_key</span>
-            <span>Generate Password</span>
-          </button>
-          <button id="qr-code-btn" type="button" class="py-3.5 px-6 rounded-full bg-slate-100 dark:bg-raised hover:bg-slate-200 dark:hover:bg-[#2b2b2b] text-slate-800 dark:text-slate-100 font-semibold text-sm transition-colors flex items-center justify-center gap-2 active:scale-98 border border-slate-300/80 dark:border-[#333333]">
-            <span class="material-symbols-outlined text-xl">qr_code_2</span>
-            <span>QR Code</span>
-          </button>
+
+        <!-- Controls Subgrid -->
+        <div class="mt-5 sm:mt-6 space-y-4 sm:space-y-5">
+          <!-- Password Length Slider -->
+          <div class="bg-neutral-50 dark:bg-[#1c1c1b] rounded-xl p-4 border border-neutral-200 dark:border-[#2e2e2e]">
+            <div class="flex items-center justify-between mb-2.5">
+              <label for="password-length" class="font-semibold text-[15px] text-slate-800 dark:text-zinc-100 flex items-center gap-2">
+                <span class="material-symbols-outlined text-slate-600 dark:text-zinc-400 text-[18px]" aria-hidden="true">straighten</span>
+                Password Length
+              </label>
+              <div class="font-mono text-[15px] font-semibold tabular-nums text-sky-700 dark:text-[#42b8ff]">
+                <span id="length-value">16</span> <span class="text-xs font-normal text-slate-600 dark:text-zinc-400">chars</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-3.5 pt-1">
+              <span class="font-mono text-xs tabular-nums text-slate-600 dark:text-zinc-400 font-medium">4</span>
+              <input type="range" id="password-length" min="4" max="50" value="16" class="slider w-full h-2 rounded-lg cursor-pointer">
+              <span class="font-mono text-xs tabular-nums text-slate-600 dark:text-zinc-400 font-medium">50</span>
+            </div>
+          </div>
+
+          <!-- Character Options: Seamless 2x3 Tile Block -->
+          <div role="group" aria-label="Character options" class="rounded-xl border border-neutral-200 dark:border-[#2e2e2e] overflow-hidden">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-2 gap-px bg-neutral-200 dark:bg-[#2e2e2e]">
+              <!-- Tile 1: Uppercase -->
+              <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none">
+                <input checked class="sr-only" id="uppercase" type="checkbox">
+                <div class="pr-2 min-w-0">
+                  <div class="tile-title text-sm font-semibold">Uppercase Letters</div>
+                  <div class="tile-sub font-mono text-xs mt-0.5">A-Z</div>
+                </div>
+                <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
+                  <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-sm"></div>
+                </div>
+              </label>
+              <!-- Tile 2: Lowercase -->
+              <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none">
+                <input checked class="sr-only" id="lowercase" type="checkbox">
+                <div class="pr-2 min-w-0">
+                  <div class="tile-title text-sm font-semibold">Lowercase Letters</div>
+                  <div class="tile-sub font-mono text-xs mt-0.5">a-z</div>
+                </div>
+                <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
+                  <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-sm"></div>
+                </div>
+              </label>
+              <!-- Tile 3: Numbers -->
+              <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none">
+                <input checked class="sr-only" id="numbers" type="checkbox">
+                <div class="pr-2 min-w-0">
+                  <div class="tile-title text-sm font-semibold">Numbers</div>
+                  <div class="tile-sub font-mono text-xs mt-0.5">0-9</div>
+                </div>
+                <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
+                  <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-sm"></div>
+                </div>
+              </label>
+              <!-- Tile 4: Special Symbols -->
+              <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none">
+                <input checked class="sr-only" id="symbols" type="checkbox">
+                <div class="pr-2 min-w-0">
+                  <div class="tile-title text-sm font-semibold">Special Symbols</div>
+                  <div class="tile-sub font-mono text-xs mt-0.5">!@#$%^&amp;*()_+-=</div>
+                </div>
+                <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
+                  <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-sm"></div>
+                </div>
+              </label>
+              <!-- Tile 5: Exclude Ambiguous -->
+              <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none">
+                <input class="sr-only" id="exclude-ambiguous" type="checkbox">
+                <div class="pr-2 min-w-0">
+                  <div class="tile-title text-sm font-semibold">Exclude Ambiguous</div>
+                  <div class="tile-sub font-mono text-xs mt-0.5">i l 1 | O 0</div>
+                </div>
+                <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
+                  <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-sm"></div>
+                </div>
+              </label>
+              <!-- Tile 6: Exclude Similar -->
+              <label class="pw-tile relative flex items-center justify-between gap-3 p-4 cursor-pointer select-none">
+                <input class="sr-only" id="exclude-similar" type="checkbox">
+                <div class="pr-2 min-w-0">
+                  <div class="tile-title text-sm font-semibold">Exclude Similar</div>
+                  <div class="tile-sub font-mono text-xs mt-0.5">0 O o l 1</div>
+                </div>
+                <div class="toggle-pill w-11 h-6 rounded-full p-0.5 flex items-center shrink-0">
+                  <div class="toggle-knob w-5 h-5 bg-white rounded-full shadow-sm"></div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Primary Actions: Generate & QR Code Button Pair -->
+          <div class="pt-1 flex flex-col sm:flex-row gap-3">
+            <button id="generate-btn" type="button" class="flex-1 min-h-[46px] py-3 px-6 rounded-xl bg-[#42b8ff] hover:bg-sky-400 text-[#09131c] font-bold text-[15px] sm:text-base shadow-sm transition-colors flex items-center justify-center gap-2 active:scale-[0.99] whitespace-nowrap">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">vpn_key</span>
+              <span>Generate Password</span>
+            </button>
+            <button id="qr-code-btn" type="button" class="min-h-[46px] py-3 px-5 rounded-xl bg-neutral-100 dark:bg-raised hover:bg-neutral-200 dark:hover:bg-[#2b2b2b] text-slate-800 dark:text-zinc-100 font-semibold text-sm sm:text-[15px] transition-colors flex items-center justify-center gap-2 active:scale-[0.99] border border-neutral-200 dark:border-[#333333] whitespace-nowrap shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">qr_code_2</span>
+              <span>QR Code</span>
+            </button>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
     </div>
 
-    <!-- ================= 4 TRUST BADGES ROW ================= -->
-    <section aria-label="Security and Trust Features" class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 lg:mt-10">
-      <div class="bg-white dark:bg-card rounded-lg p-4 border border-slate-200/80 dark:border-[#333333] shadow-sm flex items-center gap-3">
-        <div class="w-10 h-10 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-          <span class="material-symbols-outlined text-xl">verified_user</span>
+    <!-- ================= 4 TRUST FEATURES ROW ================= -->
+    <section aria-label="Security and Trust Features" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mt-8 lg:mt-10">
+      <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl p-4 border border-neutral-200/90 dark:border-white/10 flex items-center gap-3.5">
+        <div class="w-10 h-10 rounded-lg bg-sky-500/10 dark:bg-[#42b8ff]/15 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">verified_user</span>
         </div>
-        <div>
-          <h4 class="font-semibold text-sm text-slate-900 dark:text-slate-100">100% Secure</h4>
-          <p class="text-xs text-slate-500 dark:text-slate-400 leading-tight">Generated locally in your browser</p>
-        </div>
-      </div>
-      <div class="bg-white dark:bg-card rounded-lg p-4 border border-slate-200/80 dark:border-[#333333] shadow-sm flex items-center gap-3">
-        <div class="w-10 h-10 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-          <span class="material-symbols-outlined text-xl">cloud_off</span>
-        </div>
-        <div>
-          <h4 class="font-semibold text-sm text-slate-900 dark:text-slate-100">No Data Stored</h4>
-          <p class="text-xs text-slate-500 dark:text-slate-400 leading-tight">Nothing leaves your device</p>
+        <div class="min-w-0">
+          <h4 class="font-semibold text-[15px] text-slate-900 dark:text-zinc-100">100% Client-Side</h4>
+          <p class="text-[13px] text-slate-600 dark:text-zinc-400 leading-snug mt-0.5">Generated locally in your browser</p>
         </div>
       </div>
-      <div class="bg-white dark:bg-card rounded-lg p-4 border border-slate-200/80 dark:border-[#333333] shadow-sm flex items-center gap-3">
-        <div class="w-10 h-10 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-          <span class="material-symbols-outlined text-xl">bolt</span>
+      <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl p-4 border border-neutral-200/90 dark:border-white/10 flex items-center gap-3.5">
+        <div class="w-10 h-10 rounded-lg bg-sky-500/10 dark:bg-[#42b8ff]/15 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">cloud_off</span>
         </div>
-        <div>
-          <h4 class="font-semibold text-sm text-slate-900 dark:text-slate-100">Instant Generation</h4>
-          <p class="text-xs text-slate-500 dark:text-slate-400 leading-tight">No network round-trip</p>
+        <div class="min-w-0">
+          <h4 class="font-semibold text-[15px] text-slate-900 dark:text-zinc-100">Zero Data Stored</h4>
+          <p class="text-[13px] text-slate-600 dark:text-zinc-400 leading-snug mt-0.5">Nothing leaves your device</p>
         </div>
       </div>
-      <div class="bg-white dark:bg-card rounded-lg p-4 border border-slate-200/80 dark:border-[#333333] shadow-sm flex items-center gap-3">
-        <div class="w-10 h-10 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-          <span class="material-symbols-outlined text-xl">devices</span>
+      <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl p-4 border border-neutral-200/90 dark:border-white/10 flex items-center gap-3.5">
+        <div class="w-10 h-10 rounded-lg bg-sky-500/10 dark:bg-[#42b8ff]/15 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">bolt</span>
         </div>
-        <div>
-          <h4 class="font-semibold text-sm text-slate-900 dark:text-slate-100">Mobile Friendly</h4>
-          <p class="text-xs text-slate-500 dark:text-slate-400 leading-tight">Works on any screen</p>
+        <div class="min-w-0">
+          <h4 class="font-semibold text-[15px] text-slate-900 dark:text-zinc-100">Instant Entropy</h4>
+          <p class="text-[13px] text-slate-600 dark:text-zinc-400 leading-snug mt-0.5">Web Crypto with zero round-trips</p>
+        </div>
+      </div>
+      <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl p-4 border border-neutral-200/90 dark:border-white/10 flex items-center gap-3.5">
+        <div class="w-10 h-10 rounded-lg bg-sky-500/10 dark:bg-[#42b8ff]/15 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">devices</span>
+        </div>
+        <div class="min-w-0">
+          <h4 class="font-semibold text-[15px] text-slate-900 dark:text-zinc-100">Cross-Device Ready</h4>
+          <p class="text-[13px] text-slate-600 dark:text-zinc-400 leading-snug mt-0.5">QR transfer and offline PWA</p>
         </div>
       </div>
     </section>
 
     <!-- ================= EDUCATIONAL PASSWORD SECURITY SECTION ================= -->
-    <section aria-label="Password Security Best Practices" class="mt-12">
-      <div class="mb-6 text-center">
-        <h3 class="font-bold text-xl text-slate-900 dark:text-slate-100 flex items-center justify-center gap-2">
-          <span class="material-symbols-outlined text-sky-500">shield</span>
-          Password Security Best Practices
-        </h3>
-        <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
-          Learn more about password security in our comprehensive
-          <a href="/password-security-guide" class="text-sky-600 hover:text-sky-800 dark:text-sky-400 dark:hover:text-sky-300 underline font-semibold">
-            Password Security Guide
-          </a>
-        </p>
+    <section id="security-practices" aria-label="Password Security Best Practices" class="mt-12 pt-10 border-t border-neutral-200 dark:border-[#2a2a2a]">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+        <div>
+          <h3 class="font-bold text-[22px] sm:text-[26px] text-slate-900 dark:text-zinc-100">
+            Password Security Best Practices
+          </h3>
+          <p class="text-[15px] text-slate-600 dark:text-zinc-400 mt-1">
+            Practical rules backed by modern NIST and security guidance.
+          </p>
+        </div>
+        <a href="/password-security-guide" class="inline-flex items-center gap-1.5 text-sm sm:text-[15px] font-semibold text-sky-700 dark:text-[#42b8ff] hover:underline whitespace-nowrap shrink-0">
+          <span>Read Security Guide</span>
+          <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+        </a>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors pm-film-tile">
-          <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
-            <span class="material-symbols-outlined text-2xl">verified_user</span>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+        <article class="bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors pm-film-tile">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">verified_user</span>
+            </div>
+            <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100">Creating Strong Passwords</h4>
           </div>
-          <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-2">Creating Strong Passwords</h4>
-          <ul class="space-y-3 text-slate-700 dark:text-slate-300">
-            <li class="flex items-start">
-              <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
+          <ul class="space-y-3 text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300">
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-lg text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
               <span>Use 15 characters or more; 16 or more is recommended.</span>
             </li>
-            <li class="flex items-start">
-              <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-lg text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
               <span>Length and uniqueness matter most. Symbols are optional.</span>
             </li>
-            <li class="flex items-start">
-              <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
-              <span>Avoid personal information like names or birthdays</span>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-lg text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Avoid personal information like names, dates, or dictionary phrases.</span>
             </li>
-            <li class="flex items-start">
-              <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
-              <span>Use unique passwords for each account</span>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-lg text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Use a distinct password for every account so breaches stay isolated.</span>
             </li>
           </ul>
         </article>
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors pm-film-tile">
-  <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors pm-film-tile">
-    <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
-      <span class="material-symbols-outlined text-2xl">key</span>
-    </div>
-    <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-2">Password Management Tips</h4>
-    <ul class="space-y-3 text-slate-700 dark:text-slate-300">
-      <li class="flex items-start">
-        <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
-        <span>Store passwords in a secure password manager</span>
-      </li>
-      <li class="flex items-start">
-        <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
-        <span>Enable two-factor authentication when available</span>
-      </li>
-      <li class="flex items-start">
-        <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
-        <span>Change passwords only after a breach or suspicion, not on a fixed schedule.</span>
-      </li>
-      <li class="flex items-start">
-        <i class="fas fa-check-circle text-emerald-500 mt-1 mr-3"></i>
-        <span>Never share passwords via email or text</span>
-      </li>
-    </ul>
-  </article>
+        <article class="bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors pm-film-tile">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">key</span>
+            </div>
+            <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100">Password Management Tips</h4>
+          </div>
+          <ul class="space-y-3 text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300">
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-lg text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Store unique credentials in a dedicated encrypted password manager.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-lg text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Enable two-factor authentication or passkeys wherever supported.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-lg text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Rotate passwords only after a suspected breach, not on arbitrary timers.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-lg text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Never send unencrypted credentials over email, SMS, or chat.</span>
+            </li>
+          </ul>
+        </article>
       </div>
     </section>
 
     <!-- ================= HOW IT WORKS ================= -->
-    <section aria-label="How Our Password Generator Works" class="mt-12">
-      <div class="mb-6 text-center">
-        <h3 class="font-bold text-xl text-slate-900 dark:text-slate-100 flex items-center justify-center gap-2">
-          <span class="material-symbols-outlined text-sky-500">settings</span>
+    <section aria-label="How Our Password Generator Works" class="mt-12 pt-10 border-t border-neutral-200 dark:border-[#2a2a2a]">
+      <div class="mb-6">
+        <h3 class="font-bold text-[22px] sm:text-[26px] text-slate-900 dark:text-zinc-100">
           How Our Password Generator Works
         </h3>
+        <p class="text-[15px] text-slate-600 dark:text-zinc-400 mt-1">
+          Unbiased cryptographic randomness executed locally in memory.
+        </p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors pm-film-tile">
-          <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
-            <i class="fas fa-random text-xl"></i>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+        <article class="bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors pm-film-tile">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-[13px] font-semibold tabular-nums text-sky-700 dark:text-[#42b8ff]">01</span>
+            <span class="material-symbols-outlined text-xl text-slate-500 dark:text-zinc-400" aria-hidden="true">shuffle</span>
           </div>
-          <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-2">Cryptographic Randomness</h4>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Our generator uses cryptographically secure random number generation to create truly random passwords that are impossible to predict.</p>
+          <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100 mb-2">Cryptographic Randomness</h4>
+          <p class="text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">Uses <code class="text-[0.9em] text-slate-800 dark:text-zinc-200">crypto.getRandomValues</code> with rejection sampling to eliminate modulo bias across character sets.</p>
         </article>
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors pm-film-tile">
-          <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
-            <i class="fas fa-shield-alt text-xl"></i>
+        <article class="bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors pm-film-tile">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-[13px] font-semibold tabular-nums text-sky-700 dark:text-[#42b8ff]">02</span>
+            <span class="material-symbols-outlined text-xl text-slate-500 dark:text-zinc-400" aria-hidden="true">shield_lock</span>
           </div>
-          <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-2">Client-Side Security</h4>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">All password generation happens in your browser. We never see, store, or transmit your passwords, ensuring complete privacy.</p>
+          <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100 mb-2">Client-Side Execution</h4>
+          <p class="text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">All password generation runs strictly on your device. PasswordMonkey never sees, stores, or transmits what you generate.</p>
         </article>
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors pm-film-tile">
-          <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
-            <i class="fas fa-cogs text-xl"></i>
+        <article class="bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors pm-film-tile">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-[13px] font-semibold tabular-nums text-sky-700 dark:text-[#42b8ff]">03</span>
+            <span class="material-symbols-outlined text-xl text-slate-500 dark:text-zinc-400" aria-hidden="true">tune</span>
           </div>
-          <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-2">Customizable Options</h4>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Choose password length, character types, and exclude confusing characters to create passwords that meet your specific requirements.</p>
+          <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100 mb-2">Flexible Rulesets</h4>
+          <p class="text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">Dial in exact lengths from 4 to 50 characters, toggle character classes, and strip visually ambiguous glyphs like <code class="text-[0.9em] text-slate-800 dark:text-zinc-200">0/O</code> and <code class="text-[0.9em] text-slate-800 dark:text-zinc-200">1/l</code>.</p>
         </article>
       </div>
     </section>
 
     <!-- ================= UNDERSTANDING PASSWORD STRENGTH ================= -->
-    <section aria-label="Understanding Password Strength" class="mt-12">
-      <div class="mb-6 text-center">
-        <h3 class="font-bold text-xl text-slate-900 dark:text-slate-100 flex items-center justify-center gap-2">
-          <span class="material-symbols-outlined text-sky-500">psychology</span>
+    <section aria-label="Understanding Password Strength" class="mt-12 pt-10 border-t border-neutral-200 dark:border-[#2a2a2a]">
+      <div class="mb-6">
+        <h3 class="font-bold text-[22px] sm:text-[26px] text-slate-900 dark:text-zinc-100">
           Understanding Password Strength
         </h3>
+        <p class="text-[15px] text-slate-600 dark:text-zinc-400 mt-1">
+          Why entropy and unpredictability decide how long a credential holds up against automated cracking.
+        </p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors pm-film-tile">
-          <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
-            <span class="material-symbols-outlined text-2xl">calculate</span>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+        <article class="bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors pm-film-tile">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">calculate</span>
+            </div>
+            <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100">What Makes a Password Strong?</h4>
           </div>
-          <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-3">What Makes a Password Strong?</h4>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
-            A strong password is one that is difficult for both humans and computers to guess. The strength of a password depends on several factors:
+          <p class="text-[15px] text-slate-700 dark:text-zinc-300 mb-4 leading-relaxed">
+            Strength scales exponentially with search space size. Four factors govern resistance:
           </p>
-          <ul class="space-y-2 text-slate-700 dark:text-slate-300">
-            <li><strong>Length:</strong> Longer passwords are exponentially more secure</li>
-            <li><strong>Complexity:</strong> Mix of uppercase, lowercase, numbers, and symbols</li>
-            <li><strong>Randomness:</strong> Avoid patterns, sequences, or personal information</li>
-            <li><strong>Uniqueness:</strong> Use different passwords for each account</li>
+          <ul class="space-y-2.5 text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300">
+            <li><strong class="text-slate-900 dark:text-zinc-100">Length:</strong> Each extra character multiplies cracking work exponentially.</li>
+            <li><strong class="text-slate-900 dark:text-zinc-100">Character Space:</strong> Mixing uppercase, lowercase, digits, and symbols expands entropy per character.</li>
+            <li><strong class="text-slate-900 dark:text-zinc-100">Randomness:</strong> Avoiding keyboard walks, substitutions, and personal clues defeats heuristics.</li>
+            <li><strong class="text-slate-900 dark:text-zinc-100">Uniqueness:</strong> Separate credentials prevent credential-stuffing reuse across leaked databases.</li>
           </ul>
         </article>
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors pm-film-tile">
-          <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
-            <span class="material-symbols-outlined text-2xl">lock</span>
+        <article class="bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors pm-film-tile">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-lg bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">lock</span>
+            </div>
+            <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100">Common Cracking Methods</h4>
           </div>
-          <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-3">Password Cracking Methods</h4>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
-            Hackers use various methods to crack passwords:
+          <p class="text-[15px] text-slate-700 dark:text-zinc-300 mb-4 leading-relaxed">
+            Automated rigs test billions of guesses per second using predictable human habits:
           </p>
-          <ul class="space-y-2 text-slate-700 dark:text-slate-300">
-            <li><strong>Dictionary Attacks:</strong> Trying common words and phrases</li>
-            <li><strong>Brute Force:</strong> Trying every possible combination</li>
-            <li><strong>Social Engineering:</strong> Using personal information</li>
-            <li><strong>Rainbow Tables:</strong> Pre-computed password hashes</li>
+          <ul class="space-y-2.5 text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300">
+            <li><strong class="text-slate-900 dark:text-zinc-100">Dictionary Attacks:</strong> Testing known words, leaked rockyou lists, and common substitutions.</li>
+            <li><strong class="text-slate-900 dark:text-zinc-100">Brute Force:</strong> Exhaustively enumerating short or low-entropy character spaces on GPUs.</li>
+            <li><strong class="text-slate-900 dark:text-zinc-100">Social Engineering:</strong> Guessing dates, pets, or handles harvested from public profiles.</li>
+            <li><strong class="text-slate-900 dark:text-zinc-100">Credential Stuffing:</strong> Replaying leaked email-and-password pairs across unrelated services.</li>
           </ul>
         </article>
       </div>
     </section>
 
     <!-- ================= RECOMMENDED SECURITY TOOLS ================= -->
-    <section aria-label="Recommended Security Tools" class="mt-12">
-      <div class="mb-2 text-center"><span class="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400">Affiliate links</span></div>
-      <div class="mb-6 text-center">
-        <h3 class="font-bold text-xl text-slate-900 dark:text-slate-100 flex items-center justify-center gap-2">
-          <span class="material-symbols-outlined text-sky-500">extension</span>
-          Recommended Security Tools
-        </h3>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors flex flex-col items-center text-center">
-          <img src="images/nordvpn_logo.svg" alt="NordVPN Logo" class="h-12 mb-4">
-          <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-2">NordVPN - Secure VPN Service</h4>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
-            Protect your online privacy and secure your internet connection with a leading VPN service. Encrypt your data and hide your IP address.
+    <section aria-label="Recommended Security Tools" class="mt-12 pt-10 border-t border-neutral-200 dark:border-[#2a2a2a]">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+        <div>
+          <h3 class="font-bold text-[22px] sm:text-[26px] text-slate-900 dark:text-zinc-100">
+            Recommended Security Tools
+          </h3>
+          <p class="text-[15px] text-slate-600 dark:text-zinc-400 mt-1">
+            Independent tools that pair well with unique random passwords.
           </p>
-          <a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=127935&url_id=902" target="_blank" rel="sponsored noopener" class="mt-auto bg-sky-600 hover:bg-sky-500 text-white font-bold py-2 px-5 rounded-full transition">
-            Get NordVPN
+        </div>
+        <span class="text-[13px] font-medium text-slate-600 dark:text-zinc-400">Affiliate disclosure</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+        <article class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors flex flex-col items-start">
+          <div class="bg-white rounded-lg px-3.5 py-2 border border-neutral-200/80 dark:border-transparent inline-flex items-center justify-center mb-4">
+            <img src="images/nordvpn_logo.svg" alt="NordVPN Logo" class="h-8 w-auto">
+          </div>
+          <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100 mb-2">NordVPN — Secure VPN Service</h4>
+          <p class="text-[15px] text-slate-700 dark:text-zinc-300 mb-5 leading-relaxed">
+            Encrypt network traffic on public Wi-Fi and protect your connection IP from passive interception.
+          </p>
+          <a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=127935&url_id=902" target="_blank" rel="sponsored noopener" class="mt-auto min-h-[42px] inline-flex items-center gap-2 bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-sm sm:text-[15px] py-2 px-5 rounded-xl transition-colors whitespace-nowrap">
+            <span>Get NordVPN</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">open_in_new</span>
           </a>
         </article>
-        <article class="bg-white dark:bg-card rounded-xl p-6 border border-slate-200 dark:border-[#333333] shadow-sm hover:border-slate-300 dark:hover:border-[#454545] transition-colors flex flex-col items-center text-center">
-          <img src="images/nordpass_logo.png" alt="NordPass Logo" class="h-12 mb-4">
-          <h4 class="font-semibold text-base text-slate-900 dark:text-slate-100 mb-2">NordPass - Password Manager</h4>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
-            Keep your passwords and sensitive data safe with a secure and easy-to-use password manager. Store and organize all your passwords securely.
+        <article class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl p-6 border border-neutral-200/90 dark:border-white/10 hover:border-neutral-300 dark:hover:border-white/20 transition-colors flex flex-col items-start">
+          <div class="bg-white rounded-lg px-3.5 py-2 border border-neutral-200/80 dark:border-transparent inline-flex items-center justify-center mb-4">
+            <img src="images/nordpass_logo.png" alt="NordPass Logo" class="h-8 w-auto">
+          </div>
+          <h4 class="font-semibold text-[17px] sm:text-lg text-slate-900 dark:text-zinc-100 mb-2">NordPass — Password Manager</h4>
+          <p class="text-[15px] text-slate-700 dark:text-zinc-300 mb-5 leading-relaxed">
+            Save, autofill, and sync unique random credentials across desktop and mobile without memorizing them.
           </p>
-          <a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=127935&url_id=9356" target="_blank" rel="sponsored noopener" class="mt-auto bg-sky-600 hover:bg-sky-500 text-white font-bold py-2 px-5 rounded-full transition">
-            Get NordPass
+          <a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=127935&url_id=9356" target="_blank" rel="sponsored noopener" class="mt-auto min-h-[42px] inline-flex items-center gap-2 bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-sm sm:text-[15px] py-2 px-5 rounded-xl transition-colors whitespace-nowrap">
+            <span>Get NordPass</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">open_in_new</span>
           </a>
         </article>
       </div>
     </section>
 
     <!-- ================= SECURITY SCANS ================= -->
-    <section aria-label="Security Scans" class="mt-12">
-      <div class="mb-6 text-center">
-        <h3 class="font-bold text-xl text-slate-900 dark:text-slate-100 flex items-center justify-center gap-2">
-          <span class="material-symbols-outlined text-sky-500">health_and_safety</span>
-          Security Scans
+    <section aria-label="Security Scans" class="mt-12 pt-10 border-t border-neutral-200 dark:border-[#2a2a2a]">
+      <div class="mb-6">
+        <h3 class="font-bold text-[22px] sm:text-[26px] text-slate-900 dark:text-zinc-100">
+          Independent Security Scans
         </h3>
+        <p class="text-[15px] text-slate-600 dark:text-zinc-400 mt-1">
+          Verify PasswordMonkey reputation reports across third-party threat intelligence scanners.
+        </p>
       </div>
-      <div class="flex flex-wrap justify-center items-center gap-8">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4">
         <a href="https://safeweb.norton.com/report?url=passwordmonkey.org" target="_blank" rel="noopener noreferrer" class="glass-box">
-          <img src="images/trustedby_norton-secure.png" alt="Norton" class="h-12">
+          <div class="w-full h-12 rounded-lg bg-[#181817] px-2.5 flex items-center justify-center">
+            <img src="images/trustedby_norton-secure.png" alt="Norton Safe Web" class="max-h-8 w-auto object-contain">
+          </div>
           <span class="scan-title">Norton</span>
         </a>
         <a href="https://radar.cloudflare.com/scan/d1074124-c6d8-4a1f-ab1f-2b230e6dc974" target="_blank" rel="noopener noreferrer" class="glass-box">
-          <img src="images/trustedby_cloudflare-radar.png" alt="Cloudflare" class="h-12">
+          <div class="w-full h-12 rounded-lg bg-neutral-50 dark:bg-[#1a1a19] px-2.5 flex items-center justify-center">
+            <img src="images/trustedby_cloudflare-radar.png" alt="Cloudflare Radar" class="max-h-8 w-auto object-contain">
+          </div>
           <span class="scan-title">Cloudflare</span>
         </a>
         <a href="https://sitecheck.sucuri.net/results/passwordmonkey.org" target="_blank" rel="noopener noreferrer" class="glass-box">
-          <img src="images/trustedby_securi.png" alt="Sucuri" class="h-12">
+          <div class="w-full h-12 rounded-lg bg-[#192329] px-2.5 flex items-center justify-center">
+            <img src="images/trustedby_securi.png" alt="Sucuri SiteCheck" class="max-h-8 w-auto object-contain">
+          </div>
           <span class="scan-title">Sucuri</span>
         </a>
         <a href="https://global.sitesafety.trendmicro.com/result.php?https://passwordmonkey.org" target="_blank" rel="noopener noreferrer" class="glass-box">
-          <img src="images/trustedby_Trendmicro.png" alt="Trend Micro" class="h-12">
+          <div class="w-full h-12 rounded-lg bg-white px-2.5 border border-neutral-200/70 dark:border-transparent flex items-center justify-center">
+            <img src="images/trustedby_Trendmicro.png" alt="Trend Micro Site Safety" class="max-h-8 w-auto object-contain">
+          </div>
           <span class="scan-title">Trend Micro</span>
         </a>
-        <a href="https://opentip.kaspersky.com/passwordmonkey.org/" target="_blank" rel="noopener noreferrer" class="glass-box">
-          <img src="images/trustedby_kaspersky.png" alt="Kaspersky" class="h-12">
+        <a href="https://opentip.kaspersky.com/passwordmonkey.org/" target="_blank" rel="noopener noreferrer" class="glass-box col-span-2 sm:col-span-1">
+          <div class="w-full h-12 rounded-lg bg-black px-2.5 flex items-center justify-center">
+            <img src="images/trustedby_kaspersky.png" alt="Kaspersky OpenTIP" class="max-h-8 w-auto object-contain">
+          </div>
           <span class="scan-title">Kaspersky</span>
         </a>
       </div>
     </section>
 
     <!-- ================= FAQ SECTION ================= -->
-    <section aria-label="Frequently Asked Questions" class="mt-12">
-      <div class="mb-6 text-center">
-        <h3 class="font-bold text-xl text-slate-900 dark:text-slate-100 flex items-center justify-center gap-2">
-          <span class="material-symbols-outlined text-sky-500">quiz</span>
-          Frequently Asked Questions
-        </h3>
+    <section aria-label="Frequently Asked Questions" class="mt-12 pt-10 border-t border-neutral-200 dark:border-[#2a2a2a]">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+        <div>
+          <h3 class="font-bold text-[22px] sm:text-[26px] text-slate-900 dark:text-zinc-100">
+            Frequently Asked Questions
+          </h3>
+          <p class="text-[15px] text-slate-600 dark:text-zinc-400 mt-1">
+            Quick answers on length, randomness, and local-only privacy.
+          </p>
+        </div>
+        <a href="/faq/" class="inline-flex items-center gap-1.5 text-sm sm:text-[15px] font-semibold text-sky-700 dark:text-[#42b8ff] hover:underline whitespace-nowrap shrink-0">
+          <span>See all questions</span>
+          <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+        </a>
       </div>
       <div class="space-y-3">
-        
-        <details class="group bg-white dark:bg-card rounded-xl border border-slate-200 dark:border-[#333333] p-5 open:ring-1 open:ring-sky-200 dark:open:ring-sky-900 transition-all [&amp;_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-slate-100 text-sm md:text-base">
+        <details class="group pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl border border-neutral-200/90 dark:border-white/10 p-4 sm:p-5 open:border-sky-600/50 dark:open:border-[#42b8ff]/45 transition-colors [&amp;_summary::-webkit-details-marker]:hidden">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-zinc-100 text-[15px] sm:text-base min-h-[28px]">
             <span>How long should my password be?</span>
-            <span class="material-symbols-outlined text-slate-400 dark:text-slate-500 group-open:rotate-180 transition-transform duration-200">expand_more</span>
+            <span class="material-symbols-outlined text-slate-500 dark:text-zinc-400 group-open:rotate-180 transition-transform duration-200 shrink-0" aria-hidden="true">expand_more</span>
           </summary>
-          <div class="mt-3 pt-3 border-t border-slate-100 dark:border-[#2e2e2e] text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Use 15 characters or more; 16 or more is recommended. Longer passwords are far harder to crack than short complex ones. Some sites limit length — if so, use the maximum they allow and a unique password for that site.</div>
+          <div class="mt-3 pt-3 border-t border-neutral-100 dark:border-[#2e2e2e] text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">Use 15 characters or more; 16 or more is recommended. Longer passwords are far harder to crack than short complex ones. Some sites limit length — if so, use the maximum they allow and a unique password for that site.</div>
         </details>
-        <details class="group bg-white dark:bg-card rounded-xl border border-slate-200 dark:border-[#333333] p-5 open:ring-1 open:ring-sky-200 dark:open:ring-sky-900 transition-all [&amp;_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-slate-100 text-sm md:text-base">
+        <details class="group pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl border border-neutral-200/90 dark:border-white/10 p-4 sm:p-5 open:border-sky-600/50 dark:open:border-[#42b8ff]/45 transition-colors [&amp;_summary::-webkit-details-marker]:hidden">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-zinc-100 text-[15px] sm:text-base min-h-[28px]">
             <span>Should I use special characters?</span>
-            <span class="material-symbols-outlined text-slate-400 dark:text-slate-500 group-open:rotate-180 transition-transform duration-200">expand_more</span>
+            <span class="material-symbols-outlined text-slate-500 dark:text-zinc-400 group-open:rotate-180 transition-transform duration-200 shrink-0" aria-hidden="true">expand_more</span>
           </summary>
-          <div class="mt-3 pt-3 border-t border-slate-100 dark:border-[#2e2e2e] text-sm text-slate-600 dark:text-slate-400 leading-relaxed">No. Length and uniqueness matter most, not symbols. A long random password or passphrase works fine without special characters. If a site requires symbols, add them — but don't rely on them for strength.</div>
+          <div class="mt-3 pt-3 border-t border-neutral-100 dark:border-[#2e2e2e] text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">No. Length and uniqueness matter most, not symbols. A long random password or passphrase works fine without special characters. If a site requires symbols, add them — but don't rely on them for strength.</div>
         </details>
-        <details class="group bg-white dark:bg-card rounded-xl border border-slate-200 dark:border-[#333333] p-5 open:ring-1 open:ring-sky-200 dark:open:ring-sky-900 transition-all [&amp;_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-slate-100 text-sm md:text-base">
+        <details class="group pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl border border-neutral-200/90 dark:border-white/10 p-4 sm:p-5 open:border-sky-600/50 dark:open:border-[#42b8ff]/45 transition-colors [&amp;_summary::-webkit-details-marker]:hidden">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-zinc-100 text-[15px] sm:text-base min-h-[28px]">
             <span>Can I use the same password for multiple accounts?</span>
-            <span class="material-symbols-outlined text-slate-400 dark:text-slate-500 group-open:rotate-180 transition-transform duration-200">expand_more</span>
+            <span class="material-symbols-outlined text-slate-500 dark:text-zinc-400 group-open:rotate-180 transition-transform duration-200 shrink-0" aria-hidden="true">expand_more</span>
           </summary>
-          <div class="mt-3 pt-3 border-t border-slate-100 dark:border-[#2e2e2e] text-sm text-slate-600 dark:text-slate-400 leading-relaxed">No, you should never use the same password for multiple accounts. If one account is compromised, all your other accounts would be at risk. Use unique passwords for each account.</div>
+          <div class="mt-3 pt-3 border-t border-neutral-100 dark:border-[#2e2e2e] text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">No, you should never use the same password for multiple accounts. If one account is compromised, all your other accounts would be at risk. Use unique passwords for each account.</div>
         </details>
-        <details class="group bg-white dark:bg-card rounded-xl border border-slate-200 dark:border-[#333333] p-5 open:ring-1 open:ring-sky-200 dark:open:ring-sky-900 transition-all [&amp;_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-slate-100 text-sm md:text-base">
+        <details class="group pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl border border-neutral-200/90 dark:border-white/10 p-4 sm:p-5 open:border-sky-600/50 dark:open:border-[#42b8ff]/45 transition-colors [&amp;_summary::-webkit-details-marker]:hidden">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-zinc-100 text-[15px] sm:text-base min-h-[28px]">
             <span>How often should I change my passwords?</span>
-            <span class="material-symbols-outlined text-slate-400 dark:text-slate-500 group-open:rotate-180 transition-transform duration-200">expand_more</span>
+            <span class="material-symbols-outlined text-slate-500 dark:text-zinc-400 group-open:rotate-180 transition-transform duration-200 shrink-0" aria-hidden="true">expand_more</span>
           </summary>
-          <div class="mt-3 pt-3 border-t border-slate-100 dark:border-[#2e2e2e] text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Only change a password if you suspect a breach or it was exposed. There's no benefit to changing on a fixed schedule like every 3-6 months. Use a unique password for every account so one compromise doesn't spread.</div>
+          <div class="mt-3 pt-3 border-t border-neutral-100 dark:border-[#2e2e2e] text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">Only change a password if you suspect a breach or it was exposed. There's no benefit to changing on a fixed schedule like every 3-6 months. Use a unique password for every account so one compromise doesn't spread.</div>
         </details>
-        <details id="faq-home-store" class="group bg-white dark:bg-card rounded-xl border border-slate-200 dark:border-[#333333] p-5 open:ring-1 open:ring-sky-200 dark:open:ring-sky-900 transition-all [&amp;_summary::-webkit-details-marker]:hidden">
-          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-slate-100 text-sm md:text-base">
+        <details id="faq-home-store" class="group pm-film-tile bg-white/80 dark:bg-card/80 rounded-xl border border-neutral-200/90 dark:border-white/10 p-4 sm:p-5 open:border-sky-600/50 dark:open:border-[#42b8ff]/45 transition-colors [&amp;_summary::-webkit-details-marker]:hidden">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-semibold text-slate-900 dark:text-zinc-100 text-[15px] sm:text-base min-h-[28px]">
             <span>Does PasswordMonkey store or see my passwords?</span>
-            <span class="material-symbols-outlined text-slate-400 dark:text-slate-500 group-open:rotate-180 transition-transform duration-200">expand_more</span>
+            <span class="material-symbols-outlined text-slate-500 dark:text-zinc-400 group-open:rotate-180 transition-transform duration-200 shrink-0" aria-hidden="true">expand_more</span>
           </summary>
-          <div class="mt-3 pt-3 border-t border-slate-100 dark:border-[#2e2e2e] text-sm text-slate-600 dark:text-slate-400 leading-relaxed">No. PasswordMonkey never receives your passwords. Generation is entirely local to your device. We don't log, store, or transmit generated passwords. No network request carries them.</div>
+          <div class="mt-3 pt-3 border-t border-neutral-100 dark:border-[#2e2e2e] text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">No. PasswordMonkey never receives your passwords. Generation is entirely local to your device. We don't log, store, or transmit generated passwords. No network request carries them.</div>
         </details>
-      </div>
-      <div class="text-center mt-6">
-        <a href="/faq/" class="text-sky-600 dark:text-sky-400 hover:underline font-medium">See all questions &rarr;</a>
       </div>
     </section>
 
     <!-- ================= DONATE BANNER ================= -->
-    <section class="mt-12 p-6 rounded-xl bg-gradient-to-r from-sky-50 to-indigo-50 dark:from-card dark:to-sky-950/40 border border-sky-100 dark:border-sky-900/60 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="flex items-center gap-4">
-        <div class="w-12 h-12 rounded-full bg-sky-500 dark:bg-sky-600 text-white flex items-center justify-center shrink-0 shadow-sm">
-          <span class="material-symbols-outlined text-2xl">favorite</span>
+    <section class="mt-12 p-5 sm:p-6 rounded-2xl pm-film-tile bg-gradient-to-br from-white/90 via-white/80 to-sky-50/75 dark:from-card/90 dark:via-card/80 dark:to-sky-950/35 border border-sky-200/80 dark:border-[#42b8ff]/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div class="flex items-start sm:items-center gap-4">
+        <div class="w-11 h-11 rounded-xl bg-sky-500/10 dark:bg-[#42b8ff]/15 text-sky-700 dark:text-[#42b8ff] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">favorite</span>
         </div>
         <div>
-          <h4 class="font-semibold text-slate-900 dark:text-slate-100 text-base">Support open-source privacy tools</h4>
-          <p class="text-sm text-slate-600 dark:text-slate-400">PasswordMonkey is free, ad-light, and runs entirely on your device. Donations keep the generators online and independent.</p>
+          <h4 class="font-semibold text-slate-900 dark:text-zinc-100 text-[17px] sm:text-lg">Support open-source privacy tools</h4>
+          <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 mt-0.5">PasswordMonkey is free, ad-light, and runs entirely on your device. Donations keep the generators online and independent.</p>
         </div>
       </div>
-      <a href="/donate" class="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-slate-900 dark:bg-white hover:bg-slate-800 dark:hover:bg-neutral-200 text-white dark:text-slate-900 text-sm font-semibold transition-all shadow-sm active:scale-95">Donate<span aria-hidden="true">&rarr;</span></a>
+      <a href="/donate" class="shrink-0 min-h-[44px] inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-[#42b8ff] hover:bg-slate-800 dark:hover:bg-sky-400 text-white dark:text-[#09131c] text-sm sm:text-[15px] font-semibold transition-colors active:scale-95 whitespace-nowrap">
+        <span>Donate</span>
+        <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+      </a>
     </section>
 </main>
 
 <!-- QR Code Modal -->
-<div id="qr-code-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-    <div class="bg-white dark:bg-card p-8 rounded-xl shadow-lg w-full max-w-md mx-4">
-        <div class="flex justify-between items-center mb-4">
-            <h3 class="text-xl font-bold text-gray-800 dark:text-gray-100">QR Code</h3>
-            <button id="close-qr-modal-btn" class="text-gray-600 dark:text-gray-300 hover:text-black dark:hover:text-white">
-                <i class="fas fa-times text-2xl"></i>
+<div id="qr-code-modal" class="hidden fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4">
+    <div class="bg-white dark:bg-card p-6 sm:p-7 rounded-2xl border border-neutral-200 dark:border-[#2e2e2e] shadow-xl w-full max-w-md">
+        <div class="flex justify-between items-center mb-3">
+            <h3 class="text-lg font-bold text-slate-900 dark:text-zinc-100">Password QR Code</h3>
+            <button id="close-qr-modal-btn" type="button" aria-label="Close QR modal" class="min-w-[40px] min-h-[40px] inline-flex items-center justify-center rounded-xl text-slate-500 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white hover:bg-neutral-100 dark:hover:bg-[#2b2b2b] transition-colors">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">close</span>
             </button>
         </div>
-        <p class="text-gray-600 dark:text-gray-300 mb-6 text-center">
+        <p class="text-[15px] text-slate-700 dark:text-zinc-300 mb-5 text-center leading-relaxed">
             Scan this QR code with your mobile device to copy the password.
         </p>
         <div class="flex justify-center mb-4">
-            <div id="qr-code-container" class="bg-white p-4 rounded-lg">
+            <div id="qr-code-container" class="bg-white p-4 rounded-xl border border-neutral-200 dark:border-[#2e2e2e]">
                 <!-- QR code will be generated here -->
             </div>
         </div>
-        <p class="text-center text-xs text-gray-500 dark:text-gray-400">
-            <i class="fas fa-info-circle mr-1"></i> The QR code contains the generated password text.
+        <p class="text-center text-[13px] text-slate-600 dark:text-zinc-400 flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">info</span>
+            <span>The QR code contains only the generated password string.</span>
         </p>
     </div>
 </div>
@@ -689,9 +751,5 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!--@include partials/footer.html prefix=./ -->
 
 </div>
-
-<!-- BOTTOM NAVIGATION FOR MOBILE -->
-<!--@include partials/bottom-nav.html -->
-
 </body>
 </html>

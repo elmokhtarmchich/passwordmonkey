@@ -72,27 +72,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="content-wrapper">
 <!--@include partials/topbar.html prefix=/ -->
 
-    <main class="container mx-auto px-4 py-8 bg-gray-50 dark:bg-canvas">
-        <div class="max-w-4xl mx-auto bg-white dark:bg-card p-8 rounded-xl shadow-lg text-center">
-            <p class="font-mono text-6xl sm:text-7xl font-bold text-brand select-none" aria-hidden="true">404</p>
+    <main class="container mx-auto px-4 py-8">
+        <div class="max-w-4xl mx-auto pm-film-tile bg-white/80 dark:bg-card/80 p-6 sm:p-8 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm text-center">
+            <p class="font-mono text-6xl sm:text-7xl font-bold text-sky-700 dark:text-[#42b8ff] select-none" aria-hidden="true">404</p>
 
             <!-- Generic branch (default) -->
             <section id="generic-404">
-                <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 dark:text-gray-100 mt-4 mb-3">Page not found</h2>
-                <p class="text-gray-600 dark:text-gray-300 max-w-xl mx-auto mb-8">The page you are looking for doesn't exist, may have been moved, or the address was mistyped.</p>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mt-4 mb-3">Page not found</h2>
+                <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 max-w-xl mx-auto mb-8">The page you are looking for doesn't exist, may have been moved, or the address was mistyped.</p>
                 <div class="flex flex-wrap items-center justify-center gap-3">
-                    <a href="/" class="inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-600 text-white font-semibold px-6 py-2.5 rounded-lg transition-colors">
+                    <a href="/" class="inline-flex items-center justify-center gap-2 bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold px-6 py-2.5 rounded-xl transition-colors">
                         <span class="material-symbols-outlined text-xl" aria-hidden="true">home</span>
                         Go to Homepage
                     </a>
-                    <a href="/news/" class="inline-flex items-center justify-center gap-2 border border-neutral-300 dark:border-[#3a3a3a] text-neutral-700 dark:text-neutral-200 hover:border-brand hover:text-brand font-medium text-sm px-5 py-2.5 rounded-lg transition-colors">
+                    <a href="/news/" class="inline-flex items-center justify-center gap-2 border border-neutral-200 dark:border-white/15 bg-white/70 dark:bg-raised/80 text-slate-800 dark:text-zinc-200 hover:border-sky-600 dark:hover:border-[#42b8ff] hover:text-sky-700 dark:hover:text-[#42b8ff] font-medium text-sm px-5 py-2.5 rounded-xl transition-colors">
                         <span class="material-symbols-outlined text-xl" aria-hidden="true">article</span>
                         News
                     </a>
-                    <a href="/password-security-guide" class="inline-flex items-center justify-center gap-2 border border-neutral-300 dark:border-[#3a3a3a] text-neutral-700 dark:text-neutral-200 hover:border-brand hover:text-brand font-medium text-sm px-5 py-2.5 rounded-lg transition-colors">
+                    <a href="/password-security-guide" class="inline-flex items-center justify-center gap-2 border border-neutral-200 dark:border-white/15 bg-white/70 dark:bg-raised/80 text-slate-800 dark:text-zinc-200 hover:border-sky-600 dark:hover:border-[#42b8ff] hover:text-sky-700 dark:hover:text-[#42b8ff] font-medium text-sm px-5 py-2.5 rounded-xl transition-colors">
                         Password Security Guide
                     </a>
-                    <a href="/faq" class="inline-flex items-center justify-center gap-2 border border-neutral-300 dark:border-[#3a3a3a] text-neutral-700 dark:text-neutral-200 hover:border-brand hover:text-brand font-medium text-sm px-5 py-2.5 rounded-lg transition-colors">
+                    <a href="/faq" class="inline-flex items-center justify-center gap-2 border border-neutral-200 dark:border-white/15 bg-white/70 dark:bg-raised/80 text-slate-800 dark:text-zinc-200 hover:border-sky-600 dark:hover:border-[#42b8ff] hover:text-sky-700 dark:hover:text-[#42b8ff] font-medium text-sm px-5 py-2.5 rounded-xl transition-colors">
                         FAQ
                     </a>
                 </div>
@@ -100,18 +100,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
             <!-- News branch (shown for /news/ paths) -->
             <section id="news-404" hidden>
-                <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 dark:text-gray-100 mt-4 mb-3">News article not found</h2>
-                <p class="text-gray-600 dark:text-gray-300 max-w-xl mx-auto mb-6">This news address doesn't match any published article. It may have been truncated or mistyped.</p>
-                <p id="recover-note" hidden class="text-sm text-neutral-500 dark:text-neutral-400 mb-6">Checking whether this article moved&hellip;</p>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mt-4 mb-3">News article not found</h2>
+                <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 max-w-xl mx-auto mb-6">This news address doesn't match any published article. It may have been truncated or mistyped.</p>
+                <p id="recover-note" hidden class="text-[13px] text-slate-600 dark:text-zinc-400 mb-6">Checking whether this article moved&hellip;</p>
                 <div class="flex flex-col items-center gap-3 mb-8">
-                    <a id="news-cta" href="/news/" class="inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-600 text-white font-semibold px-6 py-2.5 rounded-lg transition-colors">
+                    <a id="news-cta" href="/news/" class="inline-flex items-center justify-center gap-2 bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold px-6 py-2.5 rounded-xl transition-colors">
                         <span class="material-symbols-outlined text-xl" aria-hidden="true">article</span>
                         Go to News Section
                     </a>
                 </div>
                 <div class="max-w-md mx-auto text-left">
-                    <label for="news-search" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Or search the archive:</label>
-                    <input id="news-search" type="search" autocomplete="off" placeholder="Search articles, e.g. sonicwall" class="w-full rounded-lg border border-neutral-300 dark:border-[#333333] bg-white dark:bg-raised px-4 py-2.5 text-sm text-gray-800 dark:text-gray-100 placeholder-neutral-400 dark:placeholder-neutral-500 focus:outline-none focus:border-brand focus:ring-2 focus:ring-brand-100 transition-colors">
+                    <label for="news-search" class="block text-sm font-medium text-slate-700 dark:text-zinc-300 mb-2">Or search the archive:</label>
+                    <input id="news-search" type="search" autocomplete="off" placeholder="Search articles, e.g. sonicwall" class="w-full rounded-xl border border-neutral-200 dark:border-white/10 bg-neutral-50/90 dark:bg-raised/90 px-4 py-2.5 text-sm text-slate-900 dark:text-zinc-100 placeholder-slate-500 dark:placeholder-zinc-400 focus:outline-none focus:border-sky-600 dark:focus:border-[#42b8ff] transition-colors">
                     <ul id="news-search-results" class="mt-3 space-y-2 text-left"></ul>
                 </div>
             </section>
@@ -184,7 +184,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     }
                     if (!matches.length) {
                         var p = document.createElement('p');
-                        p.className = 'text-sm text-neutral-500 dark:text-neutral-400';
+                        p.className = 'text-[14px] text-slate-600 dark:text-zinc-400';
                         p.textContent = 'No matching articles found.';
                         resultsBox.appendChild(p);
                         return;
@@ -194,12 +194,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         var li = document.createElement('li');
                         var link = document.createElement('a');
                         link.href = '/news/' + a2.file;
-                        link.className = 'block rounded-lg border border-neutral-200 dark:border-[#333333] hover:border-brand px-4 py-3 transition-colors';
+                        link.className = 'block rounded-xl border border-neutral-200/90 dark:border-white/10 bg-neutral-50/90 dark:bg-raised/90 hover:border-sky-600 dark:hover:border-[#42b8ff] px-4 py-3 transition-colors';
                         var t2 = document.createElement('span');
-                        t2.className = 'block text-sm font-medium text-neutral-800 dark:text-neutral-200';
+                        t2.className = 'block text-sm font-medium text-slate-900 dark:text-zinc-100';
                         t2.textContent = (a2.title || '').replace(/\s*\|\s*Password Monkey\s*$/i, '');
                         var d2 = document.createElement('span');
-                        d2.className = 'block text-xs text-neutral-500 dark:text-neutral-400 mt-0.5';
+                        d2.className = 'block text-xs text-slate-600 dark:text-zinc-400 mt-0.5';
                         d2.textContent = a2.published || '';
                         link.appendChild(t2);
                         link.appendChild(d2);

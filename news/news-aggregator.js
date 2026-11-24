@@ -95,35 +95,35 @@ class NewsAggregator {
 
     createArticleCard(article) {
         const articleElement = document.createElement('article');
-        articleElement.className = 'news-card bg-white rounded-lg shadow-md p-6 dark:bg-gray-800 hover:shadow-lg transition-all duration-300';
+        articleElement.className = 'news-card pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 hover:border-sky-600/40 dark:hover:border-[#42b8ff]/40 p-6 shadow-sm transition-colors duration-200';
         const displayDate = this.formatDate(article.date);
 
         articleElement.innerHTML = `
             <header class="mb-4">
-                <h2 class="text-xl font-bold text-gray-800 dark:text-gray-100 mb-2">
-                    <a href="${article.url}" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                <h2 class="text-[17px] sm:text-lg font-bold text-slate-900 dark:text-zinc-100 mb-2">
+                    <a href="${article.url}" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">
                         ${this.escapeHtml(article.title)}
                     </a>
                 </h2>
-                <div class="flex items-center text-sm text-gray-600 dark:text-gray-400">
+                <div class="flex flex-wrap items-center text-[13px] text-slate-600 dark:text-zinc-400">
                     <i class="fas fa-calendar-alt mr-2"></i>
                     <time datetime="${article.date}">${displayDate}</time>
-                    <span class="mx-2">•</span>
+                    <span class="mx-2">&bull;</span>
                     <i class="fas fa-clock mr-2"></i>
                     <span>${article.readingTime}</span>
                 </div>
             </header>
             <div class="mb-4">
-                <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                <p class="text-[15px] text-slate-700 dark:text-zinc-300 leading-relaxed">
                     ${this.escapeHtml(article.excerpt)}
                 </p>
             </div>
-            <footer class="flex items-center justify-between">
-                <a href="${article.url}" class="inline-flex items-center text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 font-medium transition-colors">
+            <footer class="flex items-center justify-between gap-3">
+                <a href="${article.url}" class="inline-flex items-center text-[14px] text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 font-semibold transition-colors">
                     Read more 
-                    <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    <i class="fas fa-arrow-right ml-2 text-xs"></i>
                 </a>
-                ${article.filename ? `<span class="text-xs text-gray-500 dark:text-gray-400">${this.escapeHtml(article.filename)}</span>` : ''}
+                ${article.filename ? `<span class="text-xs text-slate-600 dark:text-zinc-400 truncate max-w-[55%]">${this.escapeHtml(article.filename)}</span>` : ''}
             </footer>
         `;
         return articleElement;
@@ -137,9 +137,10 @@ class NewsAggregator {
             return;
         }
 
-        let paginationHTML = '<div class="flex items-center justify-center space-x-2">';
+        const btnClass = 'pagination-btn pm-film-tile px-3.5 py-2 text-[13px] font-medium text-slate-700 dark:text-zinc-300 bg-white/80 dark:bg-card/80 border border-neutral-200/90 dark:border-white/10 rounded-xl hover:border-sky-600/50 dark:hover:border-[#42b8ff]/50 transition-colors';
+        let paginationHTML = '<div class="flex flex-wrap items-center justify-center gap-2">';
         if (this.currentPage > 1) {
-            paginationHTML += `<button class="pagination-btn px-3 py-2 text-sm font-medium text-gray-500 bg-white border border-gray-300 rounded-md hover:bg-gray-50 dark:bg-gray-800 dark:border-gray-600 dark:text-gray-400 dark:hover:bg-gray-700" data-page="${this.currentPage - 1}">
+            paginationHTML += `<button class="${btnClass}" data-page="${this.currentPage - 1}">
                                 <i class="fas fa-chevron-left mr-1"></i> Previous
                                </button>`;
         }
@@ -148,14 +149,14 @@ class NewsAggregator {
         const endPage = Math.min(totalPages, this.currentPage + 2);
         for (let i = startPage; i <= endPage; i++) {
             if (i === this.currentPage) {
-                paginationHTML += `<span class="px-3 py-2 text-sm font-medium text-blue-600 bg-blue-100 border border-blue-300 rounded-md dark:bg-blue-900 dark:border-blue-700 dark:text-blue-300">${i}</span>`;
+                paginationHTML += `<span class="px-3.5 py-2 text-[13px] font-semibold bg-sky-500/15 text-sky-700 border border-sky-600/40 dark:bg-[#42b8ff]/15 dark:text-[#42b8ff] dark:border-[#42b8ff]/40 rounded-xl">${i}</span>`;
             } else {
-                paginationHTML += `<button class="pagination-btn px-3 py-2 text-sm font-medium text-gray-500 bg-white border border-gray-300 rounded-md hover:bg-gray-50 dark:bg-gray-800 dark:border-gray-600 dark:text-gray-400 dark:hover:bg-gray-700" data-page="${i}">${i}</button>`;
+                paginationHTML += `<button class="${btnClass}" data-page="${i}">${i}</button>`;
             }
         }
 
         if (this.currentPage < totalPages) {
-            paginationHTML += `<button class="pagination-btn px-3 py-2 text-sm font-medium text-gray-500 bg-white border border-gray-300 rounded-md hover:bg-gray-50 dark:bg-gray-800 dark:border-gray-600 dark:text-gray-400 dark:hover:bg-gray-700" data-page="${this.currentPage + 1}">
+            paginationHTML += `<button class="${btnClass}" data-page="${this.currentPage + 1}">
                                 Next <i class="fas fa-chevron-right ml-1"></i>
                                </button>`;
         }
@@ -172,7 +173,7 @@ class NewsAggregator {
         const startIndex = (this.currentPage - 1) * this.articlesPerPage + 1;
         const endIndex = Math.min(this.currentPage * this.articlesPerPage, this.allArticles.length);
 
-        pageInfoElement.innerHTML = `<p class="text-sm text-gray-600 dark:text-gray-400">
+        pageInfoElement.innerHTML = `<p class="text-[13px] text-slate-600 dark:text-zinc-400">
             Showing ${startIndex}-${endIndex} of ${this.allArticles.length} articles
             ${totalPages > 1 ? `(Page ${this.currentPage} of ${totalPages})` : ''}
         </p>`;
@@ -181,8 +182,9 @@ class NewsAggregator {
     setupEventListeners() {
         if (this.paginationContainer) {
             this.paginationContainer.addEventListener('click', (e) => {
-                if (e.target.classList.contains('pagination-btn')) {
-                    const page = parseInt(e.target.dataset.page);
+                const btn = e.target.closest('.pagination-btn');
+                if (btn) {
+                    const page = parseInt(btn.dataset.page);
                     this.goToPage(page);
                 }
             });
@@ -223,11 +225,12 @@ class NewsAggregator {
         this.newsContainer.innerHTML = '';
 
         if (filteredArticles.length === 0) {
+            const rawQuery = document.getElementById('news-search')?.value || '';
             this.newsContainer.innerHTML = `
-                <div class="text-center py-12">
-                    <i class="fas fa-search text-4xl text-gray-400 mb-4"></i>
-                    <p class="text-gray-600 dark:text-gray-400">No articles found matching "${document.getElementById('news-search').value}"</p>
-                    <button onclick="window.location.reload()" class="mt-4 text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300">
+                <div class="col-span-full pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 text-center py-12 px-6">
+                    <i class="fas fa-search text-4xl text-slate-500 dark:text-zinc-400 mb-4"></i>
+                    <p class="text-[15px] text-slate-700 dark:text-zinc-300">No articles found matching "${this.escapeHtml(rawQuery)}"</p>
+                    <button onclick="window.location.reload()" class="mt-4 text-[14px] font-semibold text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 transition-colors">
                         Clear search
                     </button>
                 </div>`;
@@ -265,20 +268,20 @@ class NewsAggregator {
 
     showNoArticles() {
         if (!this.newsContainer) return;
-        this.newsContainer.innerHTML = `<div class="text-center py-12">
-            <i class="fas fa-newspaper text-4xl text-gray-400 mb-4"></i>
-            <p class="text-gray-600 dark:text-gray-400">No news articles available at the moment.</p>
-            <p class="text-gray-500 dark:text-gray-500 text-sm mt-2">Check back soon for updates!</p>
+        this.newsContainer.innerHTML = `<div class="col-span-full pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 text-center py-12 px-6">
+            <i class="fas fa-newspaper text-4xl text-slate-500 dark:text-zinc-400 mb-4"></i>
+            <p class="text-[15px] text-slate-700 dark:text-zinc-300">No news articles available at the moment.</p>
+            <p class="text-slate-600 dark:text-zinc-400 text-[13px] mt-2">Check back soon for updates!</p>
         </div>`;
         this.hideLoadingState();
     }
 
     showError(message) {
         if (!this.newsContainer) return;
-        this.newsContainer.innerHTML = `<div class="text-center py-12">
-            <i class="fas fa-exclamation-triangle text-4xl text-red-400 mb-4"></i>
-            <p class="text-red-600 dark:text-red-400">${message}</p>
-            <button onclick="window.location.reload()" class="mt-4 text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300">
+        this.newsContainer.innerHTML = `<div class="col-span-full pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 text-center py-12 px-6">
+            <i class="fas fa-exclamation-triangle text-4xl text-red-500 dark:text-red-400 mb-4"></i>
+            <p class="text-[15px] text-red-700 dark:text-red-400">${this.escapeHtml(message)}</p>
+            <button onclick="window.location.reload()" class="mt-4 text-[14px] font-semibold text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 transition-colors">
                 Try again
             </button>
         </div>`;

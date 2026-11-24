@@ -86,13 +86,12 @@ function init() {
             
             // Generate new QR code using qrcode.js
             try {
-                const isDarkMode = document.documentElement.classList.contains('dark');
                 new QRCode(qrCodeContainer, {
                     text: password,
                     width: 200,
                     height: 200,
-                    colorDark: isDarkMode ? '#ffffff' : '#000000',
-                    colorLight: isDarkMode ? '#1f2937' : '#ffffff', // Matches dark:bg-gray-800
+                    colorDark: '#0f172a',
+                    colorLight: '#ffffff',
                     correctLevel: QRCode.CorrectLevel.H
                 });
             } catch (error) {
@@ -110,10 +109,16 @@ function init() {
         });
     }
     
-    // Close QR modal if clicking outside of it
+    // Close QR modal on backdrop click or Escape
     window.addEventListener('click', (event) => {
         if (event.target === qrCodeModal) {
             qrCodeModal.classList.add('hidden');
+        }
+    });
+    window.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && qrCodeModal && !qrCodeModal.classList.contains('hidden')) {
+            qrCodeModal.classList.add('hidden');
+            if (qrCodeBtn) qrCodeBtn.focus();
         }
     });
 
@@ -307,8 +312,8 @@ function init() {
                         text: password,
                         width: 200,
                         height: 200,
-                        colorDark: isDark ? '#ffffff' : '#000000',
-                        colorLight: isDark ? '#242424' : '#ffffff',
+                        colorDark: '#0f172a',
+                        colorLight: '#ffffff',
                         correctLevel: QRCode.CorrectLevel.H
                     });
                 } catch (error) {

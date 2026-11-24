@@ -67,16 +67,17 @@
 <div class="content-wrapper">
 <!--@include partials/topbar.html prefix=../../ -->
 <main class="container mx-auto px-4 py-8">
-    <div class="max-w-4xl mx-auto article bg-white dark:bg-card rounded-xl shadow-lg p-8">
-        <nav class="mb-6 text-sm text-gray-500 dark:text-gray-400">
-            <a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; <span>Secure Your First 5 Accounts</span>
+    <div class="max-w-4xl mx-auto">
+    <div class="article pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 sm:p-8">
+        <nav class="mb-5 text-[13px] text-slate-600 dark:text-zinc-400">
+            <a href="/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Home</a> &rsaquo; <a href="/guides/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Guides</a> &rsaquo; <span class="text-slate-900 dark:text-zinc-100">Secure Your First 5 Accounts</span>
         </nav>
-        <h1 class="text-3xl font-bold text-gray-800 dark:text-gray-100 mb-4">Secure Your First 5 Accounts</h1>
-        <p class="text-gray-600 dark:text-gray-300 mb-4">Last updated: October 2026</p>
-        <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">Don't change every password at once. Start with these five, in order. Change each as you next log in — not all at once.</p>
+        <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Secure Your First 5 Accounts</h1>
+        <p class="text-[13px] text-slate-600 dark:text-zinc-400 mb-5">Last updated: October 2026</p>
+        <p class="text-[15px] sm:text-base text-slate-700 dark:text-zinc-300 leading-relaxed mb-7">Don't change every password at once. Start with these five, in order. Change each as you next log in — not all at once.</p>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">The ladder</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">The ladder</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Email — it resets every other account, so protect it first</li>
             <li>Bank — your money</li>
             <li>Phone carrier — SMS-based 2FA goes to your number</li>
@@ -84,22 +85,22 @@
             <li>Main social account — your digital identity</li>
         </ol>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Change as you go</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Change as you go</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Change each password when you next log in to that account</li>
             <li>Use 15+ characters (16 or more recommended)</li>
             <li>Store each in your password manager</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Two-step verification and passkeys</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Two-step verification and passkeys</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Enable 2FA on every account that offers it</li>
             <li>Passkeys can replace passwords where supported — they're phishing-resistant</li>
             <li>Passwords still work everywhere; use passkeys where available [NEEDS SOURCE for platform support]</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">On-device checklist</h2>
-        <ul class="list-none text-gray-700 dark:text-gray-300 space-y-2 mb-4">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">On-device checklist</h2>
+        <ul class="list-none text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-4">
             <li><input type="checkbox" disabled> Email password changed (15+ chars, stored in manager)</li>
             <li><input type="checkbox" disabled> Bank password changed (15+ chars, stored in manager)</li>
             <li><input type="checkbox" disabled> Phone carrier account secured (PIN, port protection)</li>
@@ -108,24 +109,21 @@
             <li><input type="checkbox" disabled> 2FA enabled on all 5 accounts</li>
             <li><input type="checkbox" disabled> Recovery kit printed and stored safely</li>
         </ul>
-        <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">Note: This checklist stores only tick states in localStorage under the key "pm-secure-5-checklist". It never stores any passwords or secrets.</p>
+        <p class="text-[13px] text-slate-600 dark:text-zinc-400 mb-6">Note: This checklist stores only tick states in localStorage under the key "pm-secure-5-checklist". It never stores any passwords or secrets.</p>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Sources</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Sources</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>NIST SP 800-63B-4 (final Aug 2025) - digital identity guidelines</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Related guides</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
-            <li><a href="/guides/" class="text-blue-600 hover:underline">The Complete Guide to Password Safety (hub)</a></li>
-            <li><a href="/" class="text-blue-600 hover:underline">Password generator</a></li>
-            <li><a href="/faq/" class="text-blue-600 hover:underline">Frequently asked questions</a></li>
-            <li><a href="/guides/lost-password-dont-panic/" class="text-blue-600 hover:underline">Lost Your Password? Don't Panic</a></li>
-            <li><a href="/guides/password-advice-that-changed/" class="text-blue-600 hover:underline">Password Advice That Changed</a></li>
-        </ul>        <!-- Share or cite this page -->
-        <!--@include partials/share-cite-box.html prefix=../../ -->
-
-
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Related guides</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2">
+            <li><a href="/guides/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">The Complete Guide to Password Safety (hub)</a></li>
+            <li><a href="/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Password generator</a></li>
+            <li><a href="/faq/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Frequently asked questions</a></li>
+            <li><a href="/guides/lost-password-dont-panic/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Lost Your Password? Don't Panic</a></li>
+            <li><a href="/guides/password-advice-that-changed/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Password Advice That Changed</a></li>
+        </ul>
         
         <script type="application/ld+json">
         {
@@ -138,9 +136,7 @@
             "datePublished": "2026-10-01",
             "dateModified": "2026-10-28"
         }
-        </script>        <!-- Share or cite this page -->
-        <!--@include partials/share-cite-box.html prefix=../../ -->
-
+        </script>
 
         <script type="application/ld+json">
         {
@@ -153,6 +149,9 @@
             ]
         }
         </script>
+    </div>
+    <!-- Share or cite this page -->
+    <!--@include partials/share-cite-box.html prefix=../../ -->
     </div>
 </main>
 <!--@include partials/footer.html prefix=../../ -->

@@ -1,4 +1,4 @@
-﻿import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -38,7 +38,7 @@ const ROOT_FILES = [
     '_redirects',
 ];
 
-const DIRS = ['favicon_io', 'fonts', 'images', 'js', 'news', 'rss'];
+const DIRS = ['favicon_io', 'fonts', 'guides', 'images', 'js', 'news', 'rss', 'tools'];
 
 const MARKER_RE = /<!--@include\s+([^\s>]+)((?:\s+[a-zA-Z][\w-]*=(?:"[^"]*"|[^\s>]+))*)\s*-->/g;
 const GUARD_RE = /<!--@if\s+([a-zA-Z][\w-]*)-->([\s\S]*?)<!--@endif-->/g;
@@ -290,9 +290,9 @@ function computeRelated(currentFile, currentTitle, currentDescription) {
 
 function renderRelatedCard(article) {
     const title = escapeHtml(stripTitleSuffix(article.title || ''));
-    return `                    <a href="${cleanArticleUrl(article.file)}" class="block bg-white dark:bg-raised rounded-xl border border-gray-200 dark:border-[#333333] p-5 hover:border-blue-400 dark:hover:border-blue-400 transition group">
-                        <h3 class="text-base font-semibold text-gray-800 dark:text-gray-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 mb-2">${title}</h3>
-                        <div class="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
+    return `                    <a href="${cleanArticleUrl(article.file)}" class="block pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 p-5 shadow-sm hover:border-sky-600/50 dark:hover:border-[#42b8ff]/50 transition-colors group">
+                        <h3 class="text-[16px] font-semibold text-slate-900 dark:text-zinc-100 group-hover:text-sky-700 dark:group-hover:text-[#42b8ff] mb-2 transition-colors">${title}</h3>
+                        <div class="flex items-center gap-2 text-[13px] text-slate-600 dark:text-zinc-400">
                             <i class="fas fa-calendar-alt"></i><span>${formatPublishedDate(article.published)}</span>
                             <span>&middot;</span>
                             <i class="fas fa-clock"></i><span>${escapeHtml(article.readTime || '')}</span>
@@ -337,15 +337,15 @@ function renderNavSlot(article, direction) {
     if (article) {
         const title = escapeHtml(stripTitleSuffix(article.title || ''));
         const align = direction === 'older' ? '' : ' text-right';
-        return `                    <a href="${cleanArticleUrl(article.file)}" class="group flex flex-col gap-1 bg-white dark:bg-raised rounded-xl border border-gray-200 dark:border-[#333333] p-4 hover:border-blue-400 dark:hover:border-blue-400 transition${align}">
-                        <span class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">${label}</span>
-                        <span class="text-sm font-semibold text-gray-800 dark:text-gray-100 group-hover:text-blue-600 dark:group-hover:text-blue-400">${title}</span>
+        return `                    <a href="${cleanArticleUrl(article.file)}" class="group flex flex-col gap-1.5 pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 p-4 shadow-sm hover:border-sky-600/50 dark:hover:border-[#42b8ff]/50 transition-colors${align}">
+                        <span class="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-zinc-400">${label}</span>
+                        <span class="text-[14px] font-semibold text-slate-900 dark:text-zinc-100 group-hover:text-sky-700 dark:group-hover:text-[#42b8ff] transition-colors">${title}</span>
                     </a>`;
     }
     const text = direction === 'older' ? 'You&rsquo;re reading the oldest article' : 'You&rsquo;re reading the newest article';
-    return `                    <div class="flex flex-col gap-1 rounded-xl border border-gray-200 dark:border-[#333333] p-4 opacity-50 select-none" aria-disabled="true">
-                        <span class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">${label}</span>
-                        <span class="text-sm text-gray-500 dark:text-gray-400">${text}</span>
+    return `                    <div class="flex flex-col gap-1.5 pm-film-tile bg-white/50 dark:bg-card/50 rounded-2xl border border-neutral-200/70 dark:border-white/10 p-4 opacity-60 select-none" aria-disabled="true">
+                        <span class="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-zinc-400">${label}</span>
+                        <span class="text-[14px] text-slate-600 dark:text-zinc-400">${text}</span>
                     </div>`;
 }
 
@@ -398,11 +398,79 @@ function enrichTruncationCta(html, where) {
         return html;
     }
     const ctaBlock = `<p>&hellip;</p>
-                    <div class="mt-6"><a href="${sourceMatch[1]}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-5 rounded-lg transition">Continue reading at ${escapeHtml(sourceMatch[2].trim())}<i class="fas fa-external-link-alt text-sm ml-1"></i></a></div>
+                    <div class="mt-6"><a href="${sourceMatch[1]}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold py-2.5 px-5 rounded-xl transition-colors">Continue reading at ${escapeHtml(sourceMatch[2].trim())}<i class="fas fa-external-link-alt text-sm ml-1"></i></a></div>
                 `;
     html = html.replace(bodyCloseRe, (match, tail) => `${ctaBlock}</div>${tail}`);
     stats.cta += 1;
     return html;
+}
+
+function enrichThemeVisuals(html) {
+    return html
+        .replace(
+            '<main class="container mx-auto px-4 py-8 bg-gray-50 dark:bg-canvas">',
+            '<main class="container mx-auto px-4 py-8">'
+        )
+        .replace(
+            '<article class="bg-white rounded-xl shadow-lg p-8 dark:bg-card">',
+            '<article class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 sm:p-8">'
+        )
+        .replace(
+            '<nav class="mb-6 text-sm text-gray-600 dark:text-gray-400">',
+            '<nav class="mb-5 text-[13px] text-slate-600 dark:text-zinc-400">'
+        )
+        .replaceAll(
+            'class="hover:text-blue-600 dark:hover:text-blue-400"',
+            'class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors"'
+        )
+        .replace(
+            /<span class="text-gray-800 dark:text-gray-200">([^<]*)<\/span>/,
+            '<span class="text-slate-900 dark:text-zinc-100">$1</span>'
+        )
+        .replace(
+            '<header class="mb-8 pb-6 border-b border-gray-200 dark:border-[#333333]">',
+            '<header class="mb-7 pb-6 border-b border-neutral-200/90 dark:border-white/10">'
+        )
+        .replace(
+            '<h1 class="text-4xl font-bold text-gray-800 dark:text-gray-100 mb-4">',
+            '<h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-4">'
+        )
+        .replace(
+            '<div class="flex flex-wrap items-center gap-4 text-sm text-gray-600 dark:text-gray-400">',
+            '<div class="flex flex-wrap items-center gap-4 text-[13px] text-slate-600 dark:text-zinc-400">'
+        )
+        .replace(
+            '<div class="prose prose-lg max-w-none text-gray-700 dark:text-gray-300">',
+            '<div class="prose prose-lg max-w-none text-slate-700 dark:text-zinc-300">'
+        )
+        .replace(
+            '<footer class="mt-8 pt-6 border-t border-gray-200 dark:border-[#333333]">',
+            '<footer class="mt-8 pt-6 border-t border-neutral-200/90 dark:border-white/10">'
+        )
+        .replaceAll(
+            '<span class="text-sm text-gray-600 dark:text-gray-400">Share:</span>',
+            '<span class="text-[13px] text-slate-600 dark:text-zinc-400">Share:</span>'
+        )
+        .replaceAll(
+            '<div class="text-sm text-gray-600 dark:text-gray-400">',
+            '<div class="text-[13px] text-slate-600 dark:text-zinc-400">'
+        )
+        .replaceAll(
+            'class="text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition"',
+            'class="text-slate-600 dark:text-zinc-400 hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors"'
+        )
+        .replaceAll(
+            'class="text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300"',
+            'class="text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 hover:underline font-medium transition-colors"'
+        )
+        .replace(
+            '<h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-6">Related Articles</h2>',
+            '<h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-6">Related Articles</h2>'
+        )
+        .replace(
+            '<a href="/news/" class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition">',
+            '<a href="/news/" class="inline-flex items-center bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-[15px] py-3 px-6 rounded-xl transition-colors">'
+        );
 }
 
 function enrichNewsArticle(html, rel) {
@@ -417,6 +485,7 @@ function enrichNewsArticle(html, rel) {
         warnings.push(`${rel}: not found in news-manifest.json - related/prev-next skipped`);
     }
     html = enrichTruncationCta(html, rel);
+    html = enrichThemeVisuals(html);
     stats.news += 1;
     return html;
 }

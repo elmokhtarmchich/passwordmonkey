@@ -67,80 +67,78 @@
 <div class="content-wrapper">
 <!--@include partials/topbar.html prefix=../../ -->
 <main class="container mx-auto px-4 py-8">
-    <div class="max-w-4xl mx-auto article bg-white dark:bg-card rounded-xl shadow-lg p-8">
-        <nav class="mb-6 text-sm text-gray-500 dark:text-gray-400">
-            <a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; <span>Save Passwords to Your Browser</span>
+    <div class="max-w-4xl mx-auto">
+    <div class="article pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 sm:p-8">
+        <nav class="mb-5 text-[13px] text-slate-600 dark:text-zinc-400">
+            <a href="/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Home</a> &rsaquo; <a href="/guides/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Guides</a> &rsaquo; <span class="text-slate-900 dark:text-zinc-100">Save Passwords to Your Browser</span>
         </nav>
-        <h1 class="text-3xl font-bold text-gray-800 dark:text-gray-100 mb-4">Save Passwords to Your Browser</h1>
-        <p class="text-gray-600 dark:text-gray-300 mb-4">Last updated: October 2026</p>
-        <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">Your browser can save passwords for you. Here's how to do it, browser by browser. Honest note: the save prompt may not appear — if it doesn't, you can add the entry manually.</p>
+        <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Save Passwords to Your Browser</h1>
+        <p class="text-[13px] text-slate-600 dark:text-zinc-400 mb-5">Last updated: October 2026</p>
+        <p class="text-[15px] sm:text-base text-slate-700 dark:text-zinc-300 leading-relaxed mb-7">Your browser can save passwords for you. Here's how to do it, browser by browser. Honest note: the save prompt may not appear — if it doesn't, you can add the entry manually.</p>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Chrome</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Chrome</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-3">
             <li>Go to the site and log in</li>
             <li>When Chrome offers to save the password, click Save</li>
             <li>If the prompt doesn't appear: go to chrome://password-manager/passwords, click Add, and enter site, username, and password</li>
         </ol>
-        <button class="mb-6 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700" onclick="navigator.clipboard.writeText('chrome://password-manager/passwords')">Copy address: chrome://password-manager/passwords</button>
+        <button class="mb-6 px-4 py-2.5 bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-sm rounded-xl transition-colors" onclick="navigator.clipboard.writeText('chrome://password-manager/passwords')">Copy address: chrome://password-manager/passwords</button>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Edge</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Edge</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-3">
             <li>Go to the site and log in</li>
             <li>When Edge offers to save, click Save</li>
             <li>If the prompt doesn't appear: go to Settings &gt; Passwords and autofill &gt; Microsoft Password Manager</li>
         </ol>
-        <button class="mb-6 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700" onclick="navigator.clipboard.writeText('edge://settings/passwords')">Copy address: edge://settings/passwords</button>
+        <button class="mb-6 px-4 py-2.5 bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-sm rounded-xl transition-colors" onclick="navigator.clipboard.writeText('edge://settings/passwords')">Copy address: edge://settings/passwords</button>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Firefox</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Firefox</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Go to the site and log in</li>
             <li>When Firefox offers to save, click Save</li>
             <li>If the prompt doesn't appear: go to about:logins &gt; Create new login [VERIFY menu names]</li>
         </ol>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Safari / iCloud</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Safari / iCloud</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Go to the site and log in</li>
             <li>When Safari offers to save, click Save Password</li>
             <li>Manage saved passwords in the Passwords app or Settings &gt; Passwords [VERIFY menu names]</li>
         </ol>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Samsung Internet / Samsung Pass</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Samsung Internet / Samsung Pass</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>Samsung Pass is part of Samsung Wallet and works with Samsung Internet [VERIFY]</li>
             <li>Samsung Internet can also use Google autofill [VERIFY menu names]</li>
         </ol>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Opera / Brave / Vivaldi</h2>
-        <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Opera / Brave / Vivaldi</h2>
+        <ol class="list-decimal list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>These Chromium-based browsers support PasswordCredential storage</li>
             <li>Look for the save prompt when logging in, or check the browser's password settings</li>
         </ol>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Important notes</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Important notes</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>The save prompt may not appear on every site — that's normal</li>
             <li>Entries are filed under the page's origin (e.g., passwordmonkey.org), not the target site</li>
             <li>Internal chrome:// and edge:// URLs cannot be opened from a web page — use the Copy address buttons above</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Sources</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Sources</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2 mb-6">
             <li>NIST SP 800-63B-4 (final Aug 2025) - digital identity guidelines</li>
             <li>[NEEDS SOURCE: Samsung Internet menu names, Firefox about:logins exact flow, Safari Passwords app location]</li>
         </ul>
         
-        <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-3">Related guides</h2>
-        <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 space-y-2">
-            <li><a href="/guides/" class="text-blue-600 hover:underline">The Complete Guide to Password Safety (hub)</a></li>
-            <li><a href="/" class="text-blue-600 hover:underline">Password generator</a></li>
-            <li><a href="/faq/" class="text-blue-600 hover:underline">Frequently asked questions</a></li>
-            <li><a href="/guides/why-use-random-passwords/" class="text-blue-600 hover:underline">Why Use Random Passwords</a></li>
-            <li><a href="/guides/lost-password-dont-panic/" class="text-blue-600 hover:underline">Lost Your Password? Don't Panic</a></li>
-        </ul>        <!-- Share or cite this page -->
-        <!--@include partials/share-cite-box.html prefix=../../ -->
-
-
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Related guides</h2>
+        <ul class="list-disc list-inside text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 space-y-2">
+            <li><a href="/guides/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">The Complete Guide to Password Safety (hub)</a></li>
+            <li><a href="/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Password generator</a></li>
+            <li><a href="/faq/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Frequently asked questions</a></li>
+            <li><a href="/guides/why-use-random-passwords/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Why Use Random Passwords</a></li>
+            <li><a href="/guides/lost-password-dont-panic/" class="text-sky-700 dark:text-[#42b8ff] hover:underline font-medium">Lost Your Password? Don't Panic</a></li>
+        </ul>
         
         <script type="application/ld+json">
         {
@@ -153,9 +151,7 @@
             "datePublished": "2026-10-01",
             "dateModified": "2026-10-28"
         }
-        </script>        <!-- Share or cite this page -->
-        <!--@include partials/share-cite-box.html prefix=../../ -->
-
+        </script>
 
         <script type="application/ld+json">
         {
@@ -168,6 +164,9 @@
             ]
         }
         </script>
+    </div>
+    <!-- Share or cite this page -->
+    <!--@include partials/share-cite-box.html prefix=../../ -->
     </div>
 </main>
 <!--@include partials/footer.html prefix=../../ -->

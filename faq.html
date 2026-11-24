@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -70,21 +70,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="content-wrapper">
 <!--@include partials/topbar.html prefix=./ -->
 
-    <main class="container mx-auto px-4 py-8 bg-gray-50 dark:bg-canvas">
-        <div class="max-w-4xl mx-auto article bg-white dark:bg-card rounded-xl shadow-lg p-8">
-            <h1 class="text-3xl font-bold text-gray-800 dark:text-gray-100 mb-4">Frequently Asked Questions</h1>
-            <p class="text-gray-600 dark:text-gray-300 mb-2">Last reviewed: October 2026</p>
-            <input id="faq-search" type="search" placeholder="Search questions..." class="w-full mb-4 px-3 py-2 rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-card text-gray-800 dark:text-gray-100" />
-            <nav class="mb-6 flex flex-wrap gap-2">
-                <a href="#using" class="text-blue-600 hover:underline">Using the generator</a>
-                <a href="#saving" class="text-blue-600 hover:underline">Saving and reusing</a>
-                <a href="#losing" class="text-blue-600 hover:underline">Losing access</a>
-                <a href="#breach" class="text-blue-600 hover:underline">After a breach</a>
-                <a href="#beyond" class="text-blue-600 hover:underline">Beyond passwords</a>
-                <a href="#about" class="text-blue-600 hover:underline">About us</a>
-            </nav>
+    <main class="container mx-auto px-4 py-8">
+        <div class="max-w-4xl mx-auto article pm-faq-list">
+            <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 sm:p-8 mb-8">
+                <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-2">Frequently Asked Questions</h1>
+                <p class="text-[13px] text-slate-600 dark:text-zinc-400 mb-5">Last reviewed: October 2026</p>
+                <input id="faq-search" type="search" placeholder="Search questions..." class="w-full mb-5 px-4 py-2.5 rounded-xl border border-neutral-200 dark:border-white/10 bg-neutral-50/90 dark:bg-raised/90 text-[15px] text-slate-900 dark:text-zinc-100 placeholder-slate-500 dark:placeholder-zinc-400 focus:outline-none focus:border-sky-600 dark:focus:border-[#42b8ff]" />
+                <nav class="flex flex-wrap gap-x-4 gap-y-2 text-[14px] font-medium">
+                    <a href="#using" class="text-sky-700 dark:text-[#42b8ff] hover:underline">Using the generator</a>
+                    <a href="#saving" class="text-sky-700 dark:text-[#42b8ff] hover:underline">Saving and reusing</a>
+                    <a href="#losing" class="text-sky-700 dark:text-[#42b8ff] hover:underline">Losing access</a>
+                    <a href="#breach" class="text-sky-700 dark:text-[#42b8ff] hover:underline">After a breach</a>
+                    <a href="#beyond" class="text-sky-700 dark:text-[#42b8ff] hover:underline">Beyond passwords</a>
+                    <a href="#about" class="text-sky-700 dark:text-[#42b8ff] hover:underline">About us</a>
+                </nav>
+            </div>
 
-            <h2 id="using" class="text-2xl font-bold text-gray-800 dark:text-gray-100 mt-6 mb-3">Using the generator</h2>
+            <h2 id="using" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mt-8 mb-4">Using the generator</h2>
             <details id="faq-using-safe"><summary>Is it safe to use the PasswordMonkey generator?</summary><p><strong>Yes. All password generation happens in your browser using the Web Crypto API.</strong></p><p>PasswordMonkey never sees, stores, or transmits your passwords. Nothing leaves your device. Randomness comes from your device's hardware random number generator via crypto.getRandomValues().</p><p><a href="/guides/why-use-random-passwords/">Learn more about why use random passwords</a></p></details>
             <details id="faq-saving-manager"><summary>Does PasswordMonkey store or see my passwords?</summary><p><strong>No. PasswordMonkey never receives your passwords.</strong></p><p>Generation is entirely local to your device. We don't log, store, or transmit generated passwords. No network request carries them.</p><p><a href="/guides/why-use-random-passwords/">Learn more about why use random passwords</a></p></details>
             <details id="faq-length"><summary>How long should my password be?</summary><p><strong>Use 15 characters or more; 16 or more is recommended.</strong></p><p>NIST SP 800-63B-4 sets a 15-character minimum for single-factor passwords and allows at least 64. Longer passwords are exponentially harder to crack. If a site limits length, use the maximum it allows and a unique password for that site.</p><p><a href="/guides/why-use-random-passwords/">Learn more about why use random passwords</a></p></details>
@@ -97,7 +99,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <details id="faq-randomness"><summary>How does PasswordMonkey ensure password randomness?</summary><p><strong>Via the Web Crypto API's crypto.getRandomValues().</strong></p><p>This provides cryptographically secure random numbers from your device's hardware RNG — the same technology used by banks and security applications.</p><p><a href="/guides/password-advice-that-changed/">Learn more about password advice that changed</a></p></details>
             <details id="faq-online-offline"><summary>What's the difference between online and offline password generators?</summary><p><strong>PasswordMonkey runs in your browser but processes locally like an offline tool.</strong></p><p>You get web convenience without server-side generation risks. All processing happens on your device; nothing is sent anywhere.</p><p><a href="/guides/why-use-random-passwords/">Learn more about why use random passwords</a></p></details>
 
-            <h2 id="saving" class="text-2xl font-bold text-gray-800 dark:text-gray-100 mt-6 mb-3">Saving and reusing</h2>
+            <h2 id="saving" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mt-8 mb-4">Saving and reusing</h2>
             <details id="faq-safe-use"><summary>Is PasswordMonkey safe to use?</summary><p><strong>Yes. All generation happens in your browser; nothing is stored or transmitted.</strong></p><p>Passwords are created locally via the Web Crypto API and never sent to our servers. The page uses GTM and AdSense for aggregate traffic measurement — neither sees your generated passwords.</p><p><a href="/guides/why-use-random-passwords/">Learn more about why use random passwords</a></p></details>
             <details id="faq-where-save"><summary>Where should I save my passwords?</summary><p><strong>In a password manager.</strong></p><p>Use a browser-built-in manager or a dedicated password manager. Never store passwords in notes apps, spreadsheets, email to yourself, or screenshots — those aren't designed to protect secrets.</p><p><a href="/guides/where-to-save-passwords/">Learn more about where to save passwords</a></p></details>
             <details id="faq-browser-save"><summary>Is it safe to save passwords in my browser?</summary><p><strong>Yes, browsers can save passwords.</strong></p><p>Browsers store encrypted credentials on your device. One caveat: entries are filed under the page's origin (passwordmonkey.org for this site), not under the target site the password is for.</p><p><a href="/guides/save-password-to-browser/">Learn more about saving passwords to browser</a></p></details>
@@ -108,20 +110,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <details id="faq-biz-length"><summary>What password length should businesses use?</summary><p><strong>Use at least 15 characters; 16 or more is recommended.</strong></p><p>NIST allows up to 64+ characters. Standard accounts: 16-20. Admin accounts: 20-25. Financial accounts: 25+. API keys: 32+. Longer is always fine.</p><p><a href="/guides/why-use-random-passwords/">Learn more about why use random passwords</a></p></details>
             <details id="faq-compare"><summary>How does PasswordMonkey compare to LastPass, Dashlane, Bitwarden?</summary><p><strong>PasswordMonkey is free, needs no account, and stores nothing.</strong></p><p>LastPass/Dashlane/Bitwarden are password managers with storage and autofill. PasswordMonkey is a generator only — use it to create passwords, then save them in your manager of choice.</p><p><a href="/guides/where-to-save-passwords/">Learn more about where to save passwords</a></p></details>
 
-            <h2 id="losing" class="text-2xl font-bold text-gray-800 dark:text-gray-100 mt-6 mb-3">Losing access</h2>
+            <h2 id="losing" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mt-8 mb-4">Losing access</h2>
             <details id="faq-forgot"><summary>What if I forget a password?</summary><p><strong>Use the site's "forgot password" reset flow.</strong></p><p>Most sites reset by email. If you saved it in a password manager, check there first. Never reuse an old password when resetting — generate a new random one.</p><p><a href="/guides/lost-password-dont-panic/">Learn more about lost password don't panic</a></p></details>
             <details id="faq-lost-phone"><summary>What if I lose my phone?</summary><p><strong>Use your password manager on another device, or your recovery codes.</strong></p><p>Install your manager on a new device and sign in with your master password. Keep recovery codes and your emergency kit safe (paper, locked drawer) so you can regain access.</p><p><a href="/tools/recovery-kit/">Learn more about recovery kit</a></p></details>
             <details id="faq-forgot-master"><summary>What if I forget my password manager's master password?</summary><p><strong>It may be unrecoverable.</strong></p><p>Bitwarden cannot reset a forgotten master password. 1Password uses an Emergency Kit (Secret Key) and recovery codes. Apple needs a trusted device passcode, recovery contact, or recovery key. No "forgot master password" reset exists — that's the encryption's purpose.</p><p><a href="/tools/recovery-kit/">Learn more about recovery kit</a></p></details>
 
-            <h2 id="breach" class="text-2xl font-bold text-gray-800 dark:text-gray-100 mt-6 mb-3">After a breach</h2>
+            <h2 id="breach" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mt-8 mb-4">After a breach</h2>
             <details id="faq-exposed"><summary>How do I know if a password was exposed?</summary><p><strong>Chrome warns about exposed passwords; Edge has Password Monitor.</strong></p><p>Your password manager may also monitor for breaches and alert you if a saved password appears in a known breach. Act on those warnings promptly.</p><p><a href="/guides/lost-password-dont-panic/">Learn more about lost password don't panic</a></p></details>
             <details id="faq-change-first"><summary>What do I change first after a breach?</summary><p><strong>Change the breached password first.</strong></p><p>Then change any other account where you reused the same password. NIST says change on evidence of compromise — not on a fixed schedule. Use unique random passwords going forward.</p><p><a href="/guides/lost-password-dont-panic/">Learn more about lost password don't panic</a></p></details>
 
-            <h2 id="beyond" class="text-2xl font-bold text-gray-800 dark:text-gray-100 mt-6 mb-3">Beyond passwords</h2>
+            <h2 id="beyond" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mt-8 mb-4">Beyond passwords</h2>
             <details id="faq-2fa"><summary>Do I need two-step verification?</summary><p><strong>Yes, where available.</strong></p><p>Two-step verification adds a second check beyond your password — an app code or security key. Even if your password is stolen, the second step protects your account.</p><p><a href="/guides/secure-your-first-5-accounts/">Learn more about secure your first 5 accounts</a></p></details>
             <details id="faq-passkeys"><summary>What are passkeys, and do they replace passwords?</summary><p><strong>Passkeys are a password-free sign-in option supported by many platforms.</strong></p><p>They can replace passwords where offered. Passwords still work everywhere, so use passkeys where available and strong random passwords elsewhere.</p><p><a href="/guides/secure-your-first-5-accounts/">Learn more about secure your first 5 accounts</a></p></details>
 
-            <h2 id="about" class="text-2xl font-bold text-gray-800 dark:text-gray-100 mt-6 mb-3">About us</h2>
+            <h2 id="about" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mt-8 mb-4">About us</h2>
             <details id="faq-affiliate"><summary>Are there affiliate links?</summary><p><strong>Yes. Some product links are affiliate links marked "sponsored."</strong></p><p>They're kept separate from educational content and help support the site. They never influence our security advice.</p><p><a href="/donate">Learn more about donate</a></p></details>
             <details id="faq-money"><summary>How do you make money?</summary><p><strong>Through affiliate links and donations.</strong></p><p>Password generation itself is free and private. We don't sell your data or show your passwords to anyone.</p><p><a href="/donate">Learn more about donate</a></p></details>
             <details id="faq-platform-reqs"><summary>Are there specific requirements for different social media platforms?</summary><p><strong>Platform minimums vary (for example, some require 6 or 8 characters).</strong></p><p>These platform-specific minimums are not in the NIST fact sheet — check each platform directly for current requirements. NIST's 15-character minimum is a safer baseline.</p><p><a href="/guides/why-use-random-passwords/">Learn more about why use random passwords</a></p></details>

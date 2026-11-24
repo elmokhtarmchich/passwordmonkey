@@ -375,23 +375,23 @@ async function buildArticleHtml(item) {
   <!-- M3 Top App Bar (subpage variant: no quick-copy button) -->
 <!--@include partials/topbar.html prefix=../ -->
 
-    <main class="container mx-auto px-4 py-8 bg-gray-50 dark:bg-canvas">
+    <main class="container mx-auto px-4 py-8">
         <div class="max-w-4xl mx-auto">
             <!-- Breadcrumb Navigation -->
-            <nav class="mb-6 text-sm text-gray-600 dark:text-gray-400">
-                <a href="../" class="hover:text-blue-600 dark:hover:text-blue-400">Home</a>
-                <span class="mx-2">→</span>
-                <a href="/news/" class="hover:text-blue-600 dark:hover:text-blue-400">News</a>
-                <span class="mx-2">→</span>
-                <span class="text-gray-800 dark:text-gray-200">${item.title}</span>
+            <nav class="mb-5 text-[13px] text-slate-600 dark:text-zinc-400">
+                <a href="../" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Home</a>
+                <span class="mx-2">&rarr;</span>
+                <a href="/news/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">News</a>
+                <span class="mx-2">&rarr;</span>
+                <span class="text-slate-900 dark:text-zinc-100">${item.title}</span>
             </nav>
 
             <!-- Article Content -->
-            <article class="bg-white rounded-xl shadow-lg p-8 dark:bg-card">
+            <article class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 sm:p-8">
                 <!-- Article Header -->
-                <header class="mb-8 pb-6 border-b border-gray-200 dark:border-[#333333]">
-                    <h1 class="text-4xl font-bold text-gray-800 dark:text-gray-100 mb-4">${item.title}</h1>
-                    <div class="flex flex-wrap items-center gap-4 text-sm text-gray-600 dark:text-gray-400">
+                <header class="mb-7 pb-6 border-b border-neutral-200/90 dark:border-white/10">
+                    <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-4">${item.title}</h1>
+                    <div class="flex flex-wrap items-center gap-4 text-[13px] text-slate-600 dark:text-zinc-400">
                         <div class="flex items-center">
                             <i class="fas fa-calendar-alt mr-2"></i>
                             <time datetime="${publishDateYMD}">${publishDateHuman}</time>
@@ -413,24 +413,24 @@ async function buildArticleHtml(item) {
                 </div>
 
                 <!-- Article Footer -->
-                <footer class="mt-8 pt-6 border-t border-gray-200 dark:border-[#333333]">
+                <footer class="mt-8 pt-6 border-t border-neutral-200/90 dark:border-white/10">
                     <div class="flex flex-wrap items-center justify-between gap-4">
                         <div class="flex items-center space-x-4">
-                            <span class="text-sm text-gray-600 dark:text-gray-400">Share:</span>
-                            <a href="#" class="text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition" aria-label="Share on Twitter">
+                            <span class="text-[13px] text-slate-600 dark:text-zinc-400">Share:</span>
+                            <a href="#" class="text-slate-600 dark:text-zinc-400 hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors" aria-label="Share on Twitter">
                                 <i class="fab fa-twitter text-xl"></i>
                             </a>
-                            <a href="#" class="text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition" aria-label="Share on Facebook">
+                            <a href="#" class="text-slate-600 dark:text-zinc-400 hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors" aria-label="Share on Facebook">
                                 <i class="fab fa-facebook text-xl"></i>
                             </a>
-                            <a href="#" class="text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition" aria-label="Share on LinkedIn">
+                            <a href="#" class="text-slate-600 dark:text-zinc-400 hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors" aria-label="Share on LinkedIn">
                                 <i class="fab fa-linkedin text-xl"></i>
                             </a>
                         </div>
 
                         <!-- Source/Reference if applicable -->
-                        <div class="text-sm text-gray-600 dark:text-gray-400">
-                            Source: <a href="${proxiedLink}" target="_blank" rel="nofollow noopener" class="text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300">${item.source}</a>
+                        <div class="text-[13px] text-slate-600 dark:text-zinc-400">
+                            Source: <a href="${proxiedLink}" target="_blank" rel="nofollow noopener" class="text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 hover:underline font-medium transition-colors">${item.source}</a>
                         </div>
                     </div>
                 </footer>
@@ -438,14 +438,14 @@ async function buildArticleHtml(item) {
 
             <!-- Related Articles Section -->
             <section class="mt-12">
-                <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-6">Related Articles</h2>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-6">Related Articles</h2>
                 <div class="grid md:grid-cols-2 gap-6">
                 </div>
             </section>
 
             <!-- Back to News Button -->
             <div class="mt-8 text-center">
-                <a href="/news/" class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition">
+                <a href="/news/" class="inline-flex items-center bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-[15px] py-3 px-6 rounded-xl transition-colors">
                     <i class="fas fa-arrow-left mr-2"></i>
                     Back to News
                 </a>

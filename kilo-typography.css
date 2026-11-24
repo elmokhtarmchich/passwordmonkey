@@ -24,7 +24,7 @@ main p, main p[class], main p strong, main p em, main p b, main p small, main li
     font-family: var(--kilo-display) !important;
 }
 
-header nav a, header nav a[class], #mobile-menu a, #mobile-menu a[class], .sidebar-nav a, .sidebar-actions button {
+header nav a, header nav a[class], #mobile-menu a, #mobile-menu a[class], .sidebar-nav a, .sidebar-nav a span:not(.material-symbols-outlined), .sidebar-nav .more-menu-btn, .sidebar-nav .more-menu-btn span:not(.material-symbols-outlined), .sidebar-actions button, .sidebar-actions button span:not(.material-symbols-outlined), .bottom-nav .nav-item, .bottom-nav .nav-item span:not(.material-symbols-outlined), .more-menu, .more-menu .more-item, .more-menu .more-item span:not(.material-symbols-outlined), .pw-tile .tile-title {
     font-family: var(--kilo-display) !important;
 }
 
@@ -34,19 +34,20 @@ main h1, main h1[class] {
 }
 
 main h2, main h2[class] {
-    font-family: var(--kilo-mono) !important;
-    font-weight: 800 !important;
+    font-family: var(--kilo-accent) !important;
+    font-weight: 700 !important;
 }
 
 main section h3, main section h3[class] {
-    font-family: var(--kilo-mono) !important;
-    font-weight: 800 !important;
+    font-family: var(--kilo-display) !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
 }
 
 main h4, main h4[class], #qr-code-modal h3 {
     font-family: var(--kilo-display) !important;
-    font-weight: 700 !important;
-    letter-spacing: -0.025em !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.015em !important;
 }
 
 span.font-mono, main li span.font-mono, code, pre, .glass-box .scan-title, #length-value, footer nav a {
@@ -55,25 +56,27 @@ span.font-mono, main li span.font-mono, code, pre, .glass-box .scan-title, #leng
 
 main a[href="/donate"] {
     font-family: var(--kilo-accent) !important;
-    letter-spacing: 0.05em !important;
+    letter-spacing: 0.02em !important;
 }
 
-body.kilo-home main h2 {
+body.kilo-home main h2,
+body.kilo-home main h2.hero-headline {
     font-family: var(--kilo-accent) !important;
-    font-size: clamp(1.75rem, 5.4vw, 60px) !important;
-    font-weight: 500 !important;
-    line-height: 1.05 !important;
-    letter-spacing: -0.025em !important;
+    font-size: clamp(2rem, 3.1vw, 2.75rem) !important;
+    font-weight: 600 !important;
+    line-height: 1.12 !important;
+    letter-spacing: -0.03em !important;
+    text-wrap: balance;
 }
 
 body.kilo-home main div[class*="uppercase"] {
     font-family: var(--kilo-accent) !important;
-    font-weight: 700 !important;
+    font-weight: 600 !important;
 }
 
 body.kilo-home main article > a {
     font-family: var(--kilo-accent) !important;
-    letter-spacing: 0.05em !important;
+    letter-spacing: 0.02em !important;
 }
 
 #generate-btn, #qr-code-btn, .copy-btn {
@@ -82,11 +85,11 @@ body.kilo-home main article > a {
 
 #generate-btn {
     font-weight: 700 !important;
-    letter-spacing: 0.05em !important;
+    letter-spacing: 0.02em !important;
 }
 
 #qr-code-btn {
-    letter-spacing: 0.05em !important;
+    letter-spacing: 0.02em !important;
 }
 
 #generated-password {
@@ -103,4 +106,90 @@ body.kilo-home main article > a {
 .title-font.title-font {
     font-family: 'MatrixtypeDisplay', sans-serif !important;
     color: #39FF14 !important;
+}
+
+/* Sitewide unified JetBrains Mono typography (preserves icon fonts and .title-font logo) */
+html body,
+html body *:not(.material-symbols-outlined):not(.title-font):not(i):not(.fa):not(.fas):not(.far):not(.fab):not(.fa-solid):not(.fa-regular):not(.fa-brands),
+html body main h1,
+html body main h1[class],
+html body main h2,
+html body main h2[class],
+html body main h2.hero-headline,
+html body main section h3,
+html body main section h3[class],
+html body main h4,
+html body main h4[class],
+html body main p,
+html body main p[class],
+html body main li,
+html body main li[class],
+html body main summary,
+html body main summary[class],
+html body main details > div,
+html body main label,
+html body main label[class],
+html body main div[class*="uppercase"],
+html body .sidebar-nav a,
+html body .sidebar-nav a span:not(.material-symbols-outlined),
+html body .sidebar-nav .more-menu-btn,
+html body .sidebar-nav .more-menu-btn span:not(.material-symbols-outlined),
+html body .sidebar-actions button,
+html body .sidebar-actions button span:not(.material-symbols-outlined),
+html body .bottom-nav .nav-item,
+html body .bottom-nav .nav-item span:not(.material-symbols-outlined),
+html body .more-menu,
+html body .more-menu .more-item,
+html body .more-menu .more-item span:not(.material-symbols-outlined),
+html body .pw-tile .tile-title,
+html body footer p,
+html body footer p[class],
+html body footer nav a {
+    font-family: var(--kilo-mono) !important;
+}
+
+/* Subpage readability & typographic hierarchy harmonized with homepage */
+body:not(.kilo-home) main h1 {
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+body:not(.kilo-home) main h2 {
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+}
+body:not(.kilo-home) .prose,
+body:not(.kilo-home) .prose p,
+body:not(.kilo-home) .prose li {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+}
+body:not(.kilo-home) .prose h2 {
+    margin-top: 1.75rem;
+    margin-bottom: 0.75rem;
+}
+body:not(.kilo-home) .prose h3 {
+    margin-top: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+html body .title-font.title-font {
+    font-family: 'MatrixtypeDisplay', sans-serif !important;
+}
+
+html body .material-symbols-outlined,
+html body span.material-symbols-outlined[class] {
+    font-family: 'Material Symbols Outlined', 'Material Symbols', sans-serif !important;
+}
+
+html body i,
+html body .fas,
+html body .fa,
+html body .fa-solid,
+html body .fa-regular {
+    font-family: 'Font Awesome 6 Free', 'fa-solid-900', 'fa-regular-400' !important;
+}
+
+html body .fab,
+html body .fa-brands {
+    font-family: 'Font Awesome 6 Brands', 'fa-brands-400' !important;
 }

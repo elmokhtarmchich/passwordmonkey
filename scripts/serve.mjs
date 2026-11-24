@@ -43,9 +43,11 @@ function resolvePath(urlPath) {
     if (fs.existsSync(indexHtml)) return indexHtml;
   }
 
-  // Clean-URL handling: /about -> /about.html
-  if (fs.existsSync(target + '.html') && fs.statSync(target + '.html').isFile()) {
-    return target + '.html';
+  // Clean-URL handling: /about or /faq/ -> /about.html or /faq.html
+  const trimmedUrl = cleanUrl.length > 1 ? cleanUrl.replace(/\/+$/, '') : cleanUrl;
+  const htmlTarget = path.join(DIST_DIR, trimmedUrl) + '.html';
+  if (fs.existsSync(htmlTarget) && fs.statSync(htmlTarget).isFile()) {
+    return htmlTarget;
   }
 
   // Fallback to 404.html
@@ -87,9 +89,9 @@ const DEFAULT_PORT = parseInt(process.env.PORT || '3000', 10);
 
 export function startServer(port = DEFAULT_PORT) {
   const server = createStaticServer();
-  server.listen(port, () => {
+  server.listen(port, '0.0.0.0', () => {
     console.log(`PasswordMonkey local preview server running:`);
-    console.log(`  > http://localhost:${port}/`);
+    console.log(`  > http://0.0.0.0:${port}/`);
     console.log(`  Serving dist/ with Cloudflare Pages clean-URL routing`);
   }).on('error', (err) => {
     if (err.code === 'EADDRINUSE') {

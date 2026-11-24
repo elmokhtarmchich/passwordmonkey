@@ -109,8 +109,6 @@
 <!--@include partials/head-assets.html prefix=../ -->
 </head>
 <body class="bg-gray-50 dark:bg-canvas min-h-screen font-sans">
-    <!--#include virtual="/templates/navigation.html" -->
-
 <!--@include partials/sidebar.html active=news -->
 
 <!-- RIGHT COLUMN -->
@@ -118,22 +116,22 @@
   <!-- M3 Top App Bar (subpage variant: no quick-copy button) -->
 <!--@include partials/topbar.html prefix=../ -->
 
-    <main class="container mx-auto px-4 py-8 bg-gray-50 dark:bg-canvas">
+    <main class="container mx-auto px-4 py-8">
         <div class="max-w-6xl mx-auto">
             <!-- Breadcrumb Navigation -->
-            <nav class="mb-6 text-sm text-gray-600 dark:text-gray-400">
-                <a href="../" class="hover:text-blue-600 dark:hover:text-blue-400">Home</a>
-                <span class="mx-2">→</span>
-                <span class="text-gray-800 dark:text-gray-200">Password Security News</span>
+            <nav class="mb-6 text-[13px] text-slate-600 dark:text-zinc-400">
+                <a href="../" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">Home</a>
+                <span class="mx-2">&rarr;</span>
+                <span class="text-slate-900 dark:text-zinc-100">Password Security News</span>
             </nav>
 
             <!-- Page Header -->
-            <header class="text-center mb-12">
-                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 dark:text-gray-100 mb-6">
-                    <i class="fas fa-newspaper text-blue-600 mr-4"></i>
+            <header class="text-center mb-10">
+                <h1 class="text-2xl sm:text-4xl font-bold text-slate-900 dark:text-zinc-100 mb-4">
+                    <i class="fas fa-newspaper text-sky-700 dark:text-[#42b8ff] mr-3"></i>
                     Password Security News
                 </h1>
-                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                <p class="text-[15px] sm:text-base text-slate-700 dark:text-zinc-300 max-w-3xl mx-auto leading-relaxed">
                     Stay updated on the latest password safety news, data breaches, and cybersecurity trends. 
                     Get expert insights and practical tips to protect your digital life.
                 </p>
@@ -141,10 +139,10 @@
 
             <!-- Search and Filter Section -->
             <section class="mb-8">
-                <div class="bg-white dark:bg-card rounded-lg shadow-md p-6">
+                <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6">
                     <div class="flex flex-col md:flex-row gap-4 items-center justify-between">
-                        <div class="flex-1 max-w-md">
-                            <label for="news-search" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                        <div class="flex-1 w-full max-w-md">
+                            <label for="news-search" class="block text-[13px] font-medium text-slate-700 dark:text-zinc-300 mb-2">
                                 Search Articles
                             </label>
                             <div class="relative">
@@ -152,18 +150,18 @@
                                     type="text" 
                                     id="news-search" 
                                     placeholder="Search for articles, keywords, or topics..."
-                                    class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:bg-raised dark:border-[#454545] dark:text-gray-100 dark:placeholder-gray-400"
+                                    class="w-full pl-10 pr-4 py-2.5 text-[15px] bg-white/90 dark:bg-raised border border-neutral-300 dark:border-white/15 rounded-xl text-slate-900 dark:text-zinc-100 placeholder-slate-500 dark:placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-sky-600/40 dark:focus:ring-[#42b8ff]/40 focus:border-sky-600 dark:focus:border-[#42b8ff] transition-colors"
                                 >
-                                <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                                <i class="fas fa-search absolute left-3.5 top-1/2 transform -translate-y-1/2 text-slate-500 dark:text-zinc-400"></i>
                             </div>
                         </div>
                         
                         <div class="flex items-center space-x-4">
-                            <div class="text-sm text-gray-600 dark:text-gray-400">
-                                <i class="fas fa-rss mr-2"></i>
+                            <div class="text-[13px] text-slate-600 dark:text-zinc-400">
+                                <i class="fas fa-rss text-sky-700 dark:text-[#42b8ff] mr-2"></i>
                                 <span>RSS Feed</span>
                             </div>
-                            <a href="#" class="text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 text-sm font-medium">
+                            <a href="../rss/" class="text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 text-[13px] font-semibold transition-colors">
                                 Subscribe to Updates
                             </a>
                         </div>
@@ -182,12 +180,12 @@
                 <div id="news-list" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                     <!-- Article Template -->
                     <template id="article-template">
-                        <article class="bg-white dark:bg-card rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                        <article class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm overflow-hidden hover:border-sky-600/40 dark:hover:border-[#42b8ff]/40 transition-colors">
                             <div class="p-6">
-                                <h2 class="text-xl font-bold text-gray-800 dark:text-gray-100 mb-2 line-clamp-2">
-                                    <a href="#" class="hover:text-blue-600 dark:hover:text-blue-400"></a>
+                                <h2 class="text-[17px] sm:text-lg font-bold text-slate-900 dark:text-zinc-100 mb-2 line-clamp-2">
+                                    <a href="#" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors"></a>
                                 </h2>
-                                <div class="flex items-center gap-4 text-sm text-gray-600 dark:text-gray-400 mb-3">
+                                <div class="flex items-center gap-4 text-[13px] text-slate-600 dark:text-zinc-400 mb-3">
                                     <time class="flex items-center">
                                         <i class="fas fa-calendar-alt mr-2"></i>
                                         <span class="article-date"></span>
@@ -197,8 +195,8 @@
                                         <span class="article-reading-time"></span>
                                     </div>
                                 </div>
-                                <p class="text-gray-600 dark:text-gray-300 mb-4 line-clamp-3 article-excerpt"></p>
-                                <a href="#" class="text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 font-medium inline-flex items-center">
+                                <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 mb-4 line-clamp-3 article-excerpt"></p>
+                                <a href="#" class="text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 text-[14px] font-semibold inline-flex items-center transition-colors">
                                     Read more
                                     <i class="fas fa-arrow-right ml-2"></i>
                                 </a>
@@ -209,8 +207,8 @@
 
                 <!-- Loading State -->
                 <div id="loading-state" class="text-center py-12">
-                    <div class="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600"></div>
-                    <p class="mt-4 text-gray-600 dark:text-gray-400">Loading news articles...</p>
+                    <div class="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-sky-700 dark:border-[#42b8ff]"></div>
+                    <p class="mt-4 text-[15px] text-slate-600 dark:text-zinc-400">Loading news articles...</p>
                 </div>
 
                 <!-- Pagination -->
@@ -221,24 +219,24 @@
 
             <!-- Newsletter Signup -->
             <section class="mt-16">
-                <div class="bg-gradient-to-r from-blue-600 to-blue-700 rounded-xl shadow-lg p-8 text-center text-white">
-                    <h2 class="text-2xl font-bold mb-4">Stay Updated on Password Security</h2>
-                    <p class="text-blue-100 mb-6 max-w-2xl mx-auto">
+                <div class="pm-film-tile bg-gradient-to-br from-white/90 via-white/80 to-sky-50/75 dark:from-card/90 dark:via-card/80 dark:to-sky-950/35 border border-sky-200/80 dark:border-[#42b8ff]/25 rounded-2xl shadow-sm p-6 sm:p-8 text-center">
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-3">Stay Updated on Password Security</h2>
+                    <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 mb-6 max-w-2xl mx-auto">
                         Get the latest password security news, data breach alerts, and cybersecurity tips delivered to your inbox. 
                         No spam, just valuable security insights.
                     </p>
-                    <div class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                    <div class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
                         <input 
                             type="email" 
                             placeholder="Enter your email address"
-                            class="flex-1 px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-white focus:ring-opacity-50"
+                            class="flex-1 px-4 py-3 text-[15px] rounded-xl bg-white/90 dark:bg-raised border border-neutral-300 dark:border-white/15 text-slate-900 dark:text-zinc-100 placeholder-slate-500 dark:placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-sky-600/40 dark:focus:ring-[#42b8ff]/40 focus:border-sky-600 dark:focus:border-[#42b8ff]"
                         >
-                        <button class="bg-white text-blue-600 font-semibold px-6 py-3 rounded-lg hover:bg-gray-100 transition-colors">
+                        <button class="bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-[15px] px-6 py-3 rounded-xl transition-colors">
                             Subscribe
                         </button>
                     </div>
-                    <p class="text-blue-200 text-sm mt-4">
-                        <i class="fas fa-shield-alt mr-2"></i>
+                    <p class="text-slate-600 dark:text-zinc-400 text-[13px] mt-4">
+                        <i class="fas fa-shield-alt text-sky-700 dark:text-[#42b8ff] mr-2"></i>
                         We respect your privacy. Unsubscribe at any time.
                     </p>
                 </div>
@@ -246,32 +244,32 @@
 
             <!-- Quick Links -->
             <section class="mt-16">
-                <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-6 text-center">Quick Links</h2>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-6 text-center">Quick Links</h2>
                 <div class="grid md:grid-cols-3 gap-6">
-                    <div class="bg-white dark:bg-card rounded-lg shadow-md p-6 text-center hover:shadow-lg transition-shadow">
-                        <i class="fas fa-lock text-3xl text-blue-600 mb-4"></i>
-                        <h3 class="text-lg font-semibold text-gray-800 dark:text-gray-100 mb-2">Password Generator</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Create strong, secure passwords instantly</p>
-                        <a href="../" class="text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 font-medium">
-                            Generate Passwords →
+                    <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 text-center hover:border-sky-600/40 dark:hover:border-[#42b8ff]/40 transition-colors">
+                        <i class="fas fa-lock text-3xl text-sky-700 dark:text-[#42b8ff] mb-4"></i>
+                        <h3 class="text-[17px] sm:text-lg font-semibold text-slate-900 dark:text-zinc-100 mb-2">Password Generator</h3>
+                        <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 mb-4">Create strong, secure passwords instantly</p>
+                        <a href="../" class="text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 text-[14px] font-semibold transition-colors">
+                            Generate Passwords &rarr;
                         </a>
                     </div>
                     
-                    <div class="bg-white dark:bg-card rounded-lg shadow-md p-6 text-center hover:shadow-lg transition-shadow">
-                        <i class="fas fa-question-circle text-3xl text-blue-600 mb-4"></i>
-                        <h3 class="text-lg font-semibold text-gray-800 dark:text-gray-100 mb-2">Security FAQ</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Get answers to common security questions</p>
-                        <a href="../faq" class="text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 font-medium">
-                            View FAQ →
+                    <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 text-center hover:border-sky-600/40 dark:hover:border-[#42b8ff]/40 transition-colors">
+                        <i class="fas fa-question-circle text-3xl text-sky-700 dark:text-[#42b8ff] mb-4"></i>
+                        <h3 class="text-[17px] sm:text-lg font-semibold text-slate-900 dark:text-zinc-100 mb-2">Security FAQ</h3>
+                        <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 mb-4">Get answers to common security questions</p>
+                        <a href="../faq" class="text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 text-[14px] font-semibold transition-colors">
+                            View FAQ &rarr;
                         </a>
                     </div>
                     
-                    <div class="bg-white dark:bg-card rounded-lg shadow-md p-6 text-center hover:shadow-lg transition-shadow">
-                        <i class="fas fa-book text-3xl text-blue-600 mb-4"></i>
-                        <h3 class="text-lg font-semibold text-gray-800 dark:text-gray-100 mb-2">Security Guide</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Learn password security best practices</p>
-                        <a href="../password-security-guide" class="text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 font-medium">
-                            Read Guide →
+                    <div class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 text-center hover:border-sky-600/40 dark:hover:border-[#42b8ff]/40 transition-colors">
+                        <i class="fas fa-book text-3xl text-sky-700 dark:text-[#42b8ff] mb-4"></i>
+                        <h3 class="text-[17px] sm:text-lg font-semibold text-slate-900 dark:text-zinc-100 mb-2">Security Guide</h3>
+                        <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 mb-4">Learn password security best practices</p>
+                        <a href="../password-security-guide" class="text-sky-700 hover:text-sky-600 dark:text-[#42b8ff] dark:hover:text-sky-300 text-[14px] font-semibold transition-colors">
+                            Read Guide &rarr;
                         </a>
                     </div>
                 </div>
@@ -280,7 +278,6 @@
     </main>
 
 <!--@include partials/footer.html prefix=../ -->
-    <!--#include virtual="/templates/footer.html" -->
 </div>
 </body>
 </html>
