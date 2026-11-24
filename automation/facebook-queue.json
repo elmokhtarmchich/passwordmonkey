@@ -1786,12 +1786,14 @@
       "postId": "1392578940603197_122116554477514487"
     },
     "2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-11-24T16:44:45.943Z",
       "published": "2026-11-24",
       "source": "thehackernews.com",
       "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-      "description": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed.\n\nThe company disclosed the SQL injection yesterday along with two other flaws that need a logged-in client, and released"
+      "description": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed.\n\nThe company disclosed the SQL injection yesterday along with two other flaws that need a logged-in client, and released",
+      "publishedAt": "2026-11-24T22:04:58.475Z",
+      "postId": "1392578940603197_122116555791514487"
     },
     "2026-11-24-hackers-exploit-n-able-mailassure-flaw-while-ai-agents-exploit-monai-label-zero-day-d70285.html": {
       "status": "pending",

@@ -115,6 +115,11 @@
       "postId": "1392578940603197_122116554477514487",
       "url": "https://passwordmonkey.org/news/2026-11-24-vmware-vcenter-hit-by-another-critical-98-rated-auth-bypass-flaw-after-zero-day-exploitation-aa014f",
       "publishedAt": "2026-11-24T21:58:00.287Z"
+    },
+    "2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457.html": {
+      "postId": "1392578940603197_122116555791514487",
+      "url": "https://passwordmonkey.org/news/2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457",
+      "publishedAt": "2026-11-24T22:04:58.475Z"
     }
   }
 }
