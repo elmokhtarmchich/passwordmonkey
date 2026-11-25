@@ -1786,12 +1786,14 @@
       "postId": "1392578940603197_122116554477514487"
     },
     "2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-11-24T16:44:45.943Z",
       "published": "2026-11-24",
       "source": "thehackernews.com",
       "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-      "description": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed.\n\nThe company disclosed the SQL injection yesterday along with two other flaws that need a logged-in client, and released"
+      "description": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed.\n\nThe company disclosed the SQL injection yesterday along with two other flaws that need a logged-in client, and released",
+      "publishedAt": "2026-11-24T22:04:58.475Z",
+      "postId": "1392578940603197_122116555791514487"
     },
     "2026-11-24-hackers-exploit-n-able-mailassure-flaw-while-ai-agents-exploit-monai-label-zero-day-d70285.html": {
       "status": "pending",
@@ -1848,6 +1850,82 @@
       "source": "bleepingcomputer.com",
       "title": "McDonald's Japan data breach exposes customer location information",
       "description": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]"
+    },
+    "2026-11-24-rackspace-shuts-down-spot-cloud-platform-after-security-breach-2b8553.html": {
+      "status": "published",
+      "discoveredAt": "2026-11-25T01:46:38.044Z",
+      "published": "2026-11-24",
+      "source": "bleepingcomputer.com",
+      "title": "Rackspace shuts down Spot cloud platform after security breach",
+      "description": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate their services and download their data. [...]",
+      "image": null,
+      "publishedAt": "2026-11-25T01:47:06.745Z",
+      "postId": "1392578940603197_122116593747514487"
+    },
+    "2026-11-24-radware-discloses-breach-exposing-customer-cloud-access-keys-a251bd.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T01:46:38.044Z",
+      "published": "2026-11-24",
+      "source": "bleepingcomputer.com",
+      "title": "Radware discloses breach exposing customer cloud access keys",
+      "description": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) management API that was left exposed online. [...]",
+      "image": null
+    },
+    "2026-11-24-satellites-have-a-ground-level-cybersecurity-problem-1b2736.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T01:46:38.044Z",
+      "published": "2026-11-24",
+      "source": "darkreading.com",
+      "title": "Satellites Have a Ground-Level Cybersecurity Problem",
+      "description": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
+      "image": null
+    },
+    "2026-11-25-us-financial-crimes-bureau-discloses-cybersecurity-incident-b260ae.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T01:46:38.044Z",
+      "published": "2026-11-25",
+      "source": "theverge.com",
+      "title": "US financial crimes bureau discloses ‘cybersecurity incident’",
+      "description": "The Financial Crimes Enforcement Network (FinCEN) disclosed on Tuesday that it's investigating a \"cybersecurity incident.\" The bureau, which is part of the Treasury Department, said it's looking into an \"incident that resulted in unauthorized access to a limited subset of its systems.\" It hasn't offered any information about the full scope or source of the breach, but FinCEN has taken some systems offline as a precaution.\nThe news comes hours after The New York Times reported that the Central Intelligence Agency and Office of the Director of National Security discovered a breach of an open source intelligence system, exposing unclassified i …\nRead the full story at The Verge.",
+      "image": null
+    },
+    "2026-11-25-us-treasurys-financial-crimes-agency-takes-some-systems-offline-after-cyber-intrusion-b72d4a.html": {
+      "status": "published",
+      "discoveredAt": "2026-11-25T16:30:16.300Z",
+      "published": "2026-11-25",
+      "source": "thehackernews.com",
+      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+      "description": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline.\n\nThe bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJn89Gr-RFxS6UFEzrbUZ5Ys11fK1OwvmMYUPl29eJudnlmmp7Q34p8O0DqV8SvGu4whZke8tiysvZNQWeE4Tm3zRhJSpojYAagBXGUEVM5w6lAw2Z5C-lfRaC2IwOYrnwQSWxwso31woM4CSoluNEjA3N0gFe0RQpsV0r3MCobiKFArLMa1or-QTIBcQ/s1600/fincern.jpg",
+      "publishedAt": "2026-11-25T16:30:45.936Z",
+      "postId": "1392578940603197_122116758093514487"
+    },
+    "2026-11-25-drupal-fail2install-exploit-details-emerge-as-critical-rce-flaw-faces-active-exploitation-f8d0d1.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T16:30:16.300Z",
+      "published": "2026-11-25",
+      "source": "thehackernews.com",
+      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026.\n\nThe vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core.\n\n\"Drupal Core",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbChdPRqvJHt9cIG4Z1W9o12tl4thtxIDNNcntDjmIytSIC1PWvOytT0JjY0OJtnba6UVJcEmqNxgOMuWxX2pvNJzjQ70-CIeruqZEDdgaDG66Lv2T6lLMv8cEhrXRie1gcaLz6OoNw6f2822s2yz8jl958kok6WpHmZ7p_n3TRWTdEWSpr1le5T28kFQO/s1600/drupal.gif"
+    },
+    "2026-11-25-cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers-820a6b.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T16:30:16.300Z",
+      "published": "2026-11-25",
+      "source": "bleepingcomputer.com",
+      "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]",
+      "image": null
+    },
+    "2026-11-25-microsoft-confirms-authentication-issues-after-november-updates-29df4a.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T16:30:16.300Z",
+      "published": "2026-11-25",
+      "source": "bleepingcomputer.com",
+      "title": "Microsoft confirms authentication issues after November updates",
+      "description": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
+      "image": null
     }
   }
 }

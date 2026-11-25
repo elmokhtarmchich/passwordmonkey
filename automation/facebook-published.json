@@ -115,6 +115,21 @@
       "postId": "1392578940603197_122116554477514487",
       "url": "https://passwordmonkey.org/news/2026-11-24-vmware-vcenter-hit-by-another-critical-98-rated-auth-bypass-flaw-after-zero-day-exploitation-aa014f",
       "publishedAt": "2026-11-24T21:58:00.287Z"
+    },
+    "2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457.html": {
+      "postId": "1392578940603197_122116555791514487",
+      "url": "https://passwordmonkey.org/news/2026-11-24-whmcs-sql-injection-could-expose-customer-data-and-admin-password-hashes-without-login-630457",
+      "publishedAt": "2026-11-24T22:04:58.475Z"
+    },
+    "2026-11-24-rackspace-shuts-down-spot-cloud-platform-after-security-breach-2b8553.html": {
+      "postId": "1392578940603197_122116593747514487",
+      "url": "https://passwordmonkey.org/news/2026-11-24-rackspace-shuts-down-spot-cloud-platform-after-security-breach-2b8553",
+      "publishedAt": "2026-11-25T01:47:06.745Z"
+    },
+    "2026-11-25-us-treasurys-financial-crimes-agency-takes-some-systems-offline-after-cyber-intrusion-b72d4a.html": {
+      "postId": "1392578940603197_122116758093514487",
+      "url": "https://passwordmonkey.org/news/2026-11-25-us-treasurys-financial-crimes-agency-takes-some-systems-offline-after-cyber-intrusion-b72d4a",
+      "publishedAt": "2026-11-25T16:30:45.936Z"
     }
   }
 }
