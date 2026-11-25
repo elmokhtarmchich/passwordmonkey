@@ -1888,6 +1888,42 @@
       "title": "US financial crimes bureau discloses ‘cybersecurity incident’",
       "description": "The Financial Crimes Enforcement Network (FinCEN) disclosed on Tuesday that it's investigating a \"cybersecurity incident.\" The bureau, which is part of the Treasury Department, said it's looking into an \"incident that resulted in unauthorized access to a limited subset of its systems.\" It hasn't offered any information about the full scope or source of the breach, but FinCEN has taken some systems offline as a precaution.\nThe news comes hours after The New York Times reported that the Central Intelligence Agency and Office of the Director of National Security discovered a breach of an open source intelligence system, exposing unclassified i …\nRead the full story at The Verge.",
       "image": null
+    },
+    "2026-11-25-us-treasurys-financial-crimes-agency-takes-some-systems-offline-after-cyber-intrusion-b72d4a.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T16:30:16.300Z",
+      "published": "2026-11-25",
+      "source": "thehackernews.com",
+      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+      "description": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline.\n\nThe bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJn89Gr-RFxS6UFEzrbUZ5Ys11fK1OwvmMYUPl29eJudnlmmp7Q34p8O0DqV8SvGu4whZke8tiysvZNQWeE4Tm3zRhJSpojYAagBXGUEVM5w6lAw2Z5C-lfRaC2IwOYrnwQSWxwso31woM4CSoluNEjA3N0gFe0RQpsV0r3MCobiKFArLMa1or-QTIBcQ/s1600/fincern.jpg"
+    },
+    "2026-11-25-drupal-fail2install-exploit-details-emerge-as-critical-rce-flaw-faces-active-exploitation-f8d0d1.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T16:30:16.300Z",
+      "published": "2026-11-25",
+      "source": "thehackernews.com",
+      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026.\n\nThe vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core.\n\n\"Drupal Core",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbChdPRqvJHt9cIG4Z1W9o12tl4thtxIDNNcntDjmIytSIC1PWvOytT0JjY0OJtnba6UVJcEmqNxgOMuWxX2pvNJzjQ70-CIeruqZEDdgaDG66Lv2T6lLMv8cEhrXRie1gcaLz6OoNw6f2822s2yz8jl958kok6WpHmZ7p_n3TRWTdEWSpr1le5T28kFQO/s1600/drupal.gif"
+    },
+    "2026-11-25-cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers-820a6b.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T16:30:16.300Z",
+      "published": "2026-11-25",
+      "source": "bleepingcomputer.com",
+      "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]",
+      "image": null
+    },
+    "2026-11-25-microsoft-confirms-authentication-issues-after-november-updates-29df4a.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T16:30:16.300Z",
+      "published": "2026-11-25",
+      "source": "bleepingcomputer.com",
+      "title": "Microsoft confirms authentication issues after November updates",
+      "description": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
+      "image": null
     }
   }
 }
