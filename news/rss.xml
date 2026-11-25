@@ -4,12 +4,36 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Wed, 25 Nov 2026 01:46:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 16:30:18 GMT</lastBuildDate>
+    <item>
+      <title>CISA warns of critical unpatched flaw in Danfoss refrigeration controllers | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-25-cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers-820a6b.html</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food</description>
+    </item>
+    <item>
+      <title>Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-25-drupal-fail2install-exploit-details-emerge-as-critical-rce-flaw-faces-active-exploitation-f8d0d1.html</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV)</description>
+    </item>
+    <item>
+      <title>Microsoft confirms authentication issues after November updates | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-25-microsoft-confirms-authentication-issues-after-november-updates-29df4a.html</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code</description>
+    </item>
     <item>
       <title>US financial crimes bureau discloses ‘cybersecurity incident’ | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-25-us-financial-crimes-bureau-discloses-cybersecurity-incident-b260ae.html</link>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <description>The Financial Crimes Enforcement Network (FinCEN) disclosed on Tuesday that it</description>
+    </item>
+    <item>
+      <title>U.S. Treasury&apos;s Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-25-us-treasurys-financial-crimes-agency-takes-some-systems-offline-after-cyber-intrusion-b72d4a.html</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Treasury Department</description>
     </item>
     <item>
       <title>1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO | Password Monkey</title>
