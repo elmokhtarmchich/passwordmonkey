@@ -1852,13 +1852,15 @@
       "description": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]"
     },
     "2026-11-24-rackspace-shuts-down-spot-cloud-platform-after-security-breach-2b8553.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-11-25T01:46:38.044Z",
       "published": "2026-11-24",
       "source": "bleepingcomputer.com",
       "title": "Rackspace shuts down Spot cloud platform after security breach",
       "description": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate their services and download their data. [...]",
-      "image": null
+      "image": null,
+      "publishedAt": "2026-11-25T01:47:06.745Z",
+      "postId": "1392578940603197_122116593747514487"
     },
     "2026-11-24-radware-discloses-breach-exposing-customer-cloud-access-keys-a251bd.html": {
       "status": "pending",
