@@ -4,7 +4,13 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Tue, 24 Nov 2026 16:44:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 01:46:40 GMT</lastBuildDate>
+    <item>
+      <title>US financial crimes bureau discloses ‘cybersecurity incident’ | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-25-us-financial-crimes-bureau-discloses-cybersecurity-incident-b260ae.html</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The Financial Crimes Enforcement Network (FinCEN) disclosed on Tuesday that it</description>
+    </item>
     <item>
       <title>1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-24-15-million-impacted-by-data-breach-at-south-korean-electric-company-kepco-db7975.html</link>
@@ -43,6 +49,24 @@ The post European Commiss</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <description>The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations.
 The post Peninsula Energy Halts Tradi</description>
+    </item>
+    <item>
+      <title>Rackspace shuts down Spot cloud platform after security breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-rackspace-shuts-down-spot-cloud-platform-after-security-breach-2b8553.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving</description>
+    </item>
+    <item>
+      <title>Radware discloses breach exposing customer cloud access keys | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-radware-discloses-breach-exposing-customer-cloud-access-keys-a251bd.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity company Radware says attackers gained access to some of its customers</description>
+    </item>
+    <item>
+      <title>Satellites Have a Ground-Level Cybersecurity Problem | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-24-satellites-have-a-ground-level-cybersecurity-problem-1b2736.html</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.</description>
     </item>
     <item>
       <title>VMware Updates Patch Critical ESX, vCenter Vulnerabilities | Password Monkey</title>
