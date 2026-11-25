@@ -1850,6 +1850,42 @@
       "source": "bleepingcomputer.com",
       "title": "McDonald's Japan data breach exposes customer location information",
       "description": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]"
+    },
+    "2026-11-24-rackspace-shuts-down-spot-cloud-platform-after-security-breach-2b8553.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T01:46:38.044Z",
+      "published": "2026-11-24",
+      "source": "bleepingcomputer.com",
+      "title": "Rackspace shuts down Spot cloud platform after security breach",
+      "description": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate their services and download their data. [...]",
+      "image": null
+    },
+    "2026-11-24-radware-discloses-breach-exposing-customer-cloud-access-keys-a251bd.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T01:46:38.044Z",
+      "published": "2026-11-24",
+      "source": "bleepingcomputer.com",
+      "title": "Radware discloses breach exposing customer cloud access keys",
+      "description": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) management API that was left exposed online. [...]",
+      "image": null
+    },
+    "2026-11-24-satellites-have-a-ground-level-cybersecurity-problem-1b2736.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T01:46:38.044Z",
+      "published": "2026-11-24",
+      "source": "darkreading.com",
+      "title": "Satellites Have a Ground-Level Cybersecurity Problem",
+      "description": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
+      "image": null
+    },
+    "2026-11-25-us-financial-crimes-bureau-discloses-cybersecurity-incident-b260ae.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-25T01:46:38.044Z",
+      "published": "2026-11-25",
+      "source": "theverge.com",
+      "title": "US financial crimes bureau discloses ‘cybersecurity incident’",
+      "description": "The Financial Crimes Enforcement Network (FinCEN) disclosed on Tuesday that it's investigating a \"cybersecurity incident.\" The bureau, which is part of the Treasury Department, said it's looking into an \"incident that resulted in unauthorized access to a limited subset of its systems.\" It hasn't offered any information about the full scope or source of the breach, but FinCEN has taken some systems offline as a precaution.\nThe news comes hours after The New York Times reported that the Central Intelligence Agency and Office of the Director of National Security discovered a breach of an open source intelligence system, exposing unclassified i …\nRead the full story at The Verge.",
+      "image": null
     }
   }
 }
