@@ -1,51 +1,94 @@
-<footer class="bg-gray-800 text-white py-12 dark:bg-black mt-12">
-    <div class="container mx-auto px-4">
-        <div class="flex flex-col md:flex-row justify-between">
-            <div class="mb-8 md:mb-0">
-                <div class="flex items-center mb-4">
-                    <img src="{prefix}favicon_io/favicon-96x96.png" alt="PasswordMonkey logo" width="36" height="36" class="h-9 w-9 shrink-0 mr-3">
-                    <h3 class="text-base sm:text-lg font-bold title-font tracking-tight">PasswordMonkey<span class="inline-flex items-center bg-green-100 text-green-800 text-xs font-semibold ml-2 px-2 py-0.5 rounded-full dark:bg-green-200 dark:text-green-900">.org</span></h3>
-                </div>
-                <p class="text-[13px] leading-relaxed text-gray-400 max-w-xs">Creating strong passwords to protect your digital life.</p>
-            </div>
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
-                <div>
-                    <h4 class="text-sm font-semibold text-white mb-3">Menu</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="/" class="text-gray-300 hover:text-white transition">Home</a></li>
-                        <li><a href="/about" class="text-gray-300 hover:text-white transition">About</a></li>
-                        <li><a href="/privacy" class="text-gray-300 hover:text-white transition">Privacy</a></li>
-                        <li><a href="/donate" class="text-gray-300 hover:text-white transition">Donate</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-sm font-semibold text-white mb-3">Resources</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="/password-security-guide" class="text-gray-300 hover:text-white transition">Security Guide</a></li>
-                        <li><a href="/guides/" class="text-gray-300 hover:text-white transition">Guides</a></li>
-                        <li><a href="/faq/" class="text-gray-300 hover:text-white transition">Frequently Asked Questions</a></li>
-                        <li><a href="{prefix}llms.txt" class="text-gray-300 hover:text-white transition">LLM Info</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-sm font-semibold text-white mb-3">Legal</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="/privacy" class="text-gray-300 hover:text-white transition">Privacy Policy</a></li>
-                        <li><a href="/about" class="text-gray-300 hover:text-white transition">Terms of Service</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
-            <p class="text-[13px] text-gray-400 mb-4 md:mb-0">
-                &copy; 2026 PasswordMonkey. All rights reserved. Free and open source.
-            </p>
-            <div class="flex space-x-6">
-                <a href="#" class="text-gray-300 hover:text-white transition" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.facebook.com/profile.php?id=61595434616790" target="_blank" rel="me noopener" class="text-gray-300 hover:text-white transition" aria-label="PasswordMonkey on Facebook"><i class="fab fa-facebook"></i></a>
-            </div>
-        </div>
-    </div>
-</footer>
-<!--@include partials/bottom-nav.html -->
+  <footer class="bg-gray-800 text-white py-12 dark:bg-black mt-12">
+      <div class="container mx-auto px-4">
+          <div class="flex flex-col md:flex-row justify-between">
+              <div class="mb-8 md:mb-0">
+                  <div class="flex items-center mb-4">
+                      <img src="{prefix}favicon_io/favicon-96x96.png" alt="PasswordMonkey logo" width="36" height="36" class="h-9 w-9 shrink-0 mr-3">
+                      <h3 class="text-base sm:text-lg font-bold title-font tracking-tight">PasswordMonkey<span class="inline-flex items-center bg-green-100 text-green-800 text-xs font-semibold ml-2 px-2 py-0.5 rounded-full dark:bg-green-200 dark:text-green-900">.org</span></h3>
+                  </div>
+                  <p class="text-[13px] leading-relaxed text-gray-400 max-w-xs">Creating strong passwords to protect your digital life.</p>
+              </div>
+              <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                  <div>
+                      <h4 class="text-sm font-semibold text-white mb-3">Menu</h4>
+                      <ul class="space-y-2 text-sm">
+                          <li><a href="/" class="text-gray-300 hover:text-white transition">Home</a></li>
+                          <li><a href="/about" class="text-gray-300 hover:text-white transition">About</a></li>
+                          <li><a href="/privacy" class="text-gray-300 hover:text-white transition">Privacy</a></li>
+                          <li><a href="/donate" class="text-gray-300 hover:text-white transition">Donate</a></li>
+                      </ul>
+                  </div>
+                  <div>
+                      <h4 class="text-sm font-semibold text-white mb-3">Resources</h4>
+                      <ul class="space-y-2 text-sm">
+                          <li><a href="/password-security-guide" class="text-gray-300 hover:text-white transition">Security Guide</a></li>
+                          <li><a href="/guides/" class="text-gray-300 hover:text-white transition">Guides</a></li>
+                          <li><a href="/faq/" class="text-gray-300 hover:text-white transition">Frequently Asked Questions</a></li>
+                          <li><a href="{prefix}llms.txt" class="text-gray-300 hover:text-white transition">LLM Info</a></li>
+                      </ul>
+                  </div>
+                  <div>
+                      <h4 class="text-sm font-semibold text-white mb-3">Legal</h4>
+                      <ul class="space-y-2 text-sm">
+                          <li><a href="/privacy" class="text-gray-300 hover:text-white transition">Privacy Policy</a></li>
+                          <li><a href="/about" class="text-gray-300 hover:text-white transition">Terms of Service</a></li>
+                      </ul>
+                  </div>
+              </div>
+          </div>
+          <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+              <!-- PWA install button — shown when beforeinstallprompt fires; always visible for testing -->
+              <button id="install-pwa-footer-btn" aria-label="Install app" style="background:none;border:none;padding:0;cursor:pointer;display:block;">
+                  <img src="/images/pwa-install.png" alt="Launch as Web App" style="height:40px;width:auto;display:block;" />
+              </button>
+              <p class="text-[13px] text-gray-400 mb-4 md:mb-0">
+                  &copy; 2026 PasswordMonkey. All rights reserved. Free and open source.
+              </p>
+              <div class="flex space-x-6">
+                  <a href="#" class="text-gray-300 hover:text-white transition" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                  <a href="https://www.facebook.com/profile.php?id=61595434616790" target="_blank" rel="me noopener" class="text-gray-300 hover:text-white transition" aria-label="PasswordMonkey on Facebook"><i class="fab fa-facebook"></i></a>
+              </div>
+          </div>
+      </div>
+  </footer>
+  <!-- Theme toggle script -->
+  <script>
+    (function(){
+      const btn=document.getElementById('theme-toggle-btn');
+      if(!btn){return;}
+      const icon=document.getElementById('theme-toggle-icon');
+      const applyTheme=(theme)=>{
+        document.documentElement.classList.toggle('dark',theme==='dark');
+        localStorage.setItem('theme',theme);
+        if(icon){icon.textContent=theme==='dark'?'light_mode':'dark_mode';}
+      };
+      // init
+      const saved=localStorage.getItem('theme')|| (window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+      applyTheme(saved);
+      btn.addEventListener('click',()=>{
+        const newTheme=document.documentElement.classList.contains('dark')?'light':'dark';
+        applyTheme(newTheme);
+      });
+    })();
+  </script>
+  <!-- PWA install button -->
+
+  <script>
+    let deferredPrompt;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+    });
+    async function triggerPwaInstall() {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        const { outcome } = await deferredPrompt.userChoice;
+        console.log('PWA install outcome:', outcome);
+        deferredPrompt = null;
+      }
+    }
+    document.getElementById('install-pwa-footer-btn')?.addEventListener('click', triggerPwaInstall);
+    document.getElementById('install-pwa-sidebar-btn')?.addEventListener('click', triggerPwaInstall);
+  </script>
+  <!--@include partials/bottom-nav.html -->
 

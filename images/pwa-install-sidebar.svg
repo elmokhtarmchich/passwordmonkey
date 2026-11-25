@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" width="120" height="60">
+  <!-- Background -->
+  <rect width="120" height="60" rx="8" fill="#0d0d0d"/>
+  <!-- White rounded contour (inset 1.5px so stroke isn't clipped) -->
+  <rect x="1.5" y="1.5" width="117" height="57" rx="7" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2"/>
+  <!-- "Install as" label -->
+  <text x="10" y="20" font-family="Arial, sans-serif" font-size="10" fill="#ffffff" font-weight="400">Install as</text>
+  <!-- P - purple -->
+  <text x="10" y="52" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900" fill="#7c3aed">P</text>
+  <!-- W - white -->
+  <text x="30" y="52" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900" fill="#ffffff">W</text>
+  <!-- A - purple -->
+  <text x="58" y="52" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900" fill="#7c3aed">A</text>
+</svg>
