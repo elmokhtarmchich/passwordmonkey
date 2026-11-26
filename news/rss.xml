@@ -4,7 +4,19 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Wed, 25 Nov 2026 16:30:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 01:20:59 GMT</lastBuildDate>
+    <item>
+      <title>1Password breach leaked customer names and emails, but not passwords | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-25-1password-breach-leaked-customer-names-and-emails-but-not-passwords-cc6e96.html</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>1Password says a hacker stole customer names and email addresses after gaining access to its backend systems. The breach didn</description>
+    </item>
+    <item>
+      <title>1Password customer data stolen after employee GitHub account breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-25-1password-customer-data-stolen-after-employee-github-account-breach-298385.html</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>1Password has disclosed a data breach after a an employee</description>
+    </item>
     <item>
       <title>CISA warns of critical unpatched flaw in Danfoss refrigeration controllers | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-25-cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers-820a6b.html</link>
@@ -16,6 +28,12 @@
       <link>https://passwordmonkey.org/news/2026-11-25-drupal-fail2install-exploit-details-emerge-as-critical-rce-flaw-faces-active-exploitation-f8d0d1.html</link>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV)</description>
+    </item>
+    <item>
+      <title>Italy and Switzerland warn of autonomous AI-driven cyberattacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-25-italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks-bb8a3d.html</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure se</description>
     </item>
     <item>
       <title>Microsoft confirms authentication issues after November updates | Password Monkey</title>
