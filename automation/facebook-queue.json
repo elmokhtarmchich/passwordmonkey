@@ -1926,6 +1926,33 @@
       "title": "Microsoft confirms authentication issues after November updates",
       "description": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
       "image": null
+    },
+    "2026-11-25-1password-customer-data-stolen-after-employee-github-account-breach-298385.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-26T01:20:57.507Z",
+      "published": "2026-11-25",
+      "source": "bleepingcomputer.com",
+      "title": "1Password customer data stolen after employee GitHub account breach",
+      "description": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
+      "image": null
+    },
+    "2026-11-25-italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks-bb8a3d.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-26T01:20:57.507Z",
+      "published": "2026-11-25",
+      "source": "bleepingcomputer.com",
+      "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
+      "description": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
+      "image": null
+    },
+    "2026-11-25-1password-breach-leaked-customer-names-and-emails-but-not-passwords-cc6e96.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-26T01:20:57.507Z",
+      "published": "2026-11-25",
+      "source": "theverge.com",
+      "title": "1Password breach leaked customer names and emails, but not passwords",
+      "description": "1Password says a hacker stole customer names and email addresses after gaining access to its backend systems. The breach didn't expose passwords or other information stored in customer vaults, but could put users at risk of phishing attempts, according to a post disclosing the incident. It's unclear how many users are affected.\nThe password manager began investigating the incident on November 19th, after an attacker gained access to an employee's corporate GitHub account. Using the compromised account, the hacker accessed 1Password's source code and pushed malicious code to backend services to download customer data. Along with customer nam …\nRead the full story at The Verge.",
+      "image": null
     }
   }
 }
