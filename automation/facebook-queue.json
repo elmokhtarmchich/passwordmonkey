@@ -1928,13 +1928,15 @@
       "image": null
     },
     "2026-11-25-1password-customer-data-stolen-after-employee-github-account-breach-298385.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-11-26T01:20:57.507Z",
       "published": "2026-11-25",
       "source": "bleepingcomputer.com",
       "title": "1Password customer data stolen after employee GitHub account breach",
       "description": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
-      "image": null
+      "image": null,
+      "publishedAt": "2026-11-26T01:21:24.571Z",
+      "postId": "1392578940603197_122116859511514487"
     },
     "2026-11-25-italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks-bb8a3d.html": {
       "status": "pending",
