@@ -4,7 +4,32 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Thu, 26 Nov 2026 01:20:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 16:03:41 GMT</lastBuildDate>
+    <item>
+      <title>13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-26-13-malicious-nuget-packages-turn-fake-net-job-assessments-into-malware-delivery-traps-8720d5.html</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home jo</description>
+    </item>
+    <item>
+      <title>1Password Breach Exposes Customer Data, Internal Source Code | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-26-1password-breach-exposes-customer-data-internal-source-code-022e83.html</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed.
+The post 1Password Breach E</description>
+    </item>
+    <item>
+      <title>1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-26-1password-hacked-customer-data-and-source-code-stolen-in-github-account-breach-5e5b0d.html</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of s</description>
+    </item>
+    <item>
+      <title>Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-26-hackers-exploit-10-vulnerabilities-across-mitel-juniper-vates-and-danfoss-products-451f3a.html</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, incl</description>
+    </item>
     <item>
       <title>1Password breach leaked customer names and emails, but not passwords | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-25-1password-breach-leaked-customer-names-and-emails-but-not-passwords-cc6e96.html</link>
