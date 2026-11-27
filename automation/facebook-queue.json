@@ -1995,13 +1995,15 @@
       "image": null
     },
     "2026-11-26-backloggd-urges-users-to-change-their-passwords-after-a-breach-3971c2.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-11-27T01:18:58.051Z",
       "published": "2026-11-26",
       "source": "engadget.com",
       "title": "Backloggd urges users to change their passwords after a breach",
       "description": "If you use Backloggd, you might need to log in again and reset your password.",
-      "image": "https://www.engadget.com/img/gallery/backloggd-urges-users-to-change-their-passwords-after-a-breach/l-intro-1795728014.jpg"
+      "image": "https://www.engadget.com/img/gallery/backloggd-urges-users-to-change-their-passwords-after-a-breach/l-intro-1795728014.jpg",
+      "publishedAt": "2026-11-27T01:19:30.416Z",
+      "postId": "1392578940603197_122117122011514487"
     },
     "2026-11-26-1password-says-it-was-hacked-but-users-vaults-are-safe-631075.html": {
       "status": "pending",
