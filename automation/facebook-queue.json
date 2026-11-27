@@ -2013,6 +2013,78 @@
       "title": "1Password says it was hacked but users' vaults are safe",
       "description": "1Password assures customers that their logins and other sensitive information were not compromised in a recent data breach.",
       "image": "https://www.engadget.com/img/gallery/1password-says-it-was-hacked-but-users-vaults-are-safe/l-intro-1795678680.jpg"
+    },
+    "2026-11-27-microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control-c60eee.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-27T15:51:52.244Z",
+      "published": "2026-11-27",
+      "source": "thehackernews.com",
+      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+      "description": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png"
+    },
+    "2026-11-27-hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deliver-remote-access-malware-d8fcf4.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-27T15:51:52.244Z",
+      "published": "2026-11-27",
+      "source": "thehackernews.com",
+      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+      "description": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.\n\n\"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSXVfewkMqSKHEHRrAVXFHFOsMisOpBVnJ_sWbNNQQXuSWTHU5Y8AZW18gdQq7eI5N4l1dXoeBXVuqGGNClEK0U55LHgLYUxmopN9JHaMrYtrt4QrtWmk3uIvX8FzE2jL7Rf-oOG2fiDzj4g99wYn1Ih9uAOmyD0DtWN7ZqkG5UTd3xRYSRnIurQuT437O/s1600/trojan.jpg"
+    },
+    "2026-11-27-switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-operators-979e93.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-27T15:51:52.244Z",
+      "published": "2026-11-27",
+      "source": "thehackernews.com",
+      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+      "description": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg"
+    },
+    "2026-11-27-in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities-9b8988.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-27T15:51:52.244Z",
+      "published": "2026-11-27",
+      "source": "securityweek.com",
+      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
+      "description": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. \nThe post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-11-27-100000-potentially-impacted-by-colorado-data-breach-73f2ff.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-27T15:51:52.244Z",
+      "published": "2026-11-27",
+      "source": "securityweek.com",
+      "title": "100,000 Potentially Impacted by Colorado Data Breach",
+      "description": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.\nThe post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-11-27-hex-package-manager-warns-of-potential-data-breach-fb1f16.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-27T15:51:52.244Z",
+      "published": "2026-11-27",
+      "source": "securityweek.com",
+      "title": "Hex Package Manager Warns of Potential Data Breach",
+      "description": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.\nThe post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-11-27-us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach-0b5d82.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-27T15:51:52.244Z",
+      "published": "2026-11-27",
+      "source": "bleepingcomputer.com",
+      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+      "description": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+      "image": null
+    },
+    "2026-11-27-drupal-warns-of-new-site-takeover-flaw-exploited-in-attacks-319baf.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-27T15:51:52.244Z",
+      "published": "2026-11-27",
+      "source": "bleepingcomputer.com",
+      "title": "Drupal warns of new site takeover flaw exploited in attacks",
+      "description": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+      "image": null
     }
   }
 }
