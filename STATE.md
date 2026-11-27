@@ -7,9 +7,13 @@
 > 4. Execute ONE CHUNK per session. Never continue to the next chunk automatically.
 > 5. At the end of every chunk: STOP. Summarize what was completed, what was tested, and what changed in STATE.md. Ask the user for explicit approval and WAIT.
 
-_Last updated: 2026-11-24 — Facebook News Publisher bug fixes & stock og-image card: resolved standalone caption photo leak, fixed ReferenceError on media_fbid attachment, corrected og:image regex, and generated official 1200x630 branded stock social card (images/og-image.png)._
+_Last updated: 2026-11-27 — Added two PasswordMonkey stock fallback images (`images/fb-stock-alert.jpg`, `images/fb-stock-code.jpg`) for Facebook posts when an article image is not found._
 
 ## Completed
+- [2026-11-27] Session 18 / FACEBOOK STOCK FALLBACK IMAGES:
+  - Added `images/fb-stock-alert.jpg` and `images/fb-stock-code.jpg` from user-provided PasswordMonkey stock assets.
+  - Updated `automation/actions/facebook-publisher.mjs` (`STOCK_FALLBACK_IMAGES`, `selectStockFallbackImage`, `getArticleImage`, `publish`) to deterministically alternate between the two stock images when no article image (`entry.image`, `og:image`, or article `<img>`) is found.
+  - Verified syntax (`node --check`), dry-run (`node automation/actions/facebook-publisher.mjs --dry-run`), and `node scripts/build.mjs` output in `dist/images/`.
 - [2026-11-24] Session 17 / FACEBOOK NEWS PUBLISHER FIX & STOCK IMAGE RESTORATION:
   - Root cause analysis of empty/banner-only Facebook posts ("PasswordMonkey article image" caption): (1) `POST /{pageId}/photos` was missing `published: false` / `temporary: true`, causing Facebook to immediately post uploaded images to the Page timeline as an orphan photo story; (2) `publish()` had `{ media_fbid }` when the variable was `mediaFbid`, throwing `ReferenceError: media_fbid is not defined` and crashing before creating the actual article feed post; (3) regex `/<meta\s+property=["'og:image["']\s+content=["']([^"']+)["']/i` in `facebook-publisher.mjs` had an invalid character class typo `["'og:image["']`, preventing `og:image` from ever matching and forcing fallback; (4) fallback pointed to wide white header banner `site_logo.png` instead of a social card.
   - Fixes implemented:

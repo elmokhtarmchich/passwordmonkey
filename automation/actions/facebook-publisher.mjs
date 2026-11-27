@@ -44,7 +44,20 @@ function articleMessage(entry, html) {
   return summary ? `🛡️ ${title}\n\n${summary}` : `🛡️ ${title}`;
 }
 
-function getArticleImage(html, entry) {
+const STOCK_FALLBACK_IMAGES = [
+  "https://passwordmonkey.org/images/fb-stock-alert.jpg",
+  "https://passwordmonkey.org/images/fb-stock-code.jpg"
+];
+
+function selectStockFallbackImage(seed = "") {
+  let hash = 0;
+  for (let i = 0; i < seed.length; i += 1) {
+    hash = (hash * 31 + seed.charCodeAt(i)) >>> 0;
+  }
+  return STOCK_FALLBACK_IMAGES[hash % STOCK_FALLBACK_IMAGES.length];
+}
+
+function getArticleImage(html, entry, file = "") {
   // 1. Check queue entry image if provided
   if (entry?.image && isValidImageUrl(entry.image)) {
     const excludedUrls = ["https://passwordmonkey.org/images/site_logo.png", "https://passwordmonkey.org/images/og-image.svg"];
@@ -79,8 +92,8 @@ function getArticleImage(html, entry) {
     }
   }
 
-  // Ultimate fallback to official stock card image
-  return "https://passwordmonkey.org/images/og-image.png";
+  // Ultimate fallback to one of the two official PasswordMonkey stock images
+  return selectStockFallbackImage(file || entry?.title || "");
 }
 
 function isValidImageUrl(url) {
@@ -181,7 +194,7 @@ async function validateEntry(file, entry) {
 
 async function publish(entry, html, file) {
   const endpoint = `https://graph.facebook.com/${apiVersion}/${encodeURIComponent(pageId)}/feed`;
-  const imageUrl = getArticleImage(html, entry);
+  const imageUrl = getArticleImage(html, entry, file);
 
   const body = new URLSearchParams({
     message: articleMessage(entry, html),

@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" width="120" height="60">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
   <!-- Background -->
-  <rect width="120" height="60" rx="8" fill="#0d0d0d"/>
-  <!-- White rounded contour (inset 1.5px so stroke isn't clipped) -->
-  <rect x="1.5" y="1.5" width="117" height="57" rx="7" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2"/>
+  <rect x="2" y="2" width="96" height="96" rx="12" fill="#0d1117"/>
+  <!-- White rounded contour -->
+  <rect x="2" y="2" width="96" height="96" rx="12" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2.5"/>
   <!-- "Install as" label -->
-  <text x="10" y="20" font-family="Arial, sans-serif" font-size="10" fill="#ffffff" font-weight="400">Install as</text>
-  <!-- P - purple -->
-  <text x="10" y="52" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900" fill="#7c3aed">P</text>
-  <!-- W - white -->
-  <text x="30" y="52" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900" fill="#ffffff">W</text>
-  <!-- A - purple -->
-  <text x="58" y="52" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900" fill="#7c3aed">A</text>
+  <text x="50" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="600">Install as</text>
+  <!-- PWA: P white, W purple, A white -->
+  <text x="50" y="74" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="31" font-weight="900" letter-spacing="-1">
+    <tspan fill="#ffffff">P</tspan><tspan fill="#7c3aed">W</tspan><tspan fill="#ffffff">A</tspan>
+  </text>
 </svg>
