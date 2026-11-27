@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-100000-potentially-impacted-by-colorado-data-breach-73f2ff.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-drupal-warns-of-new-site-takeover-flaw-exploited-in-attacks-319baf.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deliver-remote-access-malware-d8fcf4.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-hex-package-manager-warns-of-potential-data-breach-fb1f16.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities-9b8988.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control-c60eee.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-operators-979e93.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach-0b5d82.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-26-13-malicious-nuget-packages-turn-fake-net-job-assessments-into-malware-delivery-traps-8720d5.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
