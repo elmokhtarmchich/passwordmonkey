@@ -4,7 +4,7 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Thu, 26 Nov 2026 16:03:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 01:18:59 GMT</lastBuildDate>
     <item>
       <title>13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-26-13-malicious-nuget-packages-turn-fake-net-job-assessments-into-malware-delivery-traps-8720d5.html</link>
@@ -23,6 +23,18 @@ The post 1Password Breach E</description>
       <link>https://passwordmonkey.org/news/2026-11-26-1password-hacked-customer-data-and-source-code-stolen-in-github-account-breach-5e5b0d.html</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of s</description>
+    </item>
+    <item>
+      <title>1Password says it was hacked but users&apos; vaults are safe | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-26-1password-says-it-was-hacked-but-users-vaults-are-safe-631075.html</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>1Password assures customers that their logins and other sensitive information were not compromised in a recent data breach.</description>
+    </item>
+    <item>
+      <title>Backloggd urges users to change their passwords after a breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-26-backloggd-urges-users-to-change-their-passwords-after-a-breach-3971c2.html</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>If you use Backloggd, you might need to log in again and reset your password.</description>
     </item>
     <item>
       <title>Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products | Password Monkey</title>

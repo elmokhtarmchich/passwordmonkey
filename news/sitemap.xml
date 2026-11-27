@@ -19,6 +19,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-26-1password-says-it-was-hacked-but-users-vaults-are-safe-631075.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-26-backloggd-urges-users-to-change-their-passwords-after-a-breach-3971c2.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-26-hackers-exploit-10-vulnerabilities-across-mitel-juniper-vates-and-danfoss-products-451f3a.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
