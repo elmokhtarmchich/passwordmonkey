@@ -2015,13 +2015,15 @@
       "image": "https://www.engadget.com/img/gallery/1password-says-it-was-hacked-but-users-vaults-are-safe/l-intro-1795678680.jpg"
     },
     "2026-11-27-microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control-c60eee.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-11-27T15:51:52.244Z",
       "published": "2026-11-27",
       "source": "thehackernews.com",
       "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
       "description": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png",
+      "publishedAt": "2026-11-27T15:52:23.640Z",
+      "postId": "1392578940603197_122117260827514487"
     },
     "2026-11-27-hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deliver-remote-access-malware-d8fcf4.html": {
       "status": "pending",
