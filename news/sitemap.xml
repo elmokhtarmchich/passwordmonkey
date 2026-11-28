@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-28-pcloud-password-manager-hit-by-cyber-attack-involving-email-address-exposure-and-login-attempts-98be6a.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-27-100000-potentially-impacted-by-colorado-data-breach-73f2ff.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
