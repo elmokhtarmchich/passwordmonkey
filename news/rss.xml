@@ -4,7 +4,7 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Fri, 27 Nov 2026 15:51:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:52:22 GMT</lastBuildDate>
     <item>
       <title>100,000 Potentially Impacted by Colorado Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-27-100000-potentially-impacted-by-colorado-data-breach-73f2ff.html</link>
@@ -17,6 +17,12 @@ The post 100,000 Potentially Impacted b</description>
       <link>https://passwordmonkey.org/news/2026-11-27-drupal-warns-of-new-site-takeover-flaw-exploited-in-attacks-319baf.html</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]</description>
+    </item>
+    <item>
+      <title>Hackers reportedly infiltrated the Air Force&apos;s cloud systems | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-27-hackers-reportedly-infiltrated-the-air-forces-cloud-systems-f66d42.html</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The breach was discovered within the last month during system upgrade work, according to Reuters.</description>
     </item>
     <item>
       <title>Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware | Password Monkey</title>
@@ -38,10 +44,28 @@ The pos</description>
       <description>Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity</description>
     </item>
     <item>
+      <title>Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-27-mattersai-lands-indias-largest-cybersecurity-pre-series-a-round-to-fight-ai-data-risks-cc6b1f.html</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze use</description>
+    </item>
+    <item>
       <title>Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-27-microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control-c60eee.html</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access tr</description>
+    </item>
+    <item>
+      <title>New Boston Scientific data breach exposes personal, medical info | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-27-new-boston-scientific-data-breach-exposes-personal-medical-info-0d3b0b.html</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]</description>
+    </item>
+    <item>
+      <title>pCloud confirms password manager hack after suspicious login alerts | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-27-pcloud-confirms-password-manager-hack-after-suspicious-login-alerts-dfa374.html</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authenti</description>
     </item>
     <item>
       <title>Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators | Password Monkey</title>
@@ -54,6 +78,18 @@ The pos</description>
       <link>https://passwordmonkey.org/news/2026-11-27-us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach-0b5d82.html</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>Hackers have reportedly breached the US Air Force</description>
+    </item>
+    <item>
+      <title>US disables ship attempting to breach Iran blockade | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-27-us-disables-ship-attempting-to-breach-iran-blockade-831e07.html</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The US military says it disabled a commercial ship after it left an Iranian port and ignored warnings to stop.</description>
+    </item>
+    <item>
+      <title>US military says it disabled merchant ship trying to breach Iran blockade | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-27-us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade-ac3960.html</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The US military says it disabled the Palau-flagged ship’s propulsion but its crew was unharmed.</description>
     </item>
     <item>
       <title>13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps | Password Monkey</title>

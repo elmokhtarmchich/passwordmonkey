@@ -13,6 +13,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-hackers-reportedly-infiltrated-the-air-forces-cloud-systems-f66d42.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-27-hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deliver-remote-access-malware-d8fcf4.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -31,7 +37,25 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-mattersai-lands-indias-largest-cybersecurity-pre-series-a-round-to-fight-ai-data-risks-cc6b1f.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-11-27-microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control-c60eee.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-new-boston-scientific-data-breach-exposes-personal-medical-info-0d3b0b.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-pcloud-confirms-password-manager-hack-after-suspicious-login-alerts-dfa374.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -44,6 +68,18 @@
   </url>
   <url>
     <loc>https://passwordmonkey.org/news/2026-11-27-us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach-0b5d82.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-us-disables-ship-attempting-to-breach-iran-blockade-831e07.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-11-27-us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade-ac3960.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
