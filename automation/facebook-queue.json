@@ -2087,6 +2087,60 @@
       "title": "Drupal warns of new site takeover flaw exploited in attacks",
       "description": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
       "image": null
+    },
+    "2026-11-27-pcloud-confirms-password-manager-hack-after-suspicious-login-alerts-dfa374.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-28T00:52:20.479Z",
+      "published": "2026-11-27",
+      "source": "bleepingcomputer.com",
+      "title": "pCloud confirms password manager hack after suspicious login alerts",
+      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+      "image": null
+    },
+    "2026-11-27-new-boston-scientific-data-breach-exposes-personal-medical-info-0d3b0b.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-28T00:52:20.479Z",
+      "published": "2026-11-27",
+      "source": "bleepingcomputer.com",
+      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+      "image": null
+    },
+    "2026-11-27-mattersai-lands-indias-largest-cybersecurity-pre-series-a-round-to-fight-ai-data-risks-cc6b1f.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-28T00:52:20.479Z",
+      "published": "2026-11-27",
+      "source": "darkreading.com",
+      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+      "image": null
+    },
+    "2026-11-27-hackers-reportedly-infiltrated-the-air-forces-cloud-systems-f66d42.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-28T00:52:20.479Z",
+      "published": "2026-11-27",
+      "source": "engadget.com",
+      "title": "Hackers reportedly infiltrated the Air Force's cloud systems",
+      "description": "The breach was discovered within the last month during system upgrade work, according to Reuters.",
+      "image": "https://www.engadget.com/img/gallery/hackers-reportedly-infiltrated-the-air-forces-cloud-systems/l-intro-1795798468.jpg"
+    },
+    "2026-11-27-us-disables-ship-attempting-to-breach-iran-blockade-831e07.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-28T00:52:20.479Z",
+      "published": "2026-11-27",
+      "source": "aljazeera.com",
+      "title": "US disables ship attempting to breach Iran blockade",
+      "description": "The US military says it disabled a commercial ship after it left an Iranian port and ignored warnings to stop.",
+      "image": null
+    },
+    "2026-11-27-us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade-ac3960.html": {
+      "status": "pending",
+      "discoveredAt": "2026-11-28T00:52:20.479Z",
+      "published": "2026-11-27",
+      "source": "aljazeera.com",
+      "title": "US military says it disabled merchant ship trying to breach Iran blockade",
+      "description": "The US military says it disabled the Palau-flagged ship’s propulsion but its crew was unharmed.",
+      "image": null
     }
   }
 }
