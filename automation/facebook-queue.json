@@ -2089,13 +2089,15 @@
       "image": null
     },
     "2026-11-27-pcloud-confirms-password-manager-hack-after-suspicious-login-alerts-dfa374.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-11-28T00:52:20.479Z",
       "published": "2026-11-27",
       "source": "bleepingcomputer.com",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "image": null
+      "image": null,
+      "publishedAt": "2026-11-28T00:52:45.804Z",
+      "postId": "1392578940603197_122117348283514487"
     },
     "2026-11-27-new-boston-scientific-data-breach-exposes-personal-medical-info-0d3b0b.html": {
       "status": "pending",
