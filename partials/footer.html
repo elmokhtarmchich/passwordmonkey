@@ -37,9 +37,9 @@
               </div>
           </div>
           <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
-              <!-- PWA install button — shown when beforeinstallprompt fires; always visible for testing -->
-              <button id="install-pwa-footer-btn" aria-label="Install app" style="background:none;border:none;padding:0;cursor:pointer;display:block;">
-                  <img src="/images/pwa-install.png" alt="Launch as Web App" style="height:40px;width:auto;display:block;" />
+              <!-- PWA install button — shown when installable, hidden in standalone mode -->
+              <button id="install-pwa-footer-btn" type="button" aria-label="Install PasswordMonkey app" style="background:none;border:none;padding:0;cursor:pointer;display:block;">
+                  <img src="/images/pwa-install.png" alt="Launch as Web App" width="135" height="40" style="height:40px;width:auto;display:block;" />
               </button>
               <p class="text-[13px] text-gray-400 mb-4 md:mb-0">
                   &copy; 2026 PasswordMonkey. All rights reserved. Free and open source.
@@ -71,24 +71,7 @@
       });
     })();
   </script>
-  <!-- PWA install button -->
-
-  <script>
-    let deferredPrompt;
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredPrompt = e;
-    });
-    async function triggerPwaInstall() {
-      if (deferredPrompt) {
-        deferredPrompt.prompt();
-        const { outcome } = await deferredPrompt.userChoice;
-        console.log('PWA install outcome:', outcome);
-        deferredPrompt = null;
-      }
-    }
-    document.getElementById('install-pwa-footer-btn')?.addEventListener('click', triggerPwaInstall);
-    document.getElementById('install-pwa-sidebar-btn')?.addEventListener('click', triggerPwaInstall);
-  </script>
+  <!-- Unified PWA Controller -->
+  <script src="{prefix}js/pwa.js" defer></script>
   <!--@include partials/bottom-nav.html -->
 

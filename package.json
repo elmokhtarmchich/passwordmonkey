@@ -7,7 +7,7 @@
     "start": "node scripts/build.mjs && node scripts/serve.mjs",
     "build": "node scripts/build.mjs",
     "preview": "node scripts/serve.mjs",
-    "lint": "node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check script.js",
+    "lint": "node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check script.js && node --check js/pwa.js",
     "test": "node scripts/test-local.mjs"
   },
   "devDependencies": {

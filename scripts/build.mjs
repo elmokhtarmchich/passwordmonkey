@@ -18,6 +18,7 @@ const ROOT_FILES = [
     'index.html',
     'llms.txt',
     'manifest.json',
+    'offline.html',
     'password-security-guide.html',
     'password-security-guide.md',
     'privacy.html',
@@ -123,8 +124,11 @@ function expandIncludes(text, params, chain, where) {
 }
 
 function transformPage(srcAbs, rel) {
-    const raw = readFileSync(srcAbs, 'utf8');
+    let raw = readFileSync(srcAbs, 'utf8');
     if (!/<!--@include\s/.test(raw) && !/<!--@if\s/.test(raw)) return false;
+    if (/<!--@include\s+partials\/head-assets\.html\b/.test(raw)) {
+        raw = raw.replace(/^[ \t]*<meta\s+name=["']theme-color["'][^>]*>\r?\n?/gim, '');
+    }
     let out = expandIncludes(raw, {}, [srcAbs], rel);
     if (DIRECTIVE_LEFTOVER_RE.test(out)) {
         throw new Error(`unprocessed build directive left in output of ${rel}`);

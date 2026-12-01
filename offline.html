@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline Mode - PasswordMonkey</title>
+    <meta name="description" content="You are currently offline. PasswordMonkey password and passphrase generation works locally on your device.">
+    <meta name="robots" content="noindex, nofollow">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Maax VIA', 'IBM Plex Sans', 'Inter', 'Open Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'IBM Plex Mono', 'monospace'],
+                    },
+                    colors: {
+                        canvas: '#181817',
+                        raised: '#202020',
+                        card: '#242424',
+                        brand: {
+                            DEFAULT: '#42b8ff',
+                            600: '#0284c7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<!--@include partials/theme-init.html -->
+<!--@include partials/head-assets.html prefix=/ -->
+</head>
+<body class="bg-gray-50 dark:bg-canvas min-h-screen font-sans">
+<!--@include partials/sidebar.html active=none -->
+<div class="content-wrapper flex flex-col">
+<!--@include partials/topbar.html prefix=/ -->
+
+    <main class="container mx-auto px-4 py-10 flex-1 flex items-center justify-center">
+        <div class="max-w-xl w-full pm-film-tile bg-white/80 dark:bg-card/80 p-6 sm:p-8 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm text-center">
+            <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-sky-500/15 text-sky-700 dark:bg-[#42b8ff]/15 dark:text-[#42b8ff] border border-sky-600/30 dark:border-[#42b8ff]/30 mb-5">
+                <span class="material-symbols-outlined text-3xl" aria-hidden="true">cloud_off</span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-3">You&rsquo;re Offline</h1>
+            <p class="text-[15px] leading-relaxed text-slate-700 dark:text-zinc-300 mb-6">
+                This page hasn&rsquo;t been cached for offline reading yet. Password generation and passphrases still run locally in your browser using the Web Crypto API.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="/" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-sky-700 hover:bg-sky-600 dark:bg-[#42b8ff] dark:hover:bg-sky-400 text-white dark:text-[#09131c] font-semibold text-[15px] py-2.5 px-5 rounded-xl transition-colors">
+                    <span class="material-symbols-outlined text-lg" aria-hidden="true">password</span>
+                    Open Password Generator
+                </a>
+                <a href="/tools/passphrase-generator/" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-neutral-100 hover:bg-neutral-200 dark:bg-raised dark:hover:bg-[#2a2a2a] text-slate-800 dark:text-zinc-200 border border-neutral-200 dark:border-white/10 font-semibold text-[15px] py-2.5 px-5 rounded-xl transition-colors">
+                    Passphrase Tool
+                </a>
+                <button type="button" onclick="window.location.reload()" aria-label="Retry loading page" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-transparent hover:bg-neutral-100 dark:hover:bg-raised text-slate-700 dark:text-zinc-300 border border-neutral-200 dark:border-white/10 font-semibold text-[15px] py-2.5 px-5 rounded-xl transition-colors">
+                    Retry
+                </button>
+            </div>
+        </div>
+    </main>
+
+<!--@include partials/footer.html prefix=/ -->
+</div>
+    <script src="/script.js" defer></script>
+</body>
+</html>

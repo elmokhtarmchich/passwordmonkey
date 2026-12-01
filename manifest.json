@@ -1,23 +1,65 @@
 {
+  "id": "/",
   "name": "PasswordMonkey - Password Generator",
-  "short_name": "PasswordMonkey",
-  "description": "Generate strong, secure passwords instantly with PasswordMonkey. Free, open-source, and privacy-friendly password generator.",
+  "short_name": "PassMonkey",
+  "description": "Generate strong, secure, random passwords and passphrases offline directly on your device. 100% private client-side security tools.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#181817",
   "theme_color": "#42b8ff",
+  "categories": ["security", "utilities", "productivity"],
   "icons": [
     {
       "src": "favicon_io/web-app-manifest-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "maskable"
+      "purpose": "any"
     },
     {
       "src": "favicon_io/web-app-manifest-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "favicon_io/pwa-maskable-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "favicon_io/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Password Generator",
+      "short_name": "Generator",
+      "description": "Generate cryptographically secure random passwords",
+      "url": "/"
+    },
+    {
+      "name": "Passphrase Generator",
+      "short_name": "Passphrase",
+      "description": "Create memorable diceware passphrases offline",
+      "url": "/tools/passphrase-generator/"
+    },
+    {
+      "name": "Recovery Kit",
+      "short_name": "Recovery",
+      "description": "Printable emergency account recovery kit",
+      "url": "/tools/recovery-kit/"
+    },
+    {
+      "name": "Security Guides",
+      "short_name": "Guides",
+      "description": "Read practical password safety guides",
+      "url": "/guides/"
+    }
   ]
-} 
+}

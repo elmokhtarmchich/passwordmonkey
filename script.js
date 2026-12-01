@@ -21,7 +21,6 @@ function init() {
     let quickCopyTimer = null;
     const darkModeToggles = Array.from(document.querySelectorAll('[data-dark-mode-toggle]'));
     const darkModeIcons = Array.from(document.querySelectorAll('[data-dark-mode-icon]'));
-    const installPwaButtons = Array.from(document.querySelectorAll('[data-install-pwa-btn]'));
     const strengthText = document.getElementById('strength-text');
     const qrCodeBtn = document.getElementById('qr-code-btn');
     const qrCodeModal = document.getElementById('qr-code-modal');
@@ -30,7 +29,6 @@ function init() {
     const toggleVisibilityBtn = document.getElementById('toggle-visibility-btn');
     const showPasswordBtn = document.getElementById('show-password-btn');
     let passwordHidden = false;
-    let deferredPrompt;
 
     function setPasswordHidden(hidden) {
         passwordHidden = hidden;
@@ -122,31 +120,7 @@ function init() {
         }
     });
 
-    // --- PWA Installation ---
-    if (installPwaButtons.length > 0) {
-        window.addEventListener('beforeinstallprompt', (e) => {
-            e.preventDefault();
-            deferredPrompt = e;
-            installPwaButtons.forEach((button) => button.classList.remove('hidden'));
-        });
-
-        installPwaButtons.forEach((button) => {
-            button.addEventListener('click', async () => {
-                if (!deferredPrompt) return;
-                deferredPrompt.prompt();
-                const { outcome } = await deferredPrompt.userChoice;
-                if (outcome === 'accepted') {
-                    installPwaButtons.forEach((installButton) => installButton.classList.add('hidden'));
-                }
-                deferredPrompt = null;
-            });
-        });
-    }
-
-    // --- Service Worker Registration ---
-    if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('/service-worker.js');
-    }
+    // PWA install and service worker lifecycle are managed by /js/pwa.js
 
     // --- Character Sets ---
     const uppercaseChars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
@@ -634,6 +608,30 @@ function init() {
   };
   const jsonLdContainer = document.getElementById('jsonld-organization');
   if (jsonLdContainer) jsonLdContainer.textContent = JSON.stringify(orgJsonLd, null, 2);
+
+  // Mobile-only persistent hero intro toggle
+  const heroHideBtn = document.getElementById('hero-hide-btn');
+  const heroShowBtn = document.getElementById('hero-show-btn');
+  function setHeroHidden(hidden) {
+      document.documentElement.classList.toggle('pm-hero-hidden', hidden);
+      try {
+          localStorage.setItem('pm_hero_hidden', hidden ? '1' : '0');
+      } catch (e) {
+          // Ignore localStorage errors
+      }
+  }
+  if (heroHideBtn) {
+      heroHideBtn.addEventListener('click', () => {
+          setHeroHidden(true);
+          if (heroShowBtn) heroShowBtn.focus();
+      });
+  }
+  if (heroShowBtn) {
+      heroShowBtn.addEventListener('click', () => {
+          setHeroHidden(false);
+          if (heroHideBtn) heroHideBtn.focus();
+      });
+  }
 }
 
 if (document.readyState === 'loading') {

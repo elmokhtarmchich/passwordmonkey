@@ -741,3 +741,16 @@ html.dark .pm-term::after, html.dark .pm-co::after {
     border-color: #e5e7eb;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
+
+/* Mobile-only persistent hero collapse toggle (desktop >= 1024px remains always visible) */
+@media (max-width: 1023px) {
+    html.pm-hero-hidden #hero-section {
+        margin-bottom: 1rem;
+    }
+    html.pm-hero-hidden #hero-section > :not(#hero-collapsed-bar) {
+        display: none !important;
+    }
+    html.pm-hero-hidden #hero-collapsed-bar {
+        display: flex !important;
+    }
+}
