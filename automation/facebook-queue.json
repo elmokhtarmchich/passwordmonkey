@@ -2154,6 +2154,267 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
       "publishedAt": "2026-11-28T14:47:05.434Z",
       "postId": "1392578940603197_122117503827514487"
+    },
+    "2026-12-05-the-state-of-cybersecurity-in-the-age-of-ai-c35a20.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-05",
+      "source": "thehackernews.com",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "description": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png"
+    },
+    "2026-12-05-cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-under-active-exploitation-161b9f.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-05",
+      "source": "thehackernews.com",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
+    },
+    "2026-12-04-hackers-target-russia-and-belarus-with-eagerbee-backdoor-featuring-52-command-spy-plugin-aed08a.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-04",
+      "source": "thehackernews.com",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "description": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE (",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png"
+    },
+    "2026-12-04-new-unpatched-zimbra-flaw-lets-hackers-keep-mailbox-access-even-after-password-resets-1d8197.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-04",
+      "source": "thehackernews.com",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "description": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.\n\nZimbra released version 10.1.22 the same day, but the",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png"
+    },
+    "2026-12-04-hackers-target-acronis-backup-plugin-for-cpanel-and-whm-in-active-exploitation-campaign-7dc9a1.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-04",
+      "source": "thehackernews.com",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg"
+    },
+    "2026-12-03-critical-codesys-flaw-lets-hackers-take-over-industrial-controllers-without-a-password-5aaea9.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-03",
+      "source": "thehackernews.com",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "description": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the interface used to program and manage it.\n\nThirteen of the 26 affected products have a fixed version",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg"
+    },
+    "2026-12-03-lunex-stealer-targets-european-hospitality-firms-with-fake-google-translate-extension-906518.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-03",
+      "source": "thehackernews.com",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "description": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png"
+    },
+    "2026-12-03-how-hackers-exploit-mfa-webinar-reveals-lessons-from-6000-real-world-attacks-3f77ab.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-03",
+      "source": "thehackernews.com",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "description": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png"
+    },
+    "2026-12-03-patches-take-weeks-heres-what-to-do-until-then-51d23b.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-03",
+      "source": "thehackernews.com",
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "description": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHmf_T2kHgojmro9wbhd56yDlNSrjFCupyCTJ3XtO4L6B1TpNXXUIhNFyS_TBxyKV6nq6E3I-MNYsl-QAL-AIi_7JRRemx7EojAnWReCo9WZUILb4Jxz69fjQI0chjQ0b6EcRml6cztWE92dCGOaxb19WbR4WNEweeAgBzrBA4SXpyUjHl6jRWnUJh_As/s1600/picus.png"
+    },
+    "2026-12-03-autonomous-ai-hacker-targets-perplexity-reportedly-breaches-two-other-companies-cb9a51.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-03",
+      "source": "thehackernews.com",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "description": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.\n\n\"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg"
+    },
+    "2026-12-03-critical-jetbrains-teamcity-flaw-lets-attackers-hijack-build-agents-without-authentication-8c9e07.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-03",
+      "source": "thehackernews.com",
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "description": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg"
+    },
+    "2026-12-02-new-django4shell-vulnerability-enables-django-rce-via-geodjango-form-validation-1cb738.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-02",
+      "source": "thehackernews.com",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "description": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\n\nThe vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg"
+    },
+    "2026-12-02-new-tzrat-android-malware-silently-hijacks-phones-and-streams-victims-screens-b2659a.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-02",
+      "source": "thehackernews.com",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "description": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and the beginning of October 2026, according to Slovak cybersecurity",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgJl3rM_bHtJyzcomS0uisFxCWh3NUs1IekcNq9hxNJWXaWj7Ci2dneo8zYcXBxDolyEloNdHFrE2AvqPj4V0ipQBbiiw6y71CxuYh5hr8P-nr8-sN7uKQ3SyqQEh8NTbiJ2jCaKb4YmLy7Um9OBK_Xv3tnk6Q4beCab_MCT2zXh0nXEigMfg_67n8yeq3/s1600/android-debug.jpg"
+    },
+    "2026-12-01-hackers-breach-canadas-military-export-permit-system-in-suspected-ai-assisted-attack-32213a.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-01",
+      "source": "thehackernews.com",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "description": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg"
+    },
+    "2026-12-01-hackers-exploit-rejetto-hfs-to-target-check-point-servers-as-cisa-flags-two-flaws-f8ae97.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-01",
+      "source": "thehackernews.com",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1600/cisa.png"
+    },
+    "2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware-98a346.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-11-30",
+      "source": "thehackernews.com",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "description": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.\n\nThe demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model.\n\nThe Web3 security services provider",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg"
+    },
+    "2026-11-30-greedyrat-botnet-turns-hijacked-android-tv-boxes-into-cash-via-legitimate-bandwidth-sharing-apps-b6dcf4.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-11-30",
+      "source": "thehackernews.com",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "description": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.\n\nA typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg"
+    },
+    "2026-11-30-easydns-breach-exposes-customer-aws-keys-and-mail-password-hashes-with-key-misuse-reported-d786a0.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-11-30",
+      "source": "thehackernews.com",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "description": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.\n\nThe company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys.\n\nAnyone who keeps an AWS key in",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg"
+    },
+    "2026-11-30-weekly-recap-1password-breach-iphone-attacks-drupal-exploits-and-the-encryption-backdoor-battle-6a1c25.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-11-30",
+      "source": "thehackernews.com",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "description": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems.\n\nSome of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg"
+    },
+    "2026-12-04-acquia-data-breach-puts-customer-credentials-at-risk-e52c7f.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-04",
+      "source": "securityweek.com",
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "description": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.\nThe post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-12-06-liberty-mutual-investigates-data-breach-after-hackers-email-customers-af75c2.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-06",
+      "source": "bleepingcomputer.com",
+      "title": "Liberty Mutual investigates data breach after hackers email customers  ",
+      "description": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "image": null
+    },
+    "2026-12-06-principal-financial-group-hit-by-cyberattack-takes-systems-offline-0b5574.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-06",
+      "source": "bleepingcomputer.com",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "description": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "image": null
+    },
+    "2026-12-06-monash-ivf-data-breach-exposes-fertility-patient-data-e07302.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-06",
+      "source": "bleepingcomputer.com",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "description": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "image": null
+    },
+    "2026-12-05-mixpanel-discloses-new-security-breach-impacting-customers-d82a40.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-05",
+      "source": "bleepingcomputer.com",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "description": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "image": null
+    },
+    "2026-12-05-glinet-admits-using-reverse-shells-on-routers-during-breach-response-2f1e07.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-05",
+      "source": "bleepingcomputer.com",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "description": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "image": null
+    },
+    "2026-12-02-lawmakers-probe-data-security-at-id-verification-firms-03939c.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-02",
+      "source": "krebsonsecurity.com",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+      "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png"
+    },
+    "2026-12-04-how-frontier-models-change-everything-amp-nothing-about-cybersecurity-298b72.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-04",
+      "source": "darkreading.com",
+      "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+      "description": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+      "image": null
+    },
+    "2026-12-04-pressure-mounts-for-pqc-migration-as-ai-finds-cracks-in-cryptographic-armor-90b468.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-12-04",
+      "source": "darkreading.com",
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "description": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+      "image": null
+    },
+    "2026-11-30-the-cisos-evolving-role-from-risk-to-resilience-9192aa.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-06T22:01:32.841Z",
+      "published": "2026-11-30",
+      "source": "darkreading.com",
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "description": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+      "image": null
     }
   }
 }
