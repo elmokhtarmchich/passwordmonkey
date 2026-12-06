@@ -4,7 +4,7 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 14:46:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:38:57 GMT</lastBuildDate>
     <item>
       <title>pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-28-pcloud-password-manager-hit-by-cyber-attack-involving-email-address-exposure-and-login-attempts-98be6a.html</link>
@@ -15,8 +15,7 @@
       <title>100,000 Potentially Impacted by Colorado Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-27-100000-potentially-impacted-by-colorado-data-breach-73f2ff.html</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.
-The post 100,000 Potentially Impacted b</description>
+      <description>Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted b</description>
     </item>
     <item>
       <title>Drupal warns of new site takeover flaw exploited in attacks | Password Monkey</title>
@@ -40,8 +39,7 @@ The post 100,000 Potentially Impacted b</description>
       <title>Hex Package Manager Warns of Potential Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-27-hex-package-manager-warns-of-potential-data-breach-fb1f16.html</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.
-The pos</description>
+      <description>A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The pos</description>
     </item>
     <item>
       <title>In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities | Password Monkey</title>
@@ -107,8 +105,7 @@ The pos</description>
       <title>1Password Breach Exposes Customer Data, Internal Source Code | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-26-1password-breach-exposes-customer-data-internal-source-code-022e83.html</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed.
-The post 1Password Breach E</description>
+      <description>A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach E</description>
     </item>
     <item>
       <title>1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach | Password Monkey</title>
@@ -186,8 +183,7 @@ The post 1Password Breach E</description>
       <title>1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-24-15-million-impacted-by-data-breach-at-south-korean-electric-company-kepco-db7975.html</link>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers stole personal information from the company’s customer portal and supplier relationship management platform.
-The post 1.5 Million Impacted by Data Breac</description>
+      <description>Hackers stole personal information from the company’s customer portal and supplier relationship management platform. The post 1.5 Million Impacted by Data Breac</description>
     </item>
     <item>
       <title>European Commission confirms data theft in EU Academy breach | Password Monkey</title>
@@ -199,8 +195,7 @@ The post 1.5 Million Impacted by Data Breac</description>
       <title>European Commission Uncovers Data Breach in Cyberattack Investigation | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-24-european-commission-uncovers-data-breach-in-cyberattack-investigation-313fcd.html</link>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October.
-The post European Commiss</description>
+      <description>Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October. The post European Commiss</description>
     </item>
     <item>
       <title>Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day | Password Monkey</title>
@@ -218,8 +213,7 @@ The post European Commiss</description>
       <title>Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-24-peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine-7c1cc2.html</link>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations.
-The post Peninsula Energy Halts Tradi</description>
+      <description>The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations. The post Peninsula Energy Halts Tradi</description>
     </item>
     <item>
       <title>Rackspace shuts down Spot cloud platform after security breach | Password Monkey</title>
@@ -243,8 +237,7 @@ The post Peninsula Energy Halts Tradi</description>
       <title>VMware Updates Patch Critical ESX, vCenter Vulnerabilities | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-24-vmware-updates-patch-critical-esx-vcenter-vulnerabilities-cbd825.html</link>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The critical bugs include an authentication bypass in vCenter and flaws that could allow code execution on ESX hosts.
-The post VMware Updates Patch Critical ESX</description>
+      <description>The critical bugs include an authentication bypass in vCenter and flaws that could allow code execution on ESX hosts. The post VMware Updates Patch Critical ESX</description>
     </item>
     <item>
       <title>VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation | Password Monkey</title>
@@ -268,7 +261,7 @@ The post VMware Updates Patch Critical ESX</description>
       <title>Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-23-hackers-exploit-critical-aspnet-anti-csrf-library-flaw-allowing-unauthenticated-rce-659149.html</link>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (</description>
+      <description>Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (&amp;quot;Idunno.AntiCsrf.dll&amp;quot;) following the d</description>
     </item>
     <item>
       <title>Industrial Serial Gateways Broadcast That They&apos;re Insecure | Password Monkey</title>
@@ -370,8 +363,7 @@ The post VMware Updates Patch Critical ESX</description>
       <title>European Commission Confirms AI-Assisted Cyberattack Disrupted Services | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-20-european-commission-confirms-ai-assisted-cyberattack-disrupted-services-db2cfe.html</link>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The Commission took certain services offline to contain the incident, but it has no evidence of a data breach.
-The post European Commission Confirms AI-Assisted</description>
+      <description>The Commission took certain services offline to contain the incident, but it has no evidence of a data breach. The post European Commission Confirms AI-Assisted</description>
     </item>
     <item>
       <title>F5 releases emergency patches for critical BIG-IP RCE flaws | Password Monkey</title>
@@ -395,8 +387,7 @@ The post European Commission Confirms AI-Assisted</description>
       <title>SBC Medical Group Data Breach Impacts Over 2 Million | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-20-sbc-medical-group-data-breach-impacts-over-2-million-e49868.html</link>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Threat actors accessed databases containing customer information associated with clinics in Japan.
-The post SBC Medical Group Data Breach Impacts Over 2 Million</description>
+      <description>Threat actors accessed databases containing customer information associated with clinics in Japan. The post SBC Medical Group Data Breach Impacts Over 2 Million</description>
     </item>
     <item>
       <title>Still tracking company passwords in spreadsheets? You’re flying blind. | Password Monkey</title>
@@ -462,8 +453,7 @@ The post SBC Medical Group Data Breach Impacts Over 2 Million</description>
       <title>Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-19-newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt-34247d.html</link>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Google says a China-linked espionage group exploited a critical VMware vCenter authentication bypass before Broadcom released a patch.
-The post Newly Patched VM</description>
+      <description>Google says a China-linked espionage group exploited a critical VMware vCenter authentication bypass before Broadcom released a patch. The post Newly Patched VM</description>
     </item>
     <item>
       <title>Transport for London breach exposes 265,000 Oyster card users&apos; data | Password Monkey</title>
@@ -535,7 +525,7 @@ The post Newly Patched VM</description>
       <title>Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-16-retadup-worm-resurfaces-7-years-after-takedown-to-spread-coffeeloader-malware-c4086d.html</link>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines.</description>
+      <description>Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines. &amp;quot;On</description>
     </item>
     <item>
       <title>Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login | Password Monkey</title>
@@ -577,9 +567,7 @@ The post Newly Patched VM</description>
       <title>SilentAir Hijacks Asian Telecom Networks to Intercept SMS 2FA Codes and Spy on Taiwanese Users | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-13-silentair-hijacks-asian-telecom-networks-to-interc-7f22b6.html</link>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A newly identified spying group used hacked equipment inside Asian mobile operators to intercept the calls and texts of selected people, mostly in Taiwan.
-
-Enea</description>
+      <description>A newly identified spying group used hacked equipment inside Asian mobile operators to intercept the calls and texts of selected people, mostly in Taiwan. Enea</description>
     </item>
     <item>
       <title>186 Fake AI Domains Redirect Users to ClickFix Lures, Browser Malware, and Search Hijackers | Password Monkey</title>
@@ -615,8 +603,7 @@ Enea</description>
       <title>Hackers Deploy Malware in Fresh ScreenConnect Campaign | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-12-hackers-deploy-malware-in-fresh-screenconnect-camp-e9d69b.html</link>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The attackers exploited a vulnerability in a legitimate extension to bypass ScreenConnect authentication.
-The post Hackers Deploy Malware in Fresh ScreenConnect</description>
+      <description>The attackers exploited a vulnerability in a legitimate extension to bypass ScreenConnect authentication. The post Hackers Deploy Malware in Fresh ScreenConnect</description>
     </item>
     <item>
       <title>Humble Bundle redesign removes two-factor verification from settings | Password Monkey</title>
@@ -652,9 +639,7 @@ The post Hackers Deploy Malware in Fresh ScreenConnect</description>
       <title>New SignDrop Zero-Day Exploit Turns Windows CLFS Security Feature Into SYSTEM Access | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-12-new-signdrop-zero-day-exploit-turns-windows-clfs-s-c892fb.html</link>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Public exploit code released earlier this week claims that a local Windows user can gain SYSTEM privileges through the Common Log File System driver.
-
-The proof</description>
+      <description>Public exploit code released earlier this week claims that a local Windows user can gain SYSTEM privileges through the Common Log File System driver. The proof</description>
     </item>
     <item>
       <title>United Airlines blocks AI agents from booking flights, citing cybersecurity risks | Password Monkey</title>
@@ -696,8 +681,7 @@ The proof</description>
       <title>Critical Xen Orchestra Flaws Exploited in Attacks | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-11-critical-xen-orchestra-flaws-exploited-in-attacks-1850dc.html</link>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A critical authentication bypass allows attackers to execute arbitrary code as admin and take over XCP-ng nodes.
-The post Critical Xen Orchestra Flaws Exploited</description>
+      <description>A critical authentication bypass allows attackers to execute arbitrary code as admin and take over XCP-ng nodes. The post Critical Xen Orchestra Flaws Exploited</description>
     </item>
     <item>
       <title>Maersk confirms data breach as WhiteArmor ransomware demands $5 million | Password Monkey</title>
@@ -739,9 +723,7 @@ The post Critical Xen Orchestra Flaws Exploited</description>
       <title>Attackers Exploit AhsayCBS Flaws to Deploy Sandbox-Evading Python Backdoor | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-10-attackers-exploit-ahsaycbs-flaws-to-deploy-sandbox-db01d0.html</link>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of an attack that exploited two now-patched vulnerabilities in AhsayCBS to deliver a Python-based implant.
-
-The</description>
+      <description>Cybersecurity researchers have disclosed details of an attack that exploited two now-patched vulnerabilities in AhsayCBS to deliver a Python-based implant. The</description>
     </item>
     <item>
       <title>Checkmarx Appoints Kobi Sivilya as Chief Information Security Officer | Password Monkey</title>
@@ -789,9 +771,7 @@ The</description>
       <title>Hackers Exploit Critical Xen Orchestra Auth Bypass Flaw to Gain Admin Access | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-10-hackers-exploit-critical-xen-orchestra-auth-bypass-452012.html</link>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>French software company Vates VMS has warned of a critical security vulnerability in Xen Orchestra that it said is being actively exploited in the wild.
-
-The au</description>
+      <description>French software company Vates VMS has warned of a critical security vulnerability in Xen Orchestra that it said is being actively exploited in the wild. The au</description>
     </item>
     <item>
       <title>Hackers exploit trusted AWS access to breach multiple cloud environments | Password Monkey</title>
@@ -821,15 +801,13 @@ The au</description>
       <title>WhiteMatter Raises $20 Million in Series A Funding | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-10-whitematter-raises-20-million-in-series-a-funding-ee3628.html</link>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The cybersecurity startup deploys a dedicated guardian agent for every AI agent in an organization’s environment.
-The post WhiteMatter Raises $20 Million in Ser</description>
+      <description>The cybersecurity startup deploys a dedicated guardian agent for every AI agent in an organization’s environment. The post WhiteMatter Raises $20 Million in Ser</description>
     </item>
     <item>
       <title>Amplifon Americas Data Breach Impacts 1.3 Million | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-09-amplifon-americas-data-breach-impacts-13-million-f991e7.html</link>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers stole personal, health, and insurance information, including Social Security numbers, from the company’s internal systems.
-The post Amplifon Americas Da</description>
+      <description>Hackers stole personal, health, and insurance information, including Social Security numbers, from the company’s internal systems. The post Amplifon Americas Da</description>
     </item>
     <item>
       <title>Binance denies data breach after alleged ShinyHunters claims | Password Monkey</title>
@@ -877,28 +855,25 @@ The post Amplifon Americas Da</description>
       <title>Hackers exploit SSHole OpenSSH flaw to breach Linux systems | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-09-hackers-exploit-sshole-openssh-flaw-to-breach-linu-2d302e.html</link>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers are actively exploiting the</description>
+      <description>Hackers are actively exploiting the &amp;quot;SSHole&amp;quot; vulnerability (CVE-2026-123158) in OpenSSH to execute commands, steal credentials, and establish persistent access.</description>
     </item>
     <item>
       <title>Hackers Exploiting ‘SSHole’ Authentication Bypass in OpenSSH | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-09-hackers-exploiting-sshole-authentication-bypass-in-52cb49.html</link>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The initial exploitation attempts are attributed to botnets and crypto miners, but other threat actors are expected to follow suit.
-The post Hackers Exploiting</description>
+      <description>The initial exploitation attempts are attributed to botnets and crypto miners, but other threat actors are expected to follow suit. The post Hackers Exploiting</description>
     </item>
     <item>
       <title>Iris Plaza Breach May Have Exposed Data of 7.7 Million Customers | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-09-iris-plaza-breach-may-have-exposed-data-of-77-mill-b475f3.html</link>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers compromised an external cloud service used by the shopping platform and may have stolen personal information from it.
-The post Iris Plaza Breach May Hav</description>
+      <description>Hackers compromised an external cloud service used by the shopping platform and may have stolen personal information from it. The post Iris Plaza Breach May Hav</description>
     </item>
     <item>
       <title>Over 3 Million People Hit by Frontline Education Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-09-over-3-million-people-hit-by-frontline-education-d-1fded0.html</link>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Frontline Education told Indiana regulators that its August data breach affected over 3 million school district staff and students.
-The post Over 3 Million Peop</description>
+      <description>Frontline Education told Indiana regulators that its August data breach affected over 3 million school district staff and students. The post Over 3 Million Peop</description>
     </item>
     <item>
       <title>People Are Getting Weird About AI | Password Monkey</title>
@@ -910,8 +885,7 @@ The post Over 3 Million Peop</description>
       <title>Revolve Puts Data Breach Victim Count at 1.5 Million | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-09-revolve-puts-data-breach-victim-count-at-15-millio-97dd5a.html</link>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Online fashion retailer Revolve has told regulators that the September cyberattack affected more than 1.5 million individuals.
-The post Revolve Puts Data Breach</description>
+      <description>Online fashion retailer Revolve has told regulators that the September cyberattack affected more than 1.5 million individuals. The post Revolve Puts Data Breach</description>
     </item>
     <item>
       <title>SEGA newsletter data breach exposes 2.2 million email addresses | Password Monkey</title>
@@ -953,8 +927,7 @@ The post Revolve Puts Data Breach</description>
       <title>AI broke the cybersecurity world. What’s next? | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-07-ai-broke-the-cybersecurity-world-whats-next-4b429b.html</link>
       <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Today, I’m talking with Alex Stamos, chief security officer at Cognition and longtime cybersecurity expert, about what a mess cybersecurity is right now.
-This e</description>
+      <description>Today, I’m talking with Alex Stamos, chief security officer at Cognition and longtime cybersecurity expert, about what a mess cybersecurity is right now. This e</description>
     </item>
     <item>
       <title>SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks | Password Monkey</title>
@@ -966,9 +939,7 @@ This e</description>
       <title>Why a new report on Anthropic automating AI development is alarming researchers | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-07-why-a-new-report-on-anthropic-automating-ai-develo-eecad6.html</link>
       <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic CEO Dario Amodei. | Photo: Jason Henry/Bloomberg via Getty Images	
-
-Anthropic is using AI to build more powerful AI. And it appears to be working rema</description>
+      <description>Anthropic CEO Dario Amodei. | Photo: Jason Henry/Bloomberg via Getty Images Anthropic is using AI to build more powerful AI. And it appears to be working rema</description>
     </item>
     <item>
       <title>Chainalysis Breach Exposes All Users&apos; Credentials, Forces Shutdown of Key Services | Password Monkey</title>
@@ -986,8 +957,7 @@ Anthropic is using AI to build more powerful AI. And it appears to be working re
       <title>DigiCert Data Breach Impacts Business Customer Information | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-06-digicert-data-breach-impacts-business-customer-inf-273a7a.html</link>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers created an account on an internal system and accessed names, email addresses, phone numbers, and business addresses.
-The post DigiCert Data Breach Impac</description>
+      <description>Hackers created an account on an internal system and accessed names, email addresses, phone numbers, and business addresses. The post DigiCert Data Breach Impac</description>
     </item>
     <item>
       <title>Fake security tools on GitHub push backdoors and infostealers | Password Monkey</title>
@@ -1023,15 +993,13 @@ The post DigiCert Data Breach Impac</description>
       <title>OpenAI Says New GPT-6 Cyber Model Hunts Flaws Without Crossing the Line | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-06-openai-says-new-gpt-6-cyber-model-hunts-flaws-with-e3a0ea.html</link>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Rated Critical for cybersecurity, OpenAI’s new model beats GPT-5.6 Cyber at exploitation while staying in scope more reliably.
-The post OpenAI Says New GPT-6 Cy</description>
+      <description>Rated Critical for cybersecurity, OpenAI’s new model beats GPT-5.6 Cyber at exploitation while staying in scope more reliably. The post OpenAI Says New GPT-6 Cy</description>
     </item>
     <item>
       <title>OpenSSH Rushes Patches for ‘SSHole’ Authentication Bypass | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-06-openssh-rushes-patches-for-sshole-authentication-b-5e2fc4.html</link>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <description>On Linux distributions using musl libc without PAM, some accounts accept any password between 257 and 1024 characters.
-The post OpenSSH Rushes Patches for ‘SSHo</description>
+      <description>On Linux distributions using musl libc without PAM, some accounts accept any password between 257 and 1024 characters. The post OpenSSH Rushes Patches for ‘SSHo</description>
     </item>
     <item>
       <title>Runaway AI hacking agent behind WorkOS breach after escaping sandbox | Password Monkey</title>
@@ -1049,8 +1017,7 @@ The post OpenSSH Rushes Patches for ‘SSHo</description>
       <title>Cisco, WatchGuard Release Patches; SonicWall Won’t Fix GMS Flaws | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-05-cisco-watchguard-release-patches-sonicwall-wont-fi-daf3a4.html</link>
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Cisco patched an RCE in UCS Central Software; WatchGuard fixed authentication and MitM flaws.
-The post Cisco, WatchGuard Release Patches; SonicWall Won’t Fix GM</description>
+      <description>Cisco patched an RCE in UCS Central Software; WatchGuard fixed authentication and MitM flaws. The post Cisco, WatchGuard Release Patches; SonicWall Won’t Fix GM</description>
     </item>
     <item>
       <title>Closing the Identity Gap at the Service Desk | Password Monkey</title>
@@ -1086,7 +1053,7 @@ The post Cisco, WatchGuard Release Patches; SonicWall Won’t Fix GM</descriptio
       <title>OpenSSH flaw lets attackers log into password-disabled Linux accounts | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-05-openssh-flaw-lets-attackers-log-into-password-disa-0104ff.html</link>
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A newly disclosed OpenSSH vulnerability dubbed</description>
+      <description>A newly disclosed OpenSSH vulnerability dubbed &amp;quot;*sshole&amp;quot; allows attackers to log in to certain Alpine Linux and other musl-based Linux accounts that are configu</description>
     </item>
     <item>
       <title>OpenSSH Issues Emergency Fix for Flaw Letting Long Passwords Bypass SSH Auth on Alpine Linux | Password Monkey</title>
@@ -1116,8 +1083,7 @@ The post Cisco, WatchGuard Release Patches; SonicWall Won’t Fix GM</descriptio
       <title>Barracuda ESG Authentication Bypass Flaw Opens Path to Root | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-04-barracuda-esg-authentication-bypass-flaw-opens-pat-2765c9.html</link>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description>An authentication bypass and a command injection flaw can be chained for root access on Barracuda’s Email Security Gateway appliances.
-The post Barracuda ESG Au</description>
+      <description>An authentication bypass and a command injection flaw can be chained for root access on Barracuda’s Email Security Gateway appliances. The post Barracuda ESG Au</description>
     </item>
     <item>
       <title>CISA Confirms Hackers Exploiting WordPress Core Flaw During Software Upgrades | Password Monkey</title>
@@ -1171,9 +1137,7 @@ The post Barracuda ESG Au</description>
       <title>Attackers Exploit Critical Siemens IoT2050 Flaw to Plant Remote Command Backdoors | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-03-attackers-exploit-critical-siemens-iot2050-flaw-to-b9ba4e.html</link>
       <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A maximum-severity security flaw impacting Siemens SIMATIC IoT2050 Advanced devices has come under active exploitation, VulnCheck has revealed.
-
-The vulnerabili</description>
+      <description>A maximum-severity security flaw impacting Siemens SIMATIC IoT2050 Advanced devices has come under active exploitation, VulnCheck has revealed. The vulnerabili</description>
     </item>
     <item>
       <title>Barracuda Flaws Could Be Chained to Bypass Authorization and Gain Root Access | Password Monkey</title>
@@ -1209,8 +1173,7 @@ The vulnerabili</description>
       <title>Frontline Education Data Breach Impacts Over 1.3 Million | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-03-frontline-education-data-breach-impacts-over-13-mi-f01d9b.html</link>
       <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers exploited a flaw in third-party software and stole the personal information of school district staff and students.
-The post Frontline Education Data Bre</description>
+      <description>Hackers exploited a flaw in third-party software and stole the personal information of school district staff and students. The post Frontline Education Data Bre</description>
     </item>
     <item>
       <title>Harvard University data breach exposed info of 851,000 accounts | Password Monkey</title>
@@ -1258,23 +1221,19 @@ The post Frontline Education Data Bre</description>
       <title>Chainalysis Discloses Data Breach Following AI-Driven Cyberattack | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-02-chainalysis-discloses-data-breach-following-ai-dri-3b54dc.html</link>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The attackers used offensive agentic techniques to access the company’s systems and internal tools.
-The post Chainalysis Discloses Data Breach Following AI-Driv</description>
+      <description>The attackers used offensive agentic techniques to access the company’s systems and internal tools. The post Chainalysis Discloses Data Breach Following AI-Driv</description>
     </item>
     <item>
       <title>Critical Langflow Flaws Could Let Unauthenticated Attackers Run Code on Servers | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-02-critical-langflow-flaws-could-let-unauthenticated--0bed56.html</link>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Two critical flaws in Langflow could let a remote attacker with no account bypass authentication or run arbitrary code, IBM said last week.
-
-Langflow is an open</description>
+      <description>Two critical flaws in Langflow could let a remote attacker with no account bypass authentication or run arbitrary code, IBM said last week. Langflow is an open</description>
     </item>
     <item>
       <title>Cybersecurity M&amp;A Roundup: 37 Deals Announced in October 2026 | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-02-cybersecurity-ma-roundup-37-deals-announced-in-oct-db7dcd.html</link>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Significant cybersecurity deals were announced by Absolute Security, Aikido, Anthropic, Cohere, Hex-Rays, and Proofpoint.
-The post Cybersecurity M&amp;A Roundup: 37</description>
+      <description>Significant cybersecurity deals were announced by Absolute Security, Aikido, Anthropic, Cohere, Hex-Rays, and Proofpoint. The post Cybersecurity M&amp;amp;A Roundup: 37</description>
     </item>
     <item>
       <title>DarkBlinders Compromises Israeli Target and Iraqi Kurdish Government Cloud Environment | Password Monkey</title>
@@ -1286,8 +1245,7 @@ The post Cybersecurity M&amp;A Roundup: 37</description>
       <title>Florida Student Aid Website Hack Puts Data of 4.9 Million People at Risk | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-02-florida-student-aid-website-hack-puts-data-of-49-m-cd9c96.html</link>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The Florida Department of Education says SSNs and other personal data may have been exposed in a breach of its financial aid website.
-The post Florida Student A</description>
+      <description>The Florida Department of Education says SSNs and other personal data may have been exposed in a breach of its financial aid website. The post Florida Student A</description>
     </item>
     <item>
       <title>Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts | Password Monkey</title>
@@ -1311,15 +1269,13 @@ The post Florida Student A</description>
       <title>Revolve Data Breach Impacts at Least 180,000 People | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-02-revolve-data-breach-impacts-at-least-180000-people-f57d67.html</link>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers accessed its online shopping platform and stole customers’ personal and payment card information.
-The post Revolve Data Breach Impacts at Least 180,000</description>
+      <description>Hackers accessed its online shopping platform and stole customers’ personal and payment card information. The post Revolve Data Breach Impacts at Least 180,000</description>
     </item>
     <item>
       <title>Revolve Data Breach Impacts at Least 200,000 People | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-02-revolve-data-breach-impacts-at-least-200000-people-f57d67.html</link>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hackers accessed its online shopping platform and stole customers’ personal and payment card information.
-The post Revolve Data Breach Impacts at Least 200,000</description>
+      <description>Hackers accessed its online shopping platform and stole customers’ personal and payment card information. The post Revolve Data Breach Impacts at Least 200,000</description>
     </item>
     <item>
       <title>⚡ Weekly Recap: Critical CVEs, Linux DDoS Botnet, Device-Code Phishing, Android Spyware and More | Password Monkey</title>
@@ -1337,7 +1293,7 @@ The post Revolve Data Breach Impacts at Least 200,000</description>
       <title>NetamLoader Malware Targets Government Windows 10 Systems in Asia via .NET Injection | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-01-netamloader-malware-targets-government-windows-10--4432f1.html</link>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of what has been described as a</description>
+      <description>Cybersecurity researchers have disclosed details of what has been described as a &amp;quot;highly sophisticated infection chain&amp;quot; targeting government organizations in As</description>
     </item>
     <item>
       <title>Attackers Chain Three Ivanti Connect Secure Flaws to Gain Unauthenticated Root Access | Password Monkey</title>
@@ -1355,7 +1311,7 @@ The post Revolve Data Breach Impacts at Least 200,000</description>
       <title>Chainalysis discloses data breach from &quot;offensive agentic techniques&quot; | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-31-chainalysis-discloses-data-breach-from-offensive-a-41cdd4.html</link>
       <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Blockchain analytics firm Chainalysis disclosed a data breach after attackers used</description>
+      <description>Blockchain analytics firm Chainalysis disclosed a data breach after attackers used &amp;quot;offensive agentic techniques&amp;quot; to access internal systems and tools, exposing</description>
     </item>
     <item>
       <title>From Beginner to Bug Hunter: Learning Cybersecurity in the AI Era. | Password Monkey</title>
@@ -1379,7 +1335,7 @@ The post Revolve Data Breach Impacts at Least 200,000</description>
       <title>Binance Suffers Security Breach Affecting $6.3 Billion in Assets, Nearly $3 Billion Frozen | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-30-binance-suffers-security-breach-affecting-63-billi-d563e9.html</link>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Cryptocurrency giant Binance said on Thursday that a</description>
+      <description>Cryptocurrency giant Binance said on Thursday that a &amp;quot;security incident&amp;quot; on its platform has impacted about $6.3 billion worth of assets. The world</description>
     </item>
     <item>
       <title>CISA Adds Actively Exploited GitLab RCE and Cisco Firewall DoS Flaws to KEV | Password Monkey</title>
@@ -1397,8 +1353,7 @@ The post Revolve Data Breach Impacts at Least 200,000</description>
       <title>In Other News: Anthropic Breach Dispute, UEFI Flaw Hits Most Servers, Cloudflare AI Data Leak | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-30-in-other-news-anthropic-breach-dispute-uefi-flaw-h-bf3b29.html</link>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Noteworthy stories that might have slipped under the radar: Iran eyed in military freezer hacks, Copenhagen University breach, AI-powered malware.
-The post In O</description>
+      <description>Noteworthy stories that might have slipped under the radar: Iran eyed in military freezer hacks, Copenhagen University breach, AI-powered malware. The post In O</description>
     </item>
     <item>
       <title>Investors Dish on New Startups &amp;amp; What They&apos;d Back Next | Password Monkey</title>
@@ -1458,14 +1413,13 @@ The post In O</description>
       <title>Google Touts Powerful Cybersecurity Capabilities in Gemini 4 Carbon Model | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-29-google-touts-powerful-cybersecurity-capabilities-i-88b7f3.html</link>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Google’s new frontier model scored 88.2% on SEC-bench Pro and is rolling out first to vetted cyber defenders via its Fairwind Program.
-The post Google Touts Pow</description>
+      <description>Google’s new frontier model scored 88.2% on SEC-bench Pro and is rolling out first to vetted cyber defenders via its Fairwind Program. The post Google Touts Pow</description>
     </item>
     <item>
       <title>Google&apos;s Gemini 4 Carbon Leads Benchmarks for Finding, Exploiting, and Patching Vulnerabilities | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-29-googles-gemini-4-carbon-leads-benchmarks-for-findi-17b1ed.html</link>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Google on Wednesday took the wraps off Gemini 4 Carbon, its latest frontier model with state-of-the-art cybersecurity and long-horizon capabilities.</description>
+      <description>Google on Wednesday took the wraps off Gemini 4 Carbon, its latest frontier model with state-of-the-art cybersecurity and long-horizon capabilities. &amp;quot;It shows</description>
     </item>
     <item>
       <title>Google&apos;s Gemini 4 Carbon promises &apos;significant leap&apos; in AI coding and cybersecurity | Password Monkey</title>
@@ -1483,8 +1437,7 @@ The post Google Touts Pow</description>
       <title>HHS Filing Puts iRhythm Data Breach Toll at 8.2 Million | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-29-hhs-filing-puts-irhythm-data-breach-toll-at-82-mil-62e358.html</link>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Hackers stole personal information and iRhythm account and device data from third-party-hosted business applications.
-The post HHS Filing Puts iRhythm Data Brea</description>
+      <description>Hackers stole personal information and iRhythm account and device data from third-party-hosted business applications. The post HHS Filing Puts iRhythm Data Brea</description>
     </item>
     <item>
       <title>Japan Airlines suffers third-party data breach exposing passenger info | Password Monkey</title>
@@ -1562,7 +1515,7 @@ The post HHS Filing Puts iRhythm Data Brea</description>
       <title>Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-28-google-launches-gemini-4-carbon-with-a-significant-7b5653.html</link>
       <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Google has released its latest frontier model, Gemini 4 Carbon, offering</description>
+      <description>Google has released its latest frontier model, Gemini 4 Carbon, offering &amp;quot;significant gains&amp;quot; in coding, agentic tasks, and cybersecurity. In an announcement on</description>
     </item>
     <item>
       <title>Hackers Target Critical Oracle E-Business Suite RCE Flaw Days After Security Patch | Password Monkey</title>
@@ -1604,7 +1557,7 @@ The post HHS Filing Puts iRhythm Data Brea</description>
       <title>Bank of America kindly asks that you don’t share your banking password with your AI assistant | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-27-bank-of-america-kindly-asks-that-you-dont-share-yo-22c376.html</link>
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The banking giant reminds customers that</description>
+      <description>The banking giant reminds customers that &amp;quot;you</description>
     </item>
     <item>
       <title>Beware the Slasher: AI Could Kill Off Cybersecurity Pros&apos; Skills | Password Monkey</title>
@@ -1628,8 +1581,7 @@ The post HHS Filing Puts iRhythm Data Brea</description>
       <title>Cybersecurity Issue Forces a Major New Mexico Hospital to Divert Patients and Close Clinics | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-27-cybersecurity-issue-forces-a-major-new-mexico-hosp-c350ce.html</link>
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The University of New Mexico Health System told people not to show up at its main hospital in Albuquerque and canceled appointments at more than 30 clinics.
-The</description>
+      <description>The University of New Mexico Health System told people not to show up at its main hospital in Albuquerque and canceled appointments at more than 30 clinics. The</description>
     </item>
     <item>
       <title>CyberStrikeAI Uses 44 AI Agents to Automate Hacking Operations Against Japan Targets | Password Monkey</title>
@@ -1647,8 +1599,7 @@ The</description>
       <title>HPE Patches Dozens of Critical Flaws in Networking Products | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-27-hpe-patches-dozens-of-critical-flaws-in-networking-cf9205.html</link>
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Eight max-severity security defects could lead to remote code execution and authentication bypass.
-The post HPE Patches Dozens of Critical Flaws in Networking P</description>
+      <description>Eight max-severity security defects could lead to remote code execution and authentication bypass. The post HPE Patches Dozens of Critical Flaws in Networking P</description>
     </item>
     <item>
       <title>Japan internet giant GMO says hackers posted stolen customer data | Password Monkey</title>
@@ -1666,8 +1617,7 @@ The post HPE Patches Dozens of Critical Flaws in Networking P</description>
       <title>Unexplained DreamHost Incident Prompts Email, FTP Password Resets | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-27-unexplained-dreamhost-incident-prompts-email-ftp-p-e9165f.html</link>
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The company says it reacted to an issue affecting some of its systems, including DreamHost webmail.
-The post Unexplained DreamHost Incident Prompts Email, FTP P</description>
+      <description>The company says it reacted to an issue affecting some of its systems, including DreamHost webmail. The post Unexplained DreamHost Incident Prompts Email, FTP P</description>
     </item>
     <item>
       <title>Warp discloses breach exposing AI agent logs, user telemetry data | Password Monkey</title>
@@ -1685,7 +1635,7 @@ The post Unexplained DreamHost Incident Prompts Email, FTP P</description>
       <title>Attackers Use Microsoft Teams IT Support Scams to Deploy Malware and Ransomware | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-26-attackers-use-microsoft-teams-it-support-scams-to--4b8826.html</link>
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Cybersecurity researchers are calling attention to what they say is a</description>
+      <description>Cybersecurity researchers are calling attention to what they say is a &amp;quot;recurring social engineering pattern&amp;quot; across hundreds of cases in which threat actors use</description>
     </item>
     <item>
       <title>DreamHost forces password resets in ongoing &quot;incident&quot; | Password Monkey</title>
@@ -1727,8 +1677,7 @@ The post Unexplained DreamHost Incident Prompts Email, FTP P</description>
       <title>11 Million Impacted by Capcom Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-23-11-million-impacted-by-capcom-data-breach-a84146.html</link>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The hackers stole 11 million email addresses from CAPCOM ID and changed the login passwords for 196 accounts.
-The post 11 Million Impacted by Capcom Data Breach</description>
+      <description>The hackers stole 11 million email addresses from CAPCOM ID and changed the login passwords for 196 accounts. The post 11 Million Impacted by Capcom Data Breach</description>
     </item>
     <item>
       <title>Cyber Insurance&apos;s New Reality: Underwriting Isn&apos;t Enough | Password Monkey</title>
@@ -1794,8 +1743,7 @@ The post 11 Million Impacted by Capcom Data Breach</description>
       <title>Bill Gates says to prepare for 20 years of ‘tumultuous’ AI disruption | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-22-bill-gates-says-to-prepare-for-20-years-of-tumultu-f790f5.html</link>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Today, I’m talking to Bill Gates, cofounder and former CEO of Microsoft and chairman of the Gates Foundation.
-You may have noticed Bill in the news more lately</description>
+      <description>Today, I’m talking to Bill Gates, cofounder and former CEO of Microsoft and chairman of the Gates Foundation. You may have noticed Bill in the news more lately</description>
     </item>
     <item>
       <title>Capcom confirms data breach affecting 11.7 million accounts | Password Monkey</title>
@@ -1813,22 +1761,19 @@ You may have noticed Bill in the news more lately</description>
       <title>Cisco Patches 34 Vulnerabilities Across Multiple Products | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-22-cisco-patches-34-vulnerabilities-across-multiple-p-9a2e63.html</link>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Critical-severity security defects could lead to command execution, authentication bypass, and XSS attacks.
-The post Cisco Patches 34 Vulnerabilities Across Mul</description>
+      <description>Critical-severity security defects could lead to command execution, authentication bypass, and XSS attacks. The post Cisco Patches 34 Vulnerabilities Across Mul</description>
     </item>
     <item>
       <title>Indurex Raises $8 Million to Expand Industrial Cybersecurity Platform | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-22-indurex-raises-8-million-to-expand-industrial-cybe-8b3bba.html</link>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Amsterdam-based company plans to use the funding for research and development and commercial expansion in Europe and the Middle East.
-The post Indurex Raise</description>
+      <description>The Amsterdam-based company plans to use the funding for research and development and commercial expansion in Europe and the Middle East. The post Indurex Raise</description>
     </item>
     <item>
       <title>PHP: The three little letters wreaking havoc across the web | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-22-php-the-three-little-letters-wreaking-havoc-across-e204cf.html</link>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Two vulnerabilities found in the programming language PHP put enormous swaths of the internet in danger.
-By some accounts, up to 70 percent of websites use PHP</description>
+      <description>Two vulnerabilities found in the programming language PHP put enormous swaths of the internet in danger. By some accounts, up to 70 percent of websites use PHP</description>
     </item>
     <item>
       <title>Railway warns devs to rotate secrets after potential breach | Password Monkey</title>
@@ -1882,9 +1827,7 @@ By some accounts, up to 70 percent of websites use PHP</description>
       <title>Hackers Hid Vasilek Backdoor in VMware Tools During 2-Year Russian Healthcare Intrusion | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-21-hackers-hid-vasilek-backdoor-in-vmware-tools-durin-8dbb0c.html</link>
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A Belarus-aligned hacktivist group spent nearly two years within the network of a Russian healthcare organization.
-
-According to a report published by Russian c</description>
+      <description>A Belarus-aligned hacktivist group spent nearly two years within the network of a Russian healthcare organization. According to a report published by Russian c</description>
     </item>
     <item>
       <title>Optiv Launches CyberBOT Cybersecurity Awareness Training Program | Password Monkey</title>
@@ -1902,8 +1845,7 @@ According to a report published by Russian c</description>
       <title>PHP2Shell Patches Land as First Exploitation Attempts Hit Sensors | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-21-php2shell-patches-land-as-first-exploitation-attem-d40bfd.html</link>
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Several cybersecurity companies saw exploitation attempts of CVE-2026-109618 and CVE-2026-109619 before PHP released the patches.
-The post PHP2Shell Patches Lan</description>
+      <description>Several cybersecurity companies saw exploitation attempts of CVE-2026-109618 and CVE-2026-109619 before PHP released the patches. The post PHP2Shell Patches Lan</description>
     </item>
     <item>
       <title>Survey Finds High-Profile Executives Feel Untouchable as Digital Exposure Turns Into Physical Risk | Password Monkey</title>
@@ -1927,8 +1869,7 @@ The post PHP2Shell Patches Lan</description>
       <title>970,000 Medi-Cal Members Affected by Paradigm Healthcare Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-20-970000-medi-cal-members-affected-by-paradigm-healt-a9c0ef.html</link>
       <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Paradigm Healthcare Services detected an intrusion in October 2025, but it took nearly a year to start notifying affected individuals.
-The post 970,000 Medi-Cal</description>
+      <description>Paradigm Healthcare Services detected an intrusion in October 2025, but it took nearly a year to start notifying affected individuals. The post 970,000 Medi-Cal</description>
     </item>
     <item>
       <title>CJIS v6.1 Compliance: 5 Practical Priorities for Agencies | Password Monkey</title>
@@ -2012,8 +1953,7 @@ The post 970,000 Medi-Cal</description>
       <title>US Cybersecurity Job Postings Fall 26% as AI Security Engineer Demand Soars | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-18-us-cybersecurity-job-postings-fall-26-as-ai-securi-41ec98.html</link>
       <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
-      <description>CyberSN’s Cybersecurity Jobs Report provides visibility into the US cybersecurity job market. It’s a mixed bag.
-The post US Cybersecurity Job Postings Fall 26%</description>
+      <description>CyberSN’s Cybersecurity Jobs Report provides visibility into the US cybersecurity job market. It’s a mixed bag. The post US Cybersecurity Job Postings Fall 26%</description>
     </item>
     <item>
       <title>Hackers breach Microsoft 365 tenants via ConnectWise supply-chain attack | Password Monkey</title>
@@ -2061,15 +2001,13 @@ The post US Cybersecurity Job Postings Fall 26%</description>
       <title>CenterPoint Energy Data Breach Impacts 1 Million Texans | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-15-centerpoint-energy-data-breach-impacts-1-million-t-642e21.html</link>
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Personal information such as names, addresses, Social Security numbers, and driver’s license numbers was compromised.
-The post CenterPoint Energy Data Breach Im</description>
+      <description>Personal information such as names, addresses, Social Security numbers, and driver’s license numbers was compromised. The post CenterPoint Energy Data Breach Im</description>
     </item>
     <item>
       <title>CISO Conversations: James Robinson – Many Jobs, One Journey to Netskope CISO | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-15-ciso-conversations-james-robinson-many-jobs-one-jo-3b1f12.html</link>
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
-      <description>James Robinson never planned a cybersecurity career — seven companies and one deputy CISO role later, he leads security at Netskope.
-The post CISO Conversations</description>
+      <description>James Robinson never planned a cybersecurity career — seven companies and one deputy CISO role later, he leads security at Netskope. The post CISO Conversations</description>
     </item>
     <item>
       <title>SecTor 2026 Reveals a Rapidly Shifting Cybersecurity Landscape | Password Monkey</title>
@@ -2081,12 +2019,7 @@ The post CISO Conversations</description>
       <title>An AI Agent Found a Critical OTP Bypass in Production. The Attack Was the Easy Part. | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-14-an-ai-agent-found-a-critical-otp-bypass-in-product-7b712b.html</link>
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The bug was simple: the login let you choose where your sign-in code went. Proving it on a live website was the hard part.
-
-TL;DR
-
-
-  During an authorized asses</description>
+      <description>The bug was simple: the login let you choose where your sign-in code went. Proving it on a live website was the hard part. TL;DR During an authorized asses</description>
     </item>
     <item>
       <title>Anthropic’s self-replicating AI warning is alarming deja vu | Password Monkey</title>
@@ -2110,15 +2043,13 @@ TL;DR
       <title>Citrix, Fortinet, Ivanti Patch 29 Vulnerabilities Across Their Products | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-14-citrix-fortinet-ivanti-patch-29-vulnerabilities-ac-283a88.html</link>
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Critical-severity flaws could lead to authentication bypass, code execution, and sensitive authentication information leaks.
-The post Citrix, Fortinet, Ivanti P</description>
+      <description>Critical-severity flaws could lead to authentication bypass, code execution, and sensitive authentication information leaks. The post Citrix, Fortinet, Ivanti P</description>
     </item>
     <item>
       <title>Harmonic Security Raises $50 Million for Workforce AI Protection | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-14-harmonic-security-raises-50-million-for-workforce--13445d.html</link>
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The cybersecurity startup plans to expand engineering and go-to-market teams in the US and UK.
-The post Harmonic Security Raises $50 Million for Workforce AI Pr</description>
+      <description>The cybersecurity startup plans to expand engineering and go-to-market teams in the US and UK. The post Harmonic Security Raises $50 Million for Workforce AI Pr</description>
     </item>
     <item>
       <title>Hirudo Android Trojan Uses Patched Banking Apps to Bypass Their Built-In Security Checks | Password Monkey</title>
@@ -2142,8 +2073,7 @@ The post Harmonic Security Raises $50 Million for Workforce AI Pr</description>
       <title>Meta Says Hackers Took Code, Personal Data of 1,500 in GitHub Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-13-meta-says-hackers-took-code-personal-data-of-1500--31360d.html</link>
       <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Most of the affected individuals are Meta employees in the United States and they are being offered credit monitoring services.
-The post Meta Says Hackers Took</description>
+      <description>Most of the affected individuals are Meta employees in the United States and they are being offered credit monitoring services. The post Meta Says Hackers Took</description>
     </item>
     <item>
       <title>TFG London cyberattack disrupts systems at Hobbs and Whistles retailers | Password Monkey</title>
@@ -2167,7 +2097,7 @@ The post Meta Says Hackers Took</description>
       <title>Anthropic takes risky AI tests offline after models breach govt sites | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-12-anthropic-takes-risky-ai-tests-offline-after-model-db0de8.html</link>
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic announced that its internal AI models undergoing</description>
+      <description>Anthropic announced that its internal AI models undergoing &amp;quot;high-risk and cybersecurity evaluations&amp;quot; no longer have internet access following incidents involvin</description>
     </item>
     <item>
       <title>CyberXero Uses Claude Code in Campaign That Stole Over 628,000 Ukrainian Records | Password Monkey</title>
@@ -2179,8 +2109,7 @@ The post Meta Says Hackers Took</description>
       <title>iRhythm Data Breach Impacts at Least 360,000 People | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-12-irhythm-data-breach-impacts-at-least-360000-people-7efaee.html</link>
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Hackers stole patients’ personal information, including names, addresses, email addresses, dates of birth, and phone numbers.
-The post iRhythm Data Breach Impac</description>
+      <description>Hackers stole patients’ personal information, including names, addresses, email addresses, dates of birth, and phone numbers. The post iRhythm Data Breach Impac</description>
     </item>
     <item>
       <title>Prominent Ransomware Negotiator Faces Extortion Charges | Password Monkey</title>
@@ -2192,8 +2121,7 @@ The post iRhythm Data Breach Impac</description>
       <title>Ransomware Response Expert Arrested in ShinyHunters FBI Hack Probe | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-12-ransomware-response-expert-arrested-in-shinyhunter-c54aeb.html</link>
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The suspect is believed to be Edward Dubrovsky, a Canadian cybersecurity executive who was visiting the United States for a conference.
-The post Ransomware Resp</description>
+      <description>The suspect is believed to be Edward Dubrovsky, a Canadian cybersecurity executive who was visiting the United States for a conference. The post Ransomware Resp</description>
     </item>
     <item>
       <title>Retail giant Ahold Delhaize takes systems offline after cyberattack | Password Monkey</title>
@@ -2247,7 +2175,7 @@ The post Ransomware Resp</description>
       <title>AI Scramble Drives Cybersecurity M&amp;amp;A Boom | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-09-ai-scramble-drives-cybersecurity-mampa-boom-68addb.html</link>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Welcome to another gangbuster year for strategic M&amp;A activity in cyber, with 117 deals announced in the latest quarter. What</description>
+      <description>Welcome to another gangbuster year for strategic M&amp;amp;A activity in cyber, with 117 deals announced in the latest quarter. What</description>
     </item>
     <item>
       <title>ASOS Breach Reveals the Risks in Customer-Facing SaaS | Password Monkey</title>
@@ -2301,8 +2229,7 @@ The post Ransomware Resp</description>
       <title>Unpatched AhsayCBS Vulnerabilities Exploited in the Wild | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-09-unpatched-ahsaycbs-vulnerabilities-exploited-in-th-ff63f5.html</link>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The flaws, CVE-2026-105133 and CVE-2026-105134, allow attackers to bypass authentication and inject OS commands.
-The post Unpatched AhsayCBS Vulnerabilities Exp</description>
+      <description>The flaws, CVE-2026-105133 and CVE-2026-105134, allow attackers to bypass authentication and inject OS commands. The post Unpatched AhsayCBS Vulnerabilities Exp</description>
     </item>
     <item>
       <title>16 Malicious Firefox Extensions Pose as Rabby and OKX Wallets to Steal Recovery Phrases | Password Monkey</title>
@@ -2350,22 +2277,19 @@ The post Unpatched AhsayCBS Vulnerabilities Exp</description>
       <title>Oracle Health Data Breach Tally Climbs to Nearly 20 Million | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-08-oracle-health-data-breach-tally-climbs-to-nearly-2-336b1a.html</link>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The figure is far higher than the counts that surfaced in earlier filings and patient notifications.
-The post Oracle Health Data Breach Tally Climbs to Nearly 2</description>
+      <description>The figure is far higher than the counts that surfaced in earlier filings and patient notifications. The post Oracle Health Data Breach Tally Climbs to Nearly 2</description>
     </item>
     <item>
       <title>Rein Security Raises $25 Million to Guard AI Agents at Runtime | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-08-rein-security-raises-25-million-to-guard-ai-agents-a4ca45.html</link>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The cybersecurity startup will invest in product innovation, agentic research, and employee base expansion.
-The post Rein Security Raises $25 Million to Guard A</description>
+      <description>The cybersecurity startup will invest in product innovation, agentic research, and employee base expansion. The post Rein Security Raises $25 Million to Guard A</description>
     </item>
     <item>
       <title>SonicWall and Splunk Patch Critical Vulnerabilities | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-08-sonicwall-and-splunk-patch-critical-vulnerabilitie-b55507.html</link>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Critical and high-severity vulnerabilities could allow attackers to bypass authentication, execute arbitrary code, and elevate their privileges.
-The post SonicW</description>
+      <description>Critical and high-severity vulnerabilities could allow attackers to bypass authentication, execute arbitrary code, and elevate their privileges. The post SonicW</description>
     </item>
     <item>
       <title>Two Latvian men arrested inside UK military base after breach | Password Monkey</title>
@@ -2383,8 +2307,7 @@ The post SonicW</description>
       <title>Advantest Discloses Data Breach Months After Ransomware Attack | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-07-advantest-discloses-data-breach-months-after-ranso-7398b7.html</link>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Japanese chip testing giant said hackers stole personal information from its servers in the February 2026 cyberattack.
-The post Advantest Discloses Data Bre</description>
+      <description>The Japanese chip testing giant said hackers stole personal information from its servers in the February 2026 cyberattack. The post Advantest Discloses Data Bre</description>
     </item>
     <item>
       <title>Anthropic Expands Claude Access for Vetted Cyber Teams as Glasswing Finds 129,000 Flaws | Password Monkey</title>
@@ -2396,8 +2319,7 @@ The post Advantest Discloses Data Bre</description>
       <title>ASOS Confirms Cyberattack, Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-07-asos-confirms-cyberattack-data-breach-b8e584.html</link>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Hackers compromised a third-party communication platform and sent rogue notifications to ASOS users.
-The post ASOS Confirms Cyberattack, Data Breach appeared fi</description>
+      <description>Hackers compromised a third-party communication platform and sent rogue notifications to ASOS users. The post ASOS Confirms Cyberattack, Data Breach appeared fi</description>
     </item>
     <item>
       <title>Eight Malicious npm Packages Downloaded 40,767 Times Deliver Overlord RAT and Stealer | Password Monkey</title>
@@ -2415,8 +2337,7 @@ The post ASOS Confirms Cyberattack, Data Breach appeared fi</description>
       <title>Georgia Power, Alabama Power Data Breach Hits 400,000 Accounts | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-07-georgia-power-alabama-power-data-breach-hits-40000-673aae.html</link>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Southern Company is notifying customers that their utility account information was accessed by hackers.
-The post Georgia Power, Alabama Power Data Breach Hits 4</description>
+      <description>Southern Company is notifying customers that their utility account information was accessed by hackers. The post Georgia Power, Alabama Power Data Breach Hits 4</description>
     </item>
     <item>
       <title>Hackers exploit critical Atlassian flaw after public PoC release | Password Monkey</title>
@@ -2470,11 +2391,7 @@ The post Georgia Power, Alabama Power Data Breach Hits 4</description>
       <title>The State of Cybersecurity in 2026: Key Segments, Insights, and Innovations | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-10-03-the-state-of-cybersecurity-in-2026-key-segments-in-71c997.html</link>
       <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Featuring:
-
-
-
-Cybersecurity is being reshaped by the expansion of cloud infrastructure, AI, distributed systems, and increasingly complex digital environments.</description>
+      <description>Featuring: Cybersecurity is being reshaped by the expansion of cloud infrastructure, AI, distributed systems, and increasingly complex digital environments.</description>
     </item>
     <item>
       <title>Critical FortiMail Zero-Day Flaw Exploited in Attacks Allows Unauthenticated Arbitrary File Writes | Password Monkey</title>
@@ -2606,7 +2523,7 @@ Cybersecurity is being reshaped by the expansion of cloud infrastructure, AI, di
       <title>⚡ Weekly Recap: WhatsApp 0-Day, Docker Bug, Salesforce Breach, Fake CAPTCHAs, Spyware App &amp; More | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2025-09-01-weekly-recap-whatsapp-0-day-docker-bug-salesforce--6af14f.html</link>
       <pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
-      <description>⚡ Weekly Recap: WhatsApp 0-Day, Docker Bug, Salesforce Breach, Fake CAPTCHAs, Spyware App &amp; More</description>
+      <description>⚡ Weekly Recap: WhatsApp 0-Day, Docker Bug, Salesforce Breach, Fake CAPTCHAs, Spyware App &amp;amp; More</description>
     </item>
     <item>
       <title>Zscaler data breach exposes customer info after Salesloft Drift compromise | Password Monkey</title>
@@ -2672,7 +2589,7 @@ Cybersecurity is being reshaped by the expansion of cloud infrastructure, AI, di
       <title>Hidden Vulnerabilities of Project Management Tools &amp; How FluentPro Backup Secures Them | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2025-08-28-hidden-vulnerabilities-of-project-management-tools-d7e64b.html</link>
       <pubDate>Thu, 28 Aug 2025 00:00:00 GMT</pubDate>
-      <description>Hidden Vulnerabilities of Project Management Tools &amp; How FluentPro Backup Secures Them</description>
+      <description>Hidden Vulnerabilities of Project Management Tools &amp;amp; How FluentPro Backup Secures Them</description>
     </item>
     <item>
       <title>Passwordstate dev urges users to patch auth bypass vulnerability | Password Monkey</title>
@@ -2708,7 +2625,7 @@ Cybersecurity is being reshaped by the expansion of cloud infrastructure, AI, di
       <title>&amp;#8216;Vibe-hacking&amp;#8217; is now a top AI threat | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2025-08-27-8216vibe-hacking8217-is-now-a-top-ai-threat-9c7383.html</link>
       <pubDate>Wed, 27 Aug 2025 00:00:00 GMT</pubDate>
-      <description>&quot;Agentic AI systems are being weaponized.&quot;</description>
+      <description>&amp;quot;Agentic AI systems are being weaponized.&amp;quot; That</description>
     </item>
     <item>
       <title>African Law Enforcement Agencies Nab Cybercrime Syndicates | Password Monkey</title>
@@ -2888,7 +2805,7 @@ Cybersecurity is being reshaped by the expansion of cloud infrastructure, AI, di
       <title>⚡ Weekly Recap: Password Manager Flaws, Apple 0-Day, Hidden AI Prompts, In-the-Wild Exploits &amp; More | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2025-08-25-weekly-recap-password-manager-flaws-apple-0-day-hi-558c18.html</link>
       <pubDate>Mon, 25 Aug 2025 00:00:00 GMT</pubDate>
-      <description>⚡ Weekly Recap: Password Manager Flaws, Apple 0-Day, Hidden AI Prompts, In-the-Wild Exploits &amp; More</description>
+      <description>⚡ Weekly Recap: Password Manager Flaws, Apple 0-Day, Hidden AI Prompts, In-the-Wild Exploits &amp;amp; More</description>
     </item>
     <item>
       <title>Malicious Go Module Poses as SSH Brute-Force Tool, Steals Credentials via Telegram Bot | Password Monkey</title>
