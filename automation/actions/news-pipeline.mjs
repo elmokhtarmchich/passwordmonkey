@@ -184,7 +184,29 @@ function slugify(text) {
     .trim();
 }
 
-async function buildArticleHtml(item) {
+function normalizeText(value) {
+  return String(value ?? "")
+    .replace(/[\u0000-\u001f\u007f]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function escapeHtmlAttr(value) {
+  return normalizeText(value)
+    .replace(/&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function escapeHtmlText(value) {
+  return normalizeText(value)
+    .replace(/&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+export async function buildArticleHtml(item) {
   // Defensive checks for required properties
   if (!item) {
     throw new Error('Item is undefined');
@@ -221,13 +243,61 @@ async function buildArticleHtml(item) {
     throw new Error('item.title is required');
   }
 
+  const cleanTitle = normalizeText(item.title);
   const slug = slugify(item.title).trim();
   const filename = `${publishDateYMD}-${slug}-${hash}.html`.trim();
 
-  const description = (item.description || item.title)
-    .replace(/<[^>]*>/g, "")
+  const description = normalizeText((item.description || item.title).replace(/<[^>]*>/g, ""))
     .substring(0, 160)
     .replace(/\s+$/, "");
+
+  const imageUrl = item.image || "https://passwordmonkey.org/images/og-image.png";
+  const articleUrl = `https://passwordmonkey.org/news/${filename}`;
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: cleanTitle,
+    description,
+    datePublished: publishDateISO,
+    dateModified: publishDateISO,
+    author: {
+      "@type": "Organization",
+      name: "PasswordMonkey",
+      url: "https://passwordmonkey.org/"
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "PasswordMonkey",
+      url: "https://passwordmonkey.org/",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://passwordmonkey.org/images/site_logo.png"
+      }
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": articleUrl
+    },
+    image: {
+      "@type": "ImageObject",
+      url: imageUrl,
+      width: 1200,
+      height: 630
+    },
+    articleSection: "Password Security",
+    keywords: "password security, cybersecurity, data breach, password safety, digital security"
+  };
+  const structuredDataJson = JSON.stringify(structuredData, null, 8)
+    .replace(/<\//g, "<\\/")
+    .split("\n")
+    .map((line) => `    ${line}`)
+    .join("\n");
+
+  const safeTitleText = escapeHtmlText(cleanTitle);
+  const safeTitleAttr = escapeHtmlAttr(cleanTitle);
+  const safeDescAttr = escapeHtmlAttr(description);
+  const safeImageAttr = escapeHtmlAttr(imageUrl);
+  const safeArticleUrlAttr = escapeHtmlAttr(articleUrl);
 
   let bodyHtml = item.content || item.description || "";
   if (!bodyHtml.includes("<p>")) {
@@ -245,18 +315,18 @@ async function buildArticleHtml(item) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${item.title} | Password Monkey</title>
-    <meta name="description" content="${description}">
+    <title>${safeTitleText} | Password Monkey</title>
+    <meta name="description" content="${safeDescAttr}">
     <meta name="date" content="${publishDateYMD}">
     <meta name="author" content="PasswordMonkey">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="article">
-    <meta property="og:url" content="https://passwordmonkey.org/news/${filename}">
-    <meta property="og:title" content="${item.title}">
-    <meta property="og:description" content="${description}">
-    <meta property="og:image" content="${item.image || 'https://passwordmonkey.org/images/og-image.png'}">
+    <meta property="og:url" content="${safeArticleUrlAttr}">
+    <meta property="og:title" content="${safeTitleAttr}">
+    <meta property="og:description" content="${safeDescAttr}">
+    <meta property="og:image" content="${safeImageAttr}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="PasswordMonkey">
@@ -266,10 +336,10 @@ async function buildArticleHtml(item) {
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://passwordmonkey.org/news/${filename}">
-    <meta name="twitter:title" content="${item.title}">
-    <meta name="twitter:description" content="${description}">
-    <meta name="twitter:image" content="${item.image || 'https://passwordmonkey.org/images/og-image.png'}">
+    <meta name="twitter:url" content="${safeArticleUrlAttr}">
+    <meta name="twitter:title" content="${safeTitleAttr}">
+    <meta name="twitter:description" content="${safeDescAttr}">
+    <meta name="twitter:image" content="${safeImageAttr}">
 
     <!-- Additional SEO Meta Tags -->
     <meta name="theme-color" content="#42b8ff">
@@ -282,40 +352,7 @@ async function buildArticleHtml(item) {
 
     <!-- Structured Data - NewsArticle Schema -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "NewsArticle",
-        "headline": "${item.title}",
-        "description": "${description}",
-        "datePublished": "${publishDateISO}",
-        "dateModified": "${publishDateISO}",
-        "author": {
-            "@type": "Organization",
-            "name": "PasswordMonkey",
-            "url": "https://passwordmonkey.org/"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "PasswordMonkey",
-            "url": "https://passwordmonkey.org/",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://passwordmonkey.org/images/site_logo.png"
-            }
-        },
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://passwordmonkey.org/news/${filename}"
-        },
-        "image": {
-            "@type": "ImageObject",
-            "url": "${item.image || 'https://passwordmonkey.org/images/og-image.png'}",
-            "width": 1200,
-            "height": 630
-        },
-        "articleSection": "Password Security",
-        "keywords": "password security, cybersecurity, data breach, password safety, digital security"
-    }
+${structuredDataJson}
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -383,14 +420,14 @@ async function buildArticleHtml(item) {
                 <span class="mx-2">&rarr;</span>
                 <a href="/news/" class="hover:text-sky-700 dark:hover:text-[#42b8ff] transition-colors">News</a>
                 <span class="mx-2">&rarr;</span>
-                <span class="text-slate-900 dark:text-zinc-100">${item.title}</span>
+                <span class="text-slate-900 dark:text-zinc-100">${safeTitleText}</span>
             </nav>
 
             <!-- Article Content -->
             <article class="pm-film-tile bg-white/80 dark:bg-card/80 rounded-2xl border border-neutral-200/90 dark:border-white/10 shadow-sm p-6 sm:p-8">
                 <!-- Article Header -->
                 <header class="mb-7 pb-6 border-b border-neutral-200/90 dark:border-white/10">
-                    <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-4">${item.title}</h1>
+                    <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-zinc-100 mb-4">${safeTitleText}</h1>
                     <div class="flex flex-wrap items-center gap-4 text-[13px] text-slate-600 dark:text-zinc-400">
                         <div class="flex items-center">
                             <i class="fas fa-calendar-alt mr-2"></i>

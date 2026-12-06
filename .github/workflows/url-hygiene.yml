@@ -2,8 +2,14 @@ name: URL Hygiene
 
 on:
   schedule:
-    - cron: "0 7 * * *"
+    - cron: "23 7 * * *"
   workflow_dispatch:
+    inputs:
+      allow_gsc_fallback:
+        description: "Continue cleanly with manual list if GSC auth fails"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -28,9 +34,11 @@ jobs:
         env:
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
           GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+          URL_HYGIENE_ALLOW_GSC_FALLBACK: ${{ github.event_name == 'workflow_dispatch' && inputs.allow_gsc_fallback == true }}
         run: node automation/actions/url-hygiene.mjs
 
       - name: Commit URL hygiene results
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

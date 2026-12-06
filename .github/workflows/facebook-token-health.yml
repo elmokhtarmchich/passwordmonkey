@@ -2,7 +2,7 @@ name: Facebook Token Health Check
 
 on:
   schedule:
-    - cron: "0 9 * * 1"
+    - cron: "17 9 * * 1"
   workflow_dispatch:
 
 permissions:

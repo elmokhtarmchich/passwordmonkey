@@ -594,21 +594,6 @@ function init() {
         return recommendations;
     }
 
-    // JSON-LD structured data
-  const orgJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "PasswordMonkey",
-    "url": "https://passwordmonkey.org/",
-    "logo": "https://passwordmonkey.org/favicon_io/android-chrome-192x192.png",
-    "sameAs": [
-      "https://twitter.com/yourhandle",
-      "https://facebook.com/yourpage"
-    ]
-  };
-  const jsonLdContainer = document.getElementById('jsonld-organization');
-  if (jsonLdContainer) jsonLdContainer.textContent = JSON.stringify(orgJsonLd, null, 2);
-
   // Mobile-only persistent hero intro toggle
   const heroHideBtn = document.getElementById('hero-hide-btn');
   const heroShowBtn = document.getElementById('hero-show-btn');

@@ -494,6 +494,17 @@ function enrichNewsArticle(html, rel) {
     return html;
 }
 
+function validateJsonLd(html, where) {
+    const blocks = [...html.matchAll(/<script\s+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+    for (let i = 0; i < blocks.length; i += 1) {
+        try {
+            JSON.parse(blocks[i][1]);
+        } catch (err) {
+            throw new Error(`${where}: invalid JSON-LD block #${i + 1}: ${err.message}`);
+        }
+    }
+}
+
 function main() {
     getNewsManifest();
     const files = [...ROOT_FILES, ...DIRS.flatMap(walkDir)];
@@ -514,6 +525,9 @@ function main() {
         if (isNewsArticle(rel)) {
             const distPath = join(DIST, rel);
             writeFileSync(distPath, enrichNewsArticle(readFileSync(distPath, 'utf8'), rel));
+        }
+        if (/\.html?$/i.test(rel)) {
+            validateJsonLd(readFileSync(join(DIST, rel), 'utf8'), rel);
         }
         stats.files += 1;
     }

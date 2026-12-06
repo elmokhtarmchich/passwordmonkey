@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createSign } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -12,11 +12,13 @@ const SEEN_FILE = path.join(REPO, "automation", "url-hygiene.seen.json");
 const LIST_FILE = path.join(REPO, "automation", "url-hygiene.list.txt");
 const GSC_WINDOW_DAYS = Number(process.env.GSC_WINDOW_DAYS || 14);
 const REDIRECTS_SOFT_LIMIT = 1900;
+const INDEXNOW_BATCH_LIMIT = 10000;
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes("--dry-run");
 const FIXTURES = args.includes("--fixtures");
 const LIST_ONLY = args.includes("--list");
+const ALLOW_GSC_FALLBACK = args.includes("--allow-gsc-fallback") || process.env.URL_HYGIENE_ALLOW_GSC_FALLBACK === "true";
 
 const FIXTURE_URLS = [
   "https://passwordmonkey.org/news/2026-10-08-sonicwall-%E2%80%A6-b55507.html",
@@ -93,7 +95,7 @@ function decodePath(p) {
 
 function realFileExists(rawPathname) {
   const p = decodePath(rawPathname);
-  if (!p.startsWith("/") || p.includes("..")) return false;
+  if (!p.startsWith("/") || p.includes("..") || p.includes("\0")) return false;
   const rel = p.slice(1);
   if (!rel) return false;
   if (existsSync(path.join(REPO, rel))) return true;
@@ -141,6 +143,26 @@ function b64url(str) {
   return Buffer.from(str, "utf8").toString("base64url");
 }
 
+function parseServiceAccount(rawSecret) {
+  let sa;
+  try {
+    sa = JSON.parse(String(rawSecret || "").trim());
+  } catch (err) {
+    throw new Error("Invalid GSC_SA_JSON secret (not valid JSON: " + err.message + ")");
+  }
+  if (!sa || typeof sa !== "object") {
+    throw new Error("Invalid GSC_SA_JSON secret (expected a JSON object)");
+  }
+  if (!sa.client_email || !sa.private_key) {
+    throw new Error("Invalid GSC_SA_JSON secret (missing client_email or private_key)");
+  }
+  return {
+    ...sa,
+    token_uri: sa.token_uri || "https://oauth2.googleapis.com/token",
+    private_key: String(sa.private_key).replace(/\\n/g, "\n")
+  };
+}
+
 async function gscAccessToken(sa) {
   const now = Math.floor(Date.now() / 1000);
   const header = { alg: "RS256", typ: "JWT" };
@@ -165,7 +187,7 @@ async function gscAccessToken(sa) {
     })
   });
   const body = await res.text();
-  if (!res.ok) throw new Error("GSC token exchange failed " + res.status + ": " + body.slice(0, 300));
+  if (!res.ok) throw new Error("GSC token exchange failed HTTP " + res.status + ": " + body.slice(0, 300));
   return JSON.parse(body).access_token;
 }
 
@@ -179,13 +201,13 @@ async function gscRequest(token, url, init) {
     }
   });
   const body = await res.text();
-  if (!res.ok) throw new Error("GSC API " + res.status + " " + url + ": " + body.slice(0, 300));
+  if (!res.ok) throw new Error("GSC API HTTP " + res.status + " " + url + ": " + body.slice(0, 300));
   return body ? JSON.parse(body) : {};
 }
 
 async function gscDetectPages(sa) {
   const token = await gscAccessToken(sa);
-  let siteUrl = process.env.GSC_SITE_URL;
+  let siteUrl = (process.env.GSC_SITE_URL || "").trim();
   if (!siteUrl) {
     const sites = await gscRequest(token, "https://searchconsole.googleapis.com/webmasters/v3/sites", {});
     const matches = (sites.siteEntry || []).filter((s) => (s.siteUrl || "").includes(HOST));
@@ -218,22 +240,40 @@ async function gscDetectPages(sa) {
     if (!url.startsWith("http")) continue;
     pages[url] = { impressions: r.impressions || 0, clicks: r.clicks || 0 };
   }
-  return Object.keys(pages);
+  return { siteUrl, urls: Object.keys(pages) };
 }
 
 async function pingIndexNow(key, urls) {
-  const res = await fetch(INDEXNOW_ENDPOINT, {
-    method: "POST",
-    headers: { "Content-Type": "application/json; charset=utf-8" },
-    body: JSON.stringify({
-      host: HOST,
-      key,
-      keyLocation: "https://" + HOST + "/" + key + ".txt",
-      urlList: urls
-    })
-  });
-  const body = await res.text();
-  return { status: res.status, body: body.slice(0, 300) };
+  let lastResult = { status: 200, body: "" };
+  for (let i = 0; i < urls.length; i += INDEXNOW_BATCH_LIMIT) {
+    const chunk = urls.slice(i, i + INDEXNOW_BATCH_LIMIT);
+    const res = await fetch(INDEXNOW_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: JSON.stringify({
+        host: HOST,
+        key,
+        keyLocation: "https://" + HOST + "/" + key + ".txt",
+        urlList: chunk
+      })
+    });
+    const body = await res.text();
+    lastResult = { status: res.status, body: body.slice(0, 300) };
+    if (res.status !== 200 && res.status !== 202) {
+      return lastResult;
+    }
+  }
+  return lastResult;
+}
+
+function writeStepSummary(lines) {
+  const summaryPath = process.env.GITHUB_STEP_SUMMARY;
+  if (!summaryPath) return;
+  try {
+    appendFileSync(summaryPath, lines.join("\n") + "\n", "utf8");
+  } catch {
+    // Non-fatal if summary file is unavailable
+  }
 }
 
 async function main() {
@@ -242,24 +282,31 @@ async function main() {
   const redirects = readRedirects();
   const seen = readSeen();
   let candidates = [];
+  let gscStatus = "Skipped (manual list mode)";
+  let gscError = null;
 
   if (FIXTURES) {
     candidates = FIXTURE_URLS.slice();
+    gscStatus = "Fixtures mode";
     console.log("Mode: fixtures (no GSC, no writes, no pings" + (DRY_RUN ? ", dry-run" : "") + ")");
   } else {
     candidates = readList();
     if (LIST_ONLY || !process.env.GSC_SA_JSON) {
       if (!process.env.GSC_SA_JSON && !LIST_ONLY) {
+        gscStatus = "Skipped (GSC_SA_JSON secret not set)";
         console.log("GSC_SA_JSON secret not set - Search Console detection SKIPPED (manual-list-only mode). Add the secret to enable auto-detection.");
       }
     } else {
       try {
-        const sa = JSON.parse(process.env.GSC_SA_JSON);
-        const gscPages = await gscDetectPages(sa);
-        candidates = candidates.concat(gscPages);
+        const sa = parseServiceAccount(process.env.GSC_SA_JSON);
+        const result = await gscDetectPages(sa);
+        candidates = candidates.concat(result.urls);
+        gscStatus = "OK (" + result.siteUrl + ", " + result.urls.length + " URLs)";
       } catch (err) {
-        console.error("GSC detection failed (secret is set, so failing loudly): " + err.message);
-        process.exit(1);
+        gscError = err && err.message ? err.message : String(err);
+        gscStatus = "FAILED: " + gscError;
+        console.error("::error title=URL Hygiene GSC Detection Failed::" + gscError);
+        console.error("GSC detection failed: " + gscError);
       }
     }
   }
@@ -313,6 +360,7 @@ async function main() {
   if (DRY_RUN || FIXTURES) {
     console.log("");
     console.log(DRY_RUN ? "Dry-run: no files written, no pings sent." : "Fixtures mode: no files written, no pings sent.");
+    if (gscError && !ALLOW_GSC_FALLBACK) process.exitCode = 1;
     return;
   }
 
@@ -354,6 +402,22 @@ async function main() {
 
   if (!newRedirects.length && !Object.keys(seenUpdates).length && !pings.length) {
     console.log("Nothing to do - no bad URLs, no pings pending.");
+  }
+
+  writeStepSummary([
+    "### URL Hygiene Summary",
+    `- **GSC Detection:** ${gscStatus}`,
+    `- **Candidates checked:** ${candidates.length}`,
+    `- **New redirects added:** ${newRedirects.length}`,
+    `- **IndexNow pings sent:** ${pings.length}`,
+    ...(gscError ? [
+      "",
+      "> **Action required:** Verify the `GSC_SA_JSON` repository secret contains a valid, active Google Cloud Service Account JSON key, that the Google Search Console API is enabled in GCP, and that the service account email still has read access to `passwordmonkey.org` in Google Search Console."
+    ] : [])
+  ]);
+
+  if (gscError && !ALLOW_GSC_FALLBACK) {
+    process.exitCode = 1;
   }
 }
 
