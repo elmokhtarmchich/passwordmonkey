@@ -4,7 +4,181 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 21:38:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:01:35 GMT</lastBuildDate>
+    <item>
+      <title>Liberty Mutual investigates data breach after hackers email customers | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-06-liberty-mutual-investigates-data-breach-after-hackers-email-customers-af75c2.html</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claimin</description>
+    </item>
+    <item>
+      <title>Monash IVF data breach exposes fertility, patient data | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-06-monash-ivf-data-breach-exposes-fertility-patient-data-e07302.html</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients</description>
+    </item>
+    <item>
+      <title>Principal Financial Group hit by cyberattack, takes systems offline | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-06-principal-financial-group-hit-by-cyberattack-takes-systems-offline-0b5574.html</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over t</description>
+    </item>
+    <item>
+      <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-05-cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-under-active-exploitation-161b9f.html</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Manage</description>
+    </item>
+    <item>
+      <title>GL.iNet admits using reverse shells on routers during breach response | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-05-glinet-admits-using-reverse-shells-on-routers-during-breach-response-2f1e07.html</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security re</description>
+    </item>
+    <item>
+      <title>Mixpanel discloses new security breach impacting customers | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-05-mixpanel-discloses-new-security-breach-impacting-customers-d82a40.html</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized acc</description>
+    </item>
+    <item>
+      <title>The State of Cybersecurity in the Age of AI | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-05-the-state-of-cybersecurity-in-the-age-of-ai-c35a20.html</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconn</description>
+    </item>
+    <item>
+      <title>Acquia Data Breach Puts Customer Credentials at Risk | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-04-acquia-data-breach-puts-customer-credentials-at-risk-e52c7f.html</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Custom</description>
+    </item>
+    <item>
+      <title>Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-04-hackers-target-acronis-backup-plugin-for-cpanel-and-whm-in-active-exploitation-campaign-7dc9a1.html</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel</description>
+    </item>
+    <item>
+      <title>Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-04-hackers-target-russia-and-belarus-with-eagerbee-backdoor-featuring-52-command-spy-plugin-aed08a.html</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks target</description>
+    </item>
+    <item>
+      <title>How Frontier Models Change Everything &amp;amp; Nothing About Cybersecurity | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-04-how-frontier-models-change-everything-amp-nothing-about-cybersecurity-298b72.html</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the</description>
+    </item>
+    <item>
+      <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-04-new-unpatched-zimbra-flaw-lets-hackers-keep-mailbox-access-even-after-password-resets-1d8197.html</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes</description>
+    </item>
+    <item>
+      <title>Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-04-pressure-mounts-for-pqc-migration-as-ai-finds-cracks-in-cryptographic-armor-90b468.html</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.</description>
+    </item>
+    <item>
+      <title>Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-03-autonomous-ai-hacker-targets-perplexity-reportedly-breaches-two-other-companies-cb9a51.html</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large</description>
+    </item>
+    <item>
+      <title>Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-03-critical-codesys-flaw-lets-hackers-take-over-industrial-controllers-without-a-password-5aaea9.html</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code o</description>
+    </item>
+    <item>
+      <title>Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-03-critical-jetbrains-teamcity-flaw-lets-attackers-hijack-build-agents-without-authentication-8c9e07.html</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take o</description>
+    </item>
+    <item>
+      <title>How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-03-how-hackers-exploit-mfa-webinar-reveals-lessons-from-6000-real-world-attacks-3f77ab.html</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Having multi-factor authentication (MFA) in place doesn</description>
+    </item>
+    <item>
+      <title>Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-03-lunex-stealer-targets-european-hospitality-firms-with-fake-google-translate-extension-906518.html</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) pl</description>
+    </item>
+    <item>
+      <title>Patches Take Weeks, Here&apos;s What to Do Until Then | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-03-patches-take-weeks-heres-what-to-do-until-then-51d23b.html</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today,</description>
+    </item>
+    <item>
+      <title>Lawmakers Probe Data Security at ID Verification Firms | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-02-lawmakers-probe-data-security-at-id-verification-firms-03939c.html</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data brea</description>
+    </item>
+    <item>
+      <title>New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-02-new-django4shell-vulnerability-enables-django-rce-via-geodjango-form-validation-1cb738.html</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that co</description>
+    </item>
+    <item>
+      <title>New TZRat Android Malware Silently Hijacks Phones and Streams Victims&apos; Screens | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-02-new-tzrat-android-malware-silently-hijacks-phones-and-streams-victims-screens-b2659a.html</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that</description>
+    </item>
+    <item>
+      <title>Hackers Breach Canada&apos;s Military Export Permit System in Suspected AI-Assisted Attack | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-01-hackers-breach-canadas-military-export-permit-system-in-suspected-ai-assisted-attack-32213a.html</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A breach of Canada</description>
+    </item>
+    <item>
+      <title>Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-01-hackers-exploit-rejetto-hfs-to-target-check-point-servers-as-cisa-flags-two-flaws-f8ae97.html</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Kn</description>
+    </item>
+    <item>
+      <title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-30-easydns-breach-exposes-customer-aws-keys-and-mail-password-hashes-with-key-misuse-reported-d786a0.html</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password</description>
+    </item>
+    <item>
+      <title>GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-30-greedyrat-botnet-turns-hijacked-android-tv-boxes-into-cash-via-legitimate-bandwidth-sharing-apps-b6dcf4.html</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners</description>
+    </item>
+    <item>
+      <title>New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware-98a346.html</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model</description>
+    </item>
+    <item>
+      <title>The CISO&apos;s Evolving Role: From Risk to Resilience | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-30-the-cisos-evolving-role-from-risk-to-resilience-9192aa.html</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at majo</description>
+    </item>
+    <item>
+      <title>⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-11-30-weekly-recap-1password-breach-iphone-attacks-drupal-exploits-and-the-encryption-backdoor-battle-6a1c25.html</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A job interview, a payment email, a software update. It</description>
+    </item>
     <item>
       <title>pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-11-28-pcloud-password-manager-hit-by-cyber-attack-involving-email-address-exposure-and-login-attempts-98be6a.html</link>
