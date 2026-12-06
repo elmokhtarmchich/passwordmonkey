@@ -2156,13 +2156,15 @@
       "postId": "1392578940603197_122117503827514487"
     },
     "2026-12-05-the-state-of-cybersecurity-in-the-age-of-ai-c35a20.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-12-06T22:01:32.841Z",
       "published": "2026-12-05",
       "source": "thehackernews.com",
       "title": "The State of Cybersecurity in the Age of AI",
       "description": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
+      "publishedAt": "2026-12-06T22:01:56.730Z",
+      "postId": "1392578940603197_122119386717514487"
     },
     "2026-12-05-cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-under-active-exploitation-161b9f.html": {
       "status": "pending",
