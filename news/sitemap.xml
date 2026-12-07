@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://passwordmonkey.org/news/2026-12-07-apache-warns-of-critical-98-rated-submarine-vulnerability-with-no-patch-planned-a41179.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-12-06-liberty-mutual-investigates-data-breach-after-hackers-email-customers-af75c2.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
