@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lastRunAt": "2026-12-07T14:26:10.250Z",
+  "pageHashes": {
+    "index.html": "dc1eb0e9a4f16a7e4904d4c427443f006654230ed07916c17a3e43f9b354ba94",
+    "password-security-guide.html": "5557ea1bf87213bb069c2f548cbb2410f8e055cc7c6bf514e6c0ae432daaed9f",
+    "about.html": "73a8f544a80dbf195392ef134e800817707a0d3e3276bf5b9966bd1066e0db0c",
+    "privacy.html": "16878f70c15bcf83fd9078993a85c00ffad06a882320dd849fdd65ccaadab3d9",
+    "donate.html": "4232b42085f761518451e557742d3b203facf7a98005f52890b1b1b6ed288a8e",
+    "faq.html": "03dc0b8e3d56874fbae69c1c73a6567f4e003f9651e1274f4e185b4f095ac3ed",
+    "news/index.html": "16e75fb8bbdbc2d4d3e9730cd8ca3607b86ad5f725365b60d8dcd3a7134701d5",
+    "guides/index.html": "d7c9c02eb7846f6f7d77d06cf2948eedcaa440abccc1657f7cc1f03f079c3aac",
+    "guides/lost-password-dont-panic/index.html": "b9ee321881d27a9b20efc19c5015b3df52de27db0d8b190c6735d0e53f084f6f",
+    "guides/password-advice-that-changed/index.html": "e5cf237788179db516d8be7430abd83dd5978285041f54bd3eb44f5d6b6fdad5",
+    "guides/save-password-to-browser/index.html": "d9ccd0f26970a00b47040858ca06cdacdd1e85a8339b0ea0ba006c7e52a36802",
+    "guides/secure-your-first-5-accounts/index.html": "ca16dc6c129aa327e89247851b66e811b0d6e1c907d5435a9d0c5e4d508574ef",
+    "guides/where-to-save-passwords/index.html": "09ac735fe5e3bcac518a67d5f776ba204b50d9dd255b4c2678b9db00c44c9ded",
+    "guides/why-use-random-passwords/index.html": "635b03a6665c54599c19378ba523e5ffe75eab3789c750e59ca13e4842807cca",
+    "tools/passphrase-generator/index.html": "d01f655652d17acb669329709cf7e0eb894e698e8a5ff182032f67da0f7ab060",
+    "tools/recovery-kit/index.html": "01c46ba3cc326e1e133c7187c797e2bf2abebf330d98f9129799ab6506cf709f"
+  },
+  "sitemapHashes": {},
+  "lastSitemapSubmitAt": {},
+  "indexNowCooldowns": {}
+}

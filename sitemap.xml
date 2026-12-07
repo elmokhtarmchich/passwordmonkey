@@ -3,119 +3,99 @@
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-    
-    <!-- Homepage -->
     <url>
         <loc>https://passwordmonkey.org/</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
-    
-    <!-- Password Security Guide -->
     <url>
         <loc>https://passwordmonkey.org/password-security-guide</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
-    
-    <!-- About Page -->
     <url>
         <loc>https://passwordmonkey.org/about</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
-    <!-- Privacy Page -->
     <url>
         <loc>https://passwordmonkey.org/privacy</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
-    
-    <!-- Donate Page -->
     <url>
         <loc>https://passwordmonkey.org/donate</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
-    
-    <!-- FAQ Page -->
     <url>
         <loc>https://passwordmonkey.org/faq</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
-
-
-    <!-- News Page -->
     <url>
         <loc>https://passwordmonkey.org/news/</loc>
-        <lastmod>2026-09-19</lastmod>
-        <changefreq>weekly</changefreq>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
-
-
-    <!-- Guides -->
     <url>
         <loc>https://passwordmonkey.org/guides/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://passwordmonkey.org/guides/why-use-random-passwords/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://passwordmonkey.org/guides/where-to-save-passwords/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://passwordmonkey.org/guides/save-password-to-browser/</loc>
-        <lastmod>2026-10-28</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://passwordmonkey.org/guides/lost-password-dont-panic/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://passwordmonkey.org/guides/secure-your-first-5-accounts/</loc>
-        <lastmod>2026-10-28</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://passwordmonkey.org/guides/password-advice-that-changed/</loc>
-        <lastmod>2026-10-28</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
-    <!-- Tools -->
+    <url>
+        <loc>https://passwordmonkey.org/guides/save-password-to-browser/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://passwordmonkey.org/guides/secure-your-first-5-accounts/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://passwordmonkey.org/guides/where-to-save-passwords/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://passwordmonkey.org/guides/why-use-random-passwords/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
     <url>
         <loc>https://passwordmonkey.org/tools/passphrase-generator/</loc>
-        <lastmod>2026-10-28</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://passwordmonkey.org/tools/recovery-kit/</loc>
-        <lastmod>2026-10-28</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>

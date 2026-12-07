@@ -1,0 +1,102 @@
+name: SEO & GEO Agent
+
+on:
+  schedule:
+    - cron: "37 8 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run audit/analysis only without writing files or pinging APIs"
+        required: false
+        default: false
+        type: boolean
+      allow_gsc_fallback:
+        description: "Continue cleanly with local SEO/GEO audit if GSC auth fails"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: seo-geo-agent
+  cancel-in-progress: false
+
+jobs:
+  seo-geo-agent:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Run Active SEO & GEO Agent
+        id: agent
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+          SEO_AGENT_ALLOW_GSC_FALLBACK: ${{ github.event_name == 'workflow_dispatch' && inputs.allow_gsc_fallback == true }}
+        run: |
+          FLAGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            FLAGS="--dry-run"
+          fi
+          node automation/actions/seo-geo-agent.mjs $FLAGS
+
+      - name: Verify production build after auto-healing
+        if: ${{ inputs.dry_run != true }}
+        run: npm run build
+
+      - name: Commit SEO & GEO updates
+        if: ${{ always() && inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml llms.txt docs/SEO_GEO_REPORT.md automation/seo-geo-state.json
+          if git diff --staged --quiet; then
+            echo "No SEO/GEO file updates to commit"
+          else
+            git commit -m "chore(seo-geo): sync sitemap, llms.txt, and SEO/GEO report"
+            git pull --rebase origin ${{ github.ref_name }}
+            git push origin HEAD:${{ github.ref_name }}
+          fi
+
+      - name: Update rolling SEO & GEO opportunities issue
+        if: ${{ inputs.dry_run != true && steps.agent.outputs.actionable_count != '0' && steps.agent.outputs.actionable_count != '' }}
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("node:fs");
+            const title = "[SEO/GEO Agent] Search Console & GEO Action Report";
+            const body = fs.existsSync("docs/SEO_GEO_REPORT.md")
+              ? fs.readFileSync("docs/SEO_GEO_REPORT.md", "utf8").slice(0, 60000)
+              : "See workflow run summary for details.";
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+              creator: "github-actions[bot]",
+              per_page: 50
+            });
+            const existing = issues.find((i) => i.title === title);
+            if (existing) {
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body
+              });
+            }

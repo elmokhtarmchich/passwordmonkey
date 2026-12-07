@@ -7,7 +7,9 @@
     "start": "node scripts/build.mjs && node scripts/serve.mjs",
     "build": "node scripts/build.mjs",
     "preview": "node scripts/serve.mjs",
-    "lint": "node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check script.js && node --check js/pwa.js",
+    "lint": "node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check script.js && node --check js/pwa.js && node --check automation/actions/seo-geo-agent.mjs",
+    "seo:audit": "node automation/actions/seo-geo-agent.mjs --local-only --dry-run",
+    "seo:run": "node automation/actions/seo-geo-agent.mjs --local-only",
     "test": "node scripts/test-local.mjs"
   },
   "devDependencies": {

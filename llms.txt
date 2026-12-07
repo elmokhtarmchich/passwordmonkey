@@ -59,8 +59,8 @@ PasswordMonkey implements WebMCP for AI agent interaction. The following tools a
 Site: PasswordMonkey - Free Online Password Generator
 URL: https://passwordmonkey.org
 Description: A free, secure, and privacy-focused password generator that creates cryptographically strong passwords directly in your browser.
-Last Updated: September 2026
-Version: 2.0
+Last Updated: December 2026
+Version: 2.1
 
 # WebMCP Integration
 This site implements WebMCP (Web Model Context Protocol) for AI agent interaction. The following tools are registered and available:
@@ -178,11 +178,15 @@ Validate password generation options for security best practices.
 - Community-driven improvements
 
 # Related Content
-- Password Security Guide: /password-security-guide.html
-- About: /about.html
-- Privacy Policy: /privacy.html
-- FAQ: /faq.html
-- Donate: /donate.html
+- Password Security Guide: /password-security-guide
+- About: /about
+- Privacy Policy: /privacy
+- FAQ: /faq
+- Donate: /donate
+- Security Guides Hub: /guides/
+- Passphrase Generator: /tools/passphrase-generator/
+- Printable Recovery Kit: /tools/recovery-kit/
+- Cybersecurity News Feed: /news/
 - WebMCP Documentation: https://developer.chrome.com/docs/ai/webmcp
 
 # Best Practices Promoted
@@ -226,3 +230,24 @@ When interacting with this site via WebMCP:
 3. Validate password options before generation for security
 4. Use the get_password_strength tool for security analysis
 5. The copy_password tool output should be handled with security awareness
+
+<!-- SEO-GEO-AGENT:START -->
+# Live Guides, Tools & Machine-Readable Feeds
+- Tools:
+  - Password Generator: https://passwordmonkey.org/
+  - Passphrase Generator: https://passwordmonkey.org/tools/passphrase-generator/
+  - Recovery Kit: https://passwordmonkey.org/tools/recovery-kit/
+- Guides:
+  - Lost Your Password? Don't Panic: https://passwordmonkey.org/guides/lost-password-dont-panic/
+  - Password Advice That Changed: https://passwordmonkey.org/guides/password-advice-that-changed/
+  - Save Passwords to Your Browser: https://passwordmonkey.org/guides/save-password-to-browser/
+  - Secure Your First 5 Accounts: https://passwordmonkey.org/guides/secure-your-first-5-accounts/
+  - Where to Save Your Passwords: https://passwordmonkey.org/guides/where-to-save-passwords/
+  - Why Use Random Passwords: https://passwordmonkey.org/guides/why-use-random-passwords/
+- Machine-Readable Feeds:
+  - Sitemap Index: https://passwordmonkey.org/sitemap_index.xml
+  - Core Sitemap: https://passwordmonkey.org/sitemap.xml
+  - News Sitemap: https://passwordmonkey.org/news/sitemap.xml
+  - News RSS Feed: https://passwordmonkey.org/news/rss.xml
+  - News JSON Manifest: https://passwordmonkey.org/news/news-manifest.json
+<!-- SEO-GEO-AGENT:END -->
