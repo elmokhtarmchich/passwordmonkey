@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-07T14:26:10.250Z",
+  "lastRunAt": "2026-12-07T15:17:24.017Z",
   "pageHashes": {
     "index.html": "dc1eb0e9a4f16a7e4904d4c427443f006654230ed07916c17a3e43f9b354ba94",
     "password-security-guide.html": "5557ea1bf87213bb069c2f548cbb2410f8e055cc7c6bf514e6c0ae432daaed9f",
@@ -21,5 +21,11 @@
   },
   "sitemapHashes": {},
   "lastSitemapSubmitAt": {},
-  "indexNowCooldowns": {}
+  "indexNowCooldowns": {
+    "https://passwordmonkey.org/news/2026-12-07-apache-warns-of-critical-98-rated-submarine-vulnerability-with-no-patch-planned-a41179": "2026-12-07T15:17:24.017Z",
+    "https://passwordmonkey.org/news/2026-12-06-liberty-mutual-investigates-data-breach-after-hackers-email-customers-af75c2": "2026-12-07T15:17:24.017Z",
+    "https://passwordmonkey.org/news/2026-12-06-monash-ivf-data-breach-exposes-fertility-patient-data-e07302": "2026-12-07T15:17:24.017Z",
+    "https://passwordmonkey.org/news/2026-12-06-principal-financial-group-hit-by-cyberattack-takes-systems-offline-0b5574": "2026-12-07T15:17:24.017Z",
+    "https://passwordmonkey.org/news/2026-12-05-cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-under-active-exploitation-161b9f": "2026-12-07T15:17:24.017Z"
+  }
 }

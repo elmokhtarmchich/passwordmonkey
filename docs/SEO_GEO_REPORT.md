@@ -1,16 +1,16 @@
 # PasswordMonkey SEO & GEO Agent Report
 
-- **Generated:** 2026-12-07T14:26:10.250Z
-- **Mode:** active, local-only, auto-fix
-- **GSC Status:** Skipped (--local-only)
+- **Generated:** 2026-12-07T15:17:24.017Z
+- **Mode:** active, gsc+local, auto-fix
+- **GSC Status:** FAILED: GSC token exchange failed HTTP 400: {"error":"invalid_grant","error_description":"Invalid grant: account not found"}
 
 ## Active Actions Taken
 - **Core/Guide/Tool pages audited:** 16
-- **News JSON-LD blocks audited:** 482 (0 broken)
+- **News JSON-LD blocks audited:** 512 (0 broken)
 - **Content changes detected since last run:** 0
 - **sitemap.xml updated:** Already up to date
 - **llms.txt synced:** Already up to date
-- **IndexNow live URLs pinged:** 0
+- **IndexNow live URLs pinged:** 5 (HTTP 200)
 
 ## Site-Wide SEO & GEO Audit
 
