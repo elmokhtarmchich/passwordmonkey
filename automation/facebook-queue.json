@@ -2495,13 +2495,15 @@
       "image": "https://www.engadget.com/img/gallery/last-weeks-doordash-data-breach-impacted-more-than-273-million-people/l-intro-1796672767.jpg"
     },
     "2026-12-08-cisa-warns-of-critical-microsoft-exchange-flaw-hackers-are-exploiting-to-target-email-accounts-cfb998.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-12-08T18:10:29.554Z",
       "published": "2026-12-08",
       "source": "thehackernews.com",
       "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
       "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg",
+      "publishedAt": "2026-12-08T18:10:57.115Z",
+      "postId": "1392578940603197_122119768419514487"
     },
     "2026-12-08-kora-security-emerges-from-stealth-mode-with-20-million-in-funding-1fca14.html": {
       "status": "pending",
