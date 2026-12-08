@@ -2493,6 +2493,105 @@
       "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
       "description": "It's time to change some passwords.",
       "image": "https://www.engadget.com/img/gallery/last-weeks-doordash-data-breach-impacted-more-than-273-million-people/l-intro-1796672767.jpg"
+    },
+    "2026-12-08-cisa-warns-of-critical-microsoft-exchange-flaw-hackers-are-exploiting-to-target-email-accounts-cfb998.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "thehackernews.com",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"
+    },
+    "2026-12-08-kora-security-emerges-from-stealth-mode-with-20-million-in-funding-1fca14.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "securityweek.com",
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "description": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.\nThe post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-12-08-cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity-185e2a.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "securityweek.com",
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "description": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.\nThe post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-12-08-cybersecurity-ma-roundup-31-deals-announced-in-november-2026-8de738.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "securityweek.com",
+      "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+      "description": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.\nThe post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-12-08-274-million-emails-potentially-impacted-by-doordash-data-breach-8ae9ca.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "securityweek.com",
+      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+      "description": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.\nThe post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-12-08-nestl-investigates-cyberattack-claimed-by-two-hacking-groups-5ab387.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "bleepingcomputer.com",
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "description": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "image": null
+    },
+    "2026-12-08-cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday-c37e32.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "bleepingcomputer.com",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "image": null
+    },
+    "2026-12-08-australia-post-discloses-data-breach-affecting-5-million-customers-21a118.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "bleepingcomputer.com",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "description": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "image": null
+    },
+    "2026-12-08-woolworths-shuts-down-website-online-shopping-after-new-breach-e8500b.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "bleepingcomputer.com",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "description": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "image": null
+    },
+    "2026-12-08-fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack-b53db7.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "bleepingcomputer.com",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "description": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "image": null
+    },
+    "2026-12-08-kenya-court-declares-25bn-us-health-deal-unconstitutional-d3ab70.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-08T18:10:29.554Z",
+      "published": "2026-12-08",
+      "source": "bbc.co.uk",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "description": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "image": null
     }
   }
 }
