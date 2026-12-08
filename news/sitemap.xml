@@ -7,6 +7,48 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://passwordmonkey.org/news/2026-12-07-cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks-ec032d.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-07-doordash-hack-allegedly-exposed-274-million-email-addresses-ba472f.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-07-hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach-20d607.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-07-hashicorp-github-breach-exposes-keys-used-to-publish-software-25b12c.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-07-last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people-5ae01f.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-07-nrg-energy-discloses-data-breach-exposing-customer-information-b8d919.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-07-patchwork-hackers-target-123-organizations-in-espionage-campaigns-using-badnews-backdoor-3b2f09.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-12-06-liberty-mutual-investigates-data-breach-after-hackers-email-customers-af75c2.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>

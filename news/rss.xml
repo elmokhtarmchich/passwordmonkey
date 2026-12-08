@@ -4,12 +4,54 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 07:57:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:54:23 GMT</lastBuildDate>
     <item>
       <title>Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-12-07-apache-warns-of-critical-98-rated-submarine-vulnerability-with-no-patch-planned-a41179.html</link>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access</description>
+    </item>
+    <item>
+      <title>CISA warns of Microsoft Azure vulnerability exploited in attacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-07-cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks-ec032d.html</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as</description>
+    </item>
+    <item>
+      <title>DoorDash hack allegedly exposed 274 million email addresses | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-07-doordash-hack-allegedly-exposed-274-million-email-addresses-ba472f.html</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.</description>
+    </item>
+    <item>
+      <title>Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-07-hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach-20d607.html</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]</description>
+    </item>
+    <item>
+      <title>HashiCorp GitHub breach exposes keys used to publish software | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-07-hashicorp-github-breach-exposes-keys-used-to-publish-software-25b12c.html</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likel</description>
+    </item>
+    <item>
+      <title>Last week&apos;s DoorDash data breach reportedly impacted more than 273 million people | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-07-last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people-5ae01f.html</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>It</description>
+    </item>
+    <item>
+      <title>NRG Energy discloses data breach exposing customer information | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-07-nrg-energy-discloses-data-breach-exposing-customer-information-b8d919.html</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]</description>
+    </item>
+    <item>
+      <title>Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-07-patchwork-hackers-target-123-organizations-in-espionage-campaigns-using-badnews-backdoor-3b2f09.html</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropp</description>
     </item>
     <item>
       <title>Liberty Mutual investigates data breach after hackers email customers | Password Monkey</title>
