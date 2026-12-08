@@ -4,7 +4,73 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 01:54:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:10:32 GMT</lastBuildDate>
+    <item>
+      <title>274 Million Emails Potentially Impacted by DoorDash Data Breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-274-million-emails-potentially-impacted-by-doordash-data-breach-8ae9ca.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data B</description>
+    </item>
+    <item>
+      <title>Australia Post discloses data breach affecting 5 million customers | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-australia-post-discloses-data-breach-affecting-5-million-customers-21a118.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]</description>
+    </item>
+    <item>
+      <title>CISA orders feds to mitigate exploited Exchange flaw by Thursday | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday-c37e32.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [..</description>
+    </item>
+    <item>
+      <title>CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-cisa-warns-of-critical-microsoft-exchange-flaw-hackers-are-exploiting-to-target-email-accounts-cfb998.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vu</description>
+    </item>
+    <item>
+      <title>Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp;amp; Agricultural Cybersecurity | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity-185e2a.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operati</description>
+    </item>
+    <item>
+      <title>Cybersecurity M&amp;amp;A Roundup: 31 Deals Announced in November 2026 | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-cybersecurity-ma-roundup-31-deals-announced-in-november-2026-8de738.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&amp;amp;A Roundup: 31 Deals Announced in Nov</description>
+    </item>
+    <item>
+      <title>Fortra revokes all Cobalt Strike license keys after cyberattack | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack-b53db7.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;quot;AI-driven cybersecurity event.&amp;quot; [...]</description>
+    </item>
+    <item>
+      <title>Kenya court declares $2.5bn US health deal unconstitutional | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-kenya-court-declares-25bn-us-health-deal-unconstitutional-d3ab70.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The court found the Kenyan government in breach of public participation and data protection rules.</description>
+    </item>
+    <item>
+      <title>Kora Security Emerges From Stealth Mode With $20 Million in Funding | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-kora-security-emerges-from-stealth-mode-with-20-million-in-funding-1fca14.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges</description>
+    </item>
+    <item>
+      <title>Nestlé investigates cyberattack claimed by two hacking groups | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-nestl-investigates-cyberattack-claimed-by-two-hacking-groups-5ab387.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company</description>
+    </item>
+    <item>
+      <title>Woolworths shuts down website, online shopping after new breach | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-woolworths-shuts-down-website-online-shopping-after-new-breach-e8500b.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Retail giant Woolworths, which operates Australia</description>
+    </item>
     <item>
       <title>Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-12-07-apache-warns-of-critical-98-rated-submarine-vulnerability-with-no-patch-planned-a41179.html</link>
