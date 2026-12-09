@@ -4,12 +4,36 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:10:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:43:31 GMT</lastBuildDate>
     <item>
       <title>274 Million Emails Potentially Impacted by DoorDash Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-12-08-274-million-emails-potentially-impacted-by-doordash-data-breach-8ae9ca.html</link>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data B</description>
+    </item>
+    <item>
+      <title>531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-531-websites-try-to-trick-ai-coding-agents-into-handing-over-entire-git-repositories-32abeb.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a</description>
+    </item>
+    <item>
+      <title>AGCO cyberattack disrupts manufacturing, delays customer orders | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-agco-cyberattack-disrupts-manufacturing-delays-customer-orders-f50e5b.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delayi</description>
+    </item>
+    <item>
+      <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks-f74b2f.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single</description>
+    </item>
+    <item>
+      <title>Anthropic blocks Claude from cybersecurity research that could crack encryption | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-anthropic-blocks-claude-from-cybersecurity-research-that-could-crack-encryption-d52ece.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic</description>
     </item>
     <item>
       <title>Australia Post discloses data breach affecting 5 million customers | Password Monkey</title>
@@ -48,6 +72,12 @@
       <description>Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;quot;AI-driven cybersecurity event.&amp;quot; [...]</description>
     </item>
     <item>
+      <title>Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-fortra-revokes-all-current-cobalt-strike-license-keys-after-reported-ai-driven-cyberattack-d49cc4.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven &amp;quot;cybersecurit</description>
+    </item>
+    <item>
       <title>Kenya court declares $2.5bn US health deal unconstitutional | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-12-08-kenya-court-declares-25bn-us-health-deal-unconstitutional-d3ab70.html</link>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
@@ -64,6 +94,12 @@
       <link>https://passwordmonkey.org/news/2026-12-08-nestl-investigates-cyberattack-claimed-by-two-hacking-groups-5ab387.html</link>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company</description>
+    </item>
+    <item>
+      <title>Ready, Set, Remediate! Lessons From the Outlook Outage &amp;amp; Beyond | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-08-ready-set-remediate-lessons-from-the-outlook-outage-amp-beyond-5b7407.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new</description>
     </item>
     <item>
       <title>Woolworths shuts down website, online shopping after new breach | Password Monkey</title>
