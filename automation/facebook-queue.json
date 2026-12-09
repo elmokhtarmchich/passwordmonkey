@@ -2594,6 +2594,60 @@
       "title": "Kenya court declares $2.5bn US health deal unconstitutional",
       "description": "The court found the Kenyan government in breach of public participation and data protection rules.",
       "image": null
+    },
+    "2026-12-08-531-websites-try-to-trick-ai-coding-agents-into-handing-over-entire-git-repositories-32abeb.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T03:43:29.433Z",
+      "published": "2026-12-08",
+      "source": "thehackernews.com",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"
+    },
+    "2026-12-08-fortra-revokes-all-current-cobalt-strike-license-keys-after-reported-ai-driven-cyberattack-d49cc4.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T03:43:29.433Z",
+      "published": "2026-12-08",
+      "source": "thehackernews.com",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "description": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg"
+    },
+    "2026-12-08-ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks-f74b2f.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T03:43:29.433Z",
+      "published": "2026-12-08",
+      "source": "bleepingcomputer.com",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "description": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "image": null
+    },
+    "2026-12-08-agco-cyberattack-disrupts-manufacturing-delays-customer-orders-f50e5b.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T03:43:29.433Z",
+      "published": "2026-12-08",
+      "source": "bleepingcomputer.com",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "description": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "image": null
+    },
+    "2026-12-08-ready-set-remediate-lessons-from-the-outlook-outage-amp-beyond-5b7407.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T03:43:29.433Z",
+      "published": "2026-12-08",
+      "source": "darkreading.com",
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+      "description": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+      "image": null
+    },
+    "2026-12-08-anthropic-blocks-claude-from-cybersecurity-research-that-could-crack-encryption-d52ece.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T03:43:29.433Z",
+      "published": "2026-12-08",
+      "source": "theverge.com",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "description": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math  …\nRead the full story at The Verge.",
+      "image": null
     }
   }
 }
