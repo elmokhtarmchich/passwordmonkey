@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://passwordmonkey.org/news/2026-12-09-australia-post-data-breach-impacts-53-million-people-b3099c.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-09-hackers-poison-wordpress-plugin-notification-feeds-to-plant-hidden-admin-accounts-73e283.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-09-nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks-ad9199.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-09-new-turntag-malware-alters-alarm-and-safety-settings-on-internet-exposed-rockwell-plcs-6796bc.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://passwordmonkey.org/news/2026-12-09-russia-linked-caspian-raven-hackers-target-36-entities-in-cyber-espionage-campaign-be42a8.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://passwordmonkey.org/news/2026-12-08-274-million-emails-potentially-impacted-by-doordash-data-breach-8ae9ca.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>

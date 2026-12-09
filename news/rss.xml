@@ -4,7 +4,37 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 03:43:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:45:01 GMT</lastBuildDate>
+    <item>
+      <title>Australia Post Data Breach Impacts 5.3 Million People | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-09-australia-post-data-breach-impacts-53-million-people-b3099c.html</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Milli</description>
+    </item>
+    <item>
+      <title>Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-09-hackers-poison-wordpress-plugin-notification-feeds-to-plant-hidden-admin-accounts-73e283.html</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds asso</description>
+    </item>
+    <item>
+      <title>NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-09-nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks-ad9199.html</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft</description>
+    </item>
+    <item>
+      <title>New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-09-new-turntag-malware-alters-alarm-and-safety-settings-on-internet-exposed-rockwell-plcs-6796bc.html</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Roc</description>
+    </item>
+    <item>
+      <title>Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-09-russia-linked-caspian-raven-hackers-target-36-entities-in-cyber-espionage-campaign-be42a8.html</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central</description>
+    </item>
     <item>
       <title>274 Million Emails Potentially Impacted by DoorDash Data Breach | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-12-08-274-million-emails-potentially-impacted-by-doordash-data-breach-8ae9ca.html</link>
