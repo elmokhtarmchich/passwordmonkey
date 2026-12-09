@@ -2650,6 +2650,51 @@
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "description": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math  …\nRead the full story at The Verge.",
       "image": null
+    },
+    "2026-12-09-russia-linked-caspian-raven-hackers-target-36-entities-in-cyber-espionage-campaign-be42a8.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T20:44:59.419Z",
+      "published": "2026-12-09",
+      "source": "thehackernews.com",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "description": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg"
+    },
+    "2026-12-09-new-turntag-malware-alters-alarm-and-safety-settings-on-internet-exposed-rockwell-plcs-6796bc.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T20:44:59.419Z",
+      "published": "2026-12-09",
+      "source": "thehackernews.com",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "description": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.\n\nThe malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
+    },
+    "2026-12-09-hackers-poison-wordpress-plugin-notification-feeds-to-plant-hidden-admin-accounts-73e283.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T20:44:59.419Z",
+      "published": "2026-12-09",
+      "source": "thehackernews.com",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "description": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.\n\n\"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png"
+    },
+    "2026-12-09-australia-post-data-breach-impacts-53-million-people-b3099c.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T20:44:59.419Z",
+      "published": "2026-12-09",
+      "source": "securityweek.com",
+      "title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "description": "The hackers accessed personal, contact, and employment information, but no banking or credit card details.\nThe post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-12-09-nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks-ad9199.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-09T20:44:59.419Z",
+      "published": "2026-12-09",
+      "source": "bleepingcomputer.com",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+      "image": null
     }
   }
 }
