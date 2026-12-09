@@ -2652,13 +2652,15 @@
       "image": null
     },
     "2026-12-09-russia-linked-caspian-raven-hackers-target-36-entities-in-cyber-espionage-campaign-be42a8.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-12-09T20:44:59.419Z",
       "published": "2026-12-09",
       "source": "thehackernews.com",
       "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
       "description": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg",
+      "publishedAt": "2026-12-09T20:45:34.077Z",
+      "postId": "1392578940603197_122120035863514487"
     },
     "2026-12-09-new-turntag-malware-alters-alarm-and-safety-settings-on-internet-exposed-rockwell-plcs-6796bc.html": {
       "status": "pending",
