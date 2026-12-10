@@ -941,6 +941,7 @@ async function main() {
     } catch (err) {
       gscError = err && err.message ? err.message : String(err);
       gscStatus = `FAILED: ${gscError}`;
+      console.error("::error title=SEO & GEO Agent GSC Detection Failed::" + gscError);
       console.error("GSC error:", gscError);
     }
   }
