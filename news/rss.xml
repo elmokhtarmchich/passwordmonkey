@@ -4,7 +4,13 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 20:45:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:21:37 GMT</lastBuildDate>
+    <item>
+      <title>Fortinet Warns of Exploited FortiManager Vulnerability | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-10-fortinet-warns-of-exploited-fortimanager-vulnerability-c71bfc.html</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of E</description>
+    </item>
     <item>
       <title>Australia Post Data Breach Impacts 5.3 Million People | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-12-09-australia-post-data-breach-impacts-53-million-people-b3099c.html</link>
@@ -12,10 +18,22 @@
       <description>The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Milli</description>
     </item>
     <item>
+      <title>Bare metal host Latitude.sh breach led to customer server hacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-09-bare-metal-host-latitudesh-breach-led-to-customer-server-hacks-e79623.html</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]</description>
+    </item>
+    <item>
       <title>Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-12-09-hackers-poison-wordpress-plugin-notification-feeds-to-plant-hidden-admin-accounts-73e283.html</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds asso</description>
+    </item>
+    <item>
+      <title>HashiCorp confirms Terraform cloud breach, suspends services | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-09-hashicorp-confirms-terraform-cloud-breach-suspends-services-3fc67f.html</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the c</description>
     </item>
     <item>
       <title>NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks | Password Monkey</title>
@@ -34,6 +52,12 @@
       <link>https://passwordmonkey.org/news/2026-12-09-russia-linked-caspian-raven-hackers-target-36-entities-in-cyber-espionage-campaign-be42a8.html</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central</description>
+    </item>
+    <item>
+      <title>The Hidden Cost of Bias in Cybersecurity | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-09-the-hidden-cost-of-bias-in-cybersecurity-b002c1.html</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organ</description>
     </item>
     <item>
       <title>274 Million Emails Potentially Impacted by DoorDash Data Breach | Password Monkey</title>
