@@ -2697,6 +2697,42 @@
       "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
       "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
       "image": null
+    },
+    "2026-12-10-fortinet-warns-of-exploited-fortimanager-vulnerability-c71bfc.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-10T14:21:35.289Z",
+      "published": "2026-12-10",
+      "source": "securityweek.com",
+      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+      "description": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests.\nThe post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-12-09-the-hidden-cost-of-bias-in-cybersecurity-b002c1.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-10T14:21:35.289Z",
+      "published": "2026-12-09",
+      "source": "securityweek.com",
+      "title": "The Hidden Cost of Bias in Cybersecurity",
+      "description": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.\nThe post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek.",
+      "image": null
+    },
+    "2026-12-09-hashicorp-confirms-terraform-cloud-breach-suspends-services-3fc67f.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-10T14:21:35.289Z",
+      "published": "2026-12-09",
+      "source": "bleepingcomputer.com",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "description": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+      "image": null
+    },
+    "2026-12-09-bare-metal-host-latitudesh-breach-led-to-customer-server-hacks-e79623.html": {
+      "status": "pending",
+      "discoveredAt": "2026-12-10T14:21:35.289Z",
+      "published": "2026-12-09",
+      "source": "bleepingcomputer.com",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "description": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "image": null
     }
   }
 }
