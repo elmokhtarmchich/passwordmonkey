@@ -2699,13 +2699,15 @@
       "image": null
     },
     "2026-12-10-fortinet-warns-of-exploited-fortimanager-vulnerability-c71bfc.html": {
-      "status": "pending",
+      "status": "published",
       "discoveredAt": "2026-12-10T14:21:35.289Z",
       "published": "2026-12-10",
       "source": "securityweek.com",
       "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
       "description": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests.\nThe post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek.",
-      "image": null
+      "image": null,
+      "publishedAt": "2026-12-10T14:22:03.754Z",
+      "postId": "1392578940603197_122120267289514487"
     },
     "2026-12-09-the-hidden-cost-of-bias-in-cybersecurity-b002c1.html": {
       "status": "pending",
