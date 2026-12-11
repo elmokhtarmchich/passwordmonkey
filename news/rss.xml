@@ -4,12 +4,54 @@
     <title>Password Security News | Password Monkey</title>
     <link>https://passwordmonkey.org/news/</link>
     <description>Latest password security updates, data breaches, and cybersecurity news curated by Password Monkey.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 14:21:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:10:34 GMT</lastBuildDate>
+    <item>
+      <title>Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-11-citrix-patches-six-critical-netscaler-flaws-that-could-allow-rce-and-authentication-bypass-92816e.html</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. &amp;quot;</description>
+    </item>
+    <item>
+      <title>Hackers reportedly breach US Cyber Command, target Pentagon | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-11-hackers-reportedly-breach-us-cyber-command-target-pentagon-70e95a.html</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense net</description>
+    </item>
+    <item>
+      <title>Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-10-critical-fortinet-flaw-allowing-unauthenticated-code-execution-under-active-exploitation-9c4e25.html</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as</description>
+    </item>
+    <item>
+      <title>Exposed ransomware server reveals 238 compromised FortiGate firewalls | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-10-exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls-3452fe.html</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>An exposed ransomware staging server has revealed a threat actor</description>
+    </item>
+    <item>
+      <title>Fortinet warns of critical FortiManager flaw exploited in attacks | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-10-fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks-2ae754.html</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [.</description>
+    </item>
     <item>
       <title>Fortinet Warns of Exploited FortiManager Vulnerability | Password Monkey</title>
       <link>https://passwordmonkey.org/news/2026-12-10-fortinet-warns-of-exploited-fortimanager-vulnerability-c71bfc.html</link>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of E</description>
+    </item>
+    <item>
+      <title>Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-10-palo-alto-networks-warns-of-exploited-pan-os-saml-flaw-that-can-disrupt-firewalls-7439ef.html</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability,</description>
+    </item>
+    <item>
+      <title>ShinyHunters FBI breach exposed sensitive data of at least 100,000 people | Password Monkey</title>
+      <link>https://passwordmonkey.org/news/2026-12-10-shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100000-people-a7fcf3.html</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang</description>
     </item>
     <item>
       <title>Australia Post Data Breach Impacts 5.3 Million People | Password Monkey</title>
