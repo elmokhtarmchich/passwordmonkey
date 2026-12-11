@@ -195,6 +195,11 @@
       "postId": "1392578940603197_122120267289514487",
       "url": "https://passwordmonkey.org/news/2026-12-10-fortinet-warns-of-exploited-fortimanager-vulnerability-c71bfc",
       "publishedAt": "2026-12-10T14:22:03.754Z"
+    },
+    "2026-12-11-citrix-patches-six-critical-netscaler-flaws-that-could-allow-rce-and-authentication-bypass-92816e.html": {
+      "postId": "1392578940603197_122120414439514487",
+      "url": "https://passwordmonkey.org/news/2026-12-11-citrix-patches-six-critical-netscaler-flaws-that-could-allow-rce-and-authentication-bypass-92816e",
+      "publishedAt": "2026-12-11T09:10:57.986Z"
     }
   }
 }
